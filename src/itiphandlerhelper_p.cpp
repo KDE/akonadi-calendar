@@ -115,15 +115,6 @@ int ITIPHandlerDialogDelegate::warningContinueCancel(const QString &text, const 
     return KMessageBox::warningContinueCancel(mParent, text, title, buttonContinue, buttonCancel);
 }
 
-int ITIPHandlerDialogDelegate::warningTwoActionsCancel(const QString &text,
-                                                       const QString &title,
-                                                       const KGuiItem &primaryAction,
-                                                       const KGuiItem &secondaryAction,
-                                                       const KGuiItem &cancelAction)
-{
-    return KMessageBox::warningTwoActionsCancel(mParent, text, title, primaryAction, secondaryAction, cancelAction);
-}
-
 ITIPHandlerHelper::SendResult ITIPHandlerHelper::sentInvitation(int messageBoxReturnCode,
                                                                 const KCalendarCore::Incidence::Ptr &incidence,
                                                                 KCalendarCore::iTIPMethod method,

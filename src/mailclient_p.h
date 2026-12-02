@@ -35,21 +35,9 @@ namespace KIdentityManagementCore
 class Identity;
 }
 
-namespace MessageComposer
-{
-class ComposerJob;
-class ContactPreference;
-class KeyResolver;
-}
-
 namespace MailTransport
 {
 class Transport;
-}
-
-namespace GpgME
-{
-class Key;
 }
 
 class KJob;
@@ -76,8 +64,6 @@ class AKONADI_CALENDAR_TESTS_EXPORT MailClient : public QObject
         bool encrypt = false;
     };
 
-    bool mAkonadiLookupEnabled = true;
-
 public:
     enum Result {
         ResultSuccess,
@@ -85,7 +71,8 @@ public:
         ResultReallyNoAttendees,
         ResultErrorCreatingTransport,
         ResultErrorFetchingTransport,
-        ResultQueueJobError
+        ResultQueueJobError,
+        ResultCanceled
     };
 
     enum MailPrivacy {
@@ -160,51 +147,20 @@ public:
     ITIPHandlerComponentFactory *mFactory = nullptr;
 
 protected:
-    /** Allows to disable Akonadi lookup in KeyResolver (for tests) */
-    void setAkonadiLookupEnabled(bool enabled);
-    /** Allows to override KeyResolver contact preferences (useful for tests) */
-    virtual std::optional<MessageComposer::ContactPreference> contactPreference(const QString &address);
-
     /** Whether to show key approval dialog or not. **/
     virtual bool showKeyApprovalDialog() const;
 
 private:
-    std::vector<std::unique_ptr<MessageComposer::ComposerJob>>
-    buildComposers(const KCalendarCore::IncidenceBase::Ptr &incidence, const KIdentityManagementCore::Identity &identity, const MessageData &msg);
-
-    void populateComposer(MessageComposer::ComposerJob *composerJob, const MessageData &msg);
-
-    bool determineWhetherToSign(bool doSignCompletely,
-                                MessageComposer::KeyResolver *keyResolver,
-                                ITIPHandlerDialogDelegate *dialogDelegate,
-                                const KIdentityManagementCore::Identity &identity,
-                                bool signSomething,
-                                bool &signAttachments,
-                                bool &result,
-                                bool &canceled);
-
-    bool determineWhetherToEncrypt(bool doEncryptCompletely,
-                                   MessageComposer::KeyResolver *keyResolver,
-                                   ITIPHandlerDialogDelegate *dialogDelegate,
-                                   const KIdentityManagementCore::Identity &identity,
-                                   bool encryptSomething,
-                                   bool signSomething,
-                                   bool &encryptAttachments,
-                                   bool &result,
-                                   bool &canceled);
-
-    bool addKeysToContext(const QString &gnupgHome,
-                          const QList<std::pair<QStringList, std::vector<GpgME::Key>>> &data,
-                          const std::map<QByteArray, QString> &autocrypt);
+    void composeAndQueue(const MailTransport::Transport *transport,
+                         const KCalendarCore::IncidenceBase::Ptr &incidence,
+                         const KIdentityManagementCore::Identity &identity,
+                         const MessageData &msg);
 
     void queueMessage(const MailTransport::Transport *transport,
-                      const MessageComposer::ComposerJob *composerJob,
                       const KCalendarCore::IncidenceBase::Ptr &incidence,
                       const KIdentityManagementCore::Identity &identity,
                       const MessageData &msg,
                       const std::shared_ptr<KMime::Message> &message);
-
-    void populateKeyResolverContactsPreferences(MessageComposer::KeyResolver &keyResolver, const QStringList &addresses);
 };
 }
 

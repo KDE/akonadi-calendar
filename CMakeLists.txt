@@ -127,8 +127,6 @@ set(AKONADIMIME_LIB_VERSION "6.9.40")
 set(AKONADI_LIB_VERSION "6.9.40")
 set(MAILTRANSPORT_LIB_VERSION "6.9.40")
 set(IDENTITYMANAGEMENT_LIB_VERSION "6.9.40")
-set(MESSAGECORE_LIB_VERSION "6.9.40")
-set(MESSAGECOMPOSER_LIB_VERSION "6.9.40")
 set(LIBKLEO_LIB_VERSION "6.9.40")
 set(GPGME_LIB_VERSION "1.23.2")
 
@@ -164,12 +162,11 @@ find_package(KF6Mime ${KF_MIN_VERSION} CONFIG REQUIRED)
 
 find_package(KPim6MailTransport ${MAILTRANSPORT_LIB_VERSION} CONFIG REQUIRED)
 find_package(KPim6IdentityManagementCore ${IDENTITYMANAGEMENT_LIB_VERSION} CONFIG REQUIRED)
-find_package(KPim6MessageCore ${MESSAGECORE_LIB_VERSION} CONFIG REQUIRED)
-find_package(KPim6MessageComposer ${MESSAGECOMPOSER_LIB_VERSION} CONFIG REQUIRED)
 find_package(KPim6Libkleo ${LIBKLEO_LIB_VERSION} CONFIG REQUIRED)
 
 find_package(KPim6Akonadi ${AKONADI_LIB_VERSION} CONFIG REQUIRED)
 find_package(KPim6AkonadiContactCore ${AKONADICONTACT_LIB_VERSION} CONFIG REQUIRED)
+find_package(KPim6AkonadiContactWidgets ${AKONADICONTACT_LIB_VERSION} CONFIG REQUIRED)
 find_package(KPim6AkonadiMime ${AKONADIMIME_LIB_VERSION} CONFIG REQUIRED)
 
 find_package(Gpgmepp ${GPGME_LIB_VERSION} CONFIG)
@@ -200,7 +197,7 @@ if(CMAKE_CXX_COMPILER_ID MATCHES "Clang")
     # see e.g. https://gcc.gnu.org/bugzilla/show_bug.cgi?id=56556 or https://gcc.gnu.org/bugzilla/show_bug.cgi?id=79328
     string(APPEND CMAKE_CXX_FLAGS " -Wshadow")
 endif()
-ecm_set_disabled_deprecation_versions(QT 6.12.0 KF 6.33.0 )
+ecm_set_disabled_deprecation_versions(QT 6.12.0 KF 6.33.0)
 
 option(USE_UNITY_CMAKE_SUPPORT "Use UNITY cmake support (speedup compile time)" OFF)
 
