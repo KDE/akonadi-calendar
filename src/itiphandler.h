@@ -183,20 +183,6 @@ public:
                                              const KGuiItem &buttonNo = KGuiItem(i18nc("@action:button dialog negative answer", "Do Not Send")));
 
     /*!
-     * Opens a warning message box with two accept actions and cancel action.
-     * \a text: dialog's text
-     * \a title: dialog's title
-     * \a primaryAction: dialog's primary action
-     * \a secondaryAction: dialog's secondary action
-     * \a cancelAction: dialog's cancel action
-     * Returns The button clicked by the user (KMessageBox::ButtonCode)
-     */
-    virtual int warningTwoActionsCancel(const QString &text,
-                                        const QString &title,
-                                        const KGuiItem &primaryAction,
-                                        const KGuiItem &secondaryAction,
-                                        const KGuiItem &cancelAction = KStandardGuiItem::cancel());
-    /*!
      * Opens a warning message box with a Continue and Cancel actions
      * \a text: dialog's text
      * \a title: dialog's title

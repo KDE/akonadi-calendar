@@ -16,7 +16,6 @@
 #include <KCalendarCore/Incidence>
 #include <KContacts/Addressee>
 #include <KIdentityManagementCore/Identity>
-#include <MessageComposer/ContactPreference>
 
 #include <gpgme++/context.h>
 #include <gpgme++/keylistresult.h>
@@ -46,19 +45,12 @@ enum class CryptoState {
     Encrypted
 };
 
-struct ExpectedDialog {
-    QString text;
-    Akonadi::ITIPHandlerDialogDelegate::DialogAction action;
-};
 }
-using ContactPreferences = QMap<QString, MessageComposer::ContactPreference>;
 
 using namespace Akonadi;
 
 Q_DECLARE_METATYPE(KCalendarCore::Incidence::Ptr)
 Q_DECLARE_METATYPE(CryptoState)
-Q_DECLARE_METATYPE(QList<ExpectedDialog>)
-Q_DECLARE_METATYPE(ContactPreferences)
 
 namespace
 {
@@ -92,43 +84,6 @@ public:
 
 UnitTestResult::List FakeMessageQueueJob::sUnitTestResults;
 
-class FakeITIPHandlerDialogDelegate : public ITIPHandlerDialogDelegate
-{
-public:
-    explicit FakeITIPHandlerDialogDelegate(const KCalendarCore::Incidence::Ptr &incidence, KCalendarCore::iTIPMethod method, QWidget *parent = nullptr)
-        : ITIPHandlerDialogDelegate(incidence, method, parent)
-    {
-    }
-
-    static QList<ExpectedDialog> expectedWarningTwoActionsCancelDialogs;
-
-protected:
-    int warningTwoActionsCancel(const QString &text, const QString &title, const KGuiItem &, const KGuiItem &, const KGuiItem &) override
-    {
-        if (expectedWarningTwoActionsCancelDialogs.empty()) {
-            QTest::qFail("Unexpected dialog - the testcase doesn't expect any dialog", __FILE__, __LINE__);
-            qDebug() << "Dialog title:" << title;
-            qDebug() << "Dialog text:" << text;
-            return ITIPHandlerDialogDelegate::CancelAction;
-        }
-
-        const auto expected = expectedWarningTwoActionsCancelDialogs.front();
-        expectedWarningTwoActionsCancelDialogs.erase(expectedWarningTwoActionsCancelDialogs.begin());
-
-        if (!title.contains(expected.text) && !text.contains(expected.text)) {
-            QTest::qFail("Mismatching dialog - the dialog text doesn't match the expected string", __FILE__, __LINE__);
-            qDebug() << "Dialog title:" << title;
-            qDebug() << "Dialog text:" << text;
-            qDebug() << "Expected substring:" << expected.text;
-            return ITIPHandlerDialogDelegate::CancelAction;
-        }
-
-        return expected.action;
-    }
-};
-
-QList<ExpectedDialog> FakeITIPHandlerDialogDelegate::expectedWarningTwoActionsCancelDialogs;
-
 class FakeITIPHandlerComponentFactory : public ITIPHandlerComponentFactory
 {
 public:
@@ -149,7 +104,7 @@ public:
     ITIPHandlerDialogDelegate *
     createITIPHanderDialogDelegate(const KCalendarCore::Incidence::Ptr &incidence, KCalendarCore::iTIPMethod method, QWidget *parent = nullptr) override
     {
-        return new FakeITIPHandlerDialogDelegate(incidence, method, parent);
+        return new ITIPHandlerDialogDelegate(incidence, method, parent);
     }
 };
 
@@ -159,42 +114,14 @@ public:
     explicit TestableMailClient(QObject *parent)
         : MailClient(new FakeITIPHandlerComponentFactory(parent), parent)
     {
-        // Disable Akonadi contacts lookup - we ain't gonna find anything anyway,
-        // since there's no indexer in the test env
-        setAkonadiLookupEnabled(false);
     }
-
-    static ContactPreferences preferences;
 
 private:
-    std::optional<MessageComposer::ContactPreference> contactPreference(const QString &address) override
-    {
-        auto it = preferences.constFind(address);
-        if (it != preferences.cend()) {
-            return *it;
-        }
-
-        return {};
-    }
-
     bool showKeyApprovalDialog() const override
     {
         return false; // no gui in tests!
     }
 };
-
-ContactPreferences TestableMailClient::preferences;
-
-MessageComposer::ContactPreference
-createPreference(const QByteArray &key, Kleo::EncryptionPreference encPref, Kleo::SigningPreference sigPref = Kleo::UnknownSigningPreference)
-{
-    MessageComposer::ContactPreference preference;
-    preference.pgpKeyFingerprints.push_back(QString::fromLatin1(key));
-    preference.encryptionPreference = encPref;
-    preference.signingPreference = sigPref;
-    preference.cryptoMessageFormat = Kleo::AnyOpenPGP;
-    return preference;
-}
 
 class MailClientTest : public QObject
 {
@@ -235,8 +162,6 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
         QTest::addColumn<QStringList>("expectedCcList");
         QTest::addColumn<QStringList>("expectedBccList");
         QTest::addColumn<CryptoState>("expectedCrypto");
-        QTest::addColumn<QList<ExpectedDialog>>("expectedDialogs");
-        QTest::addColumn<ContactPreferences>("contactPreferences");
 
         KCalendarCore::Incidence::Ptr incidence(new KCalendarCore::Event());
         KIdentityManagementCore::Identity identity;
@@ -261,7 +186,7 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
         QStringList toBccList;
         //----------------------------------------------------------------------------------------------
         QTest::newRow("No attendees") << incidence << identity << bccMe << attachment << transport << expectedResult << -1 << QString() << toList << toCcList
-                                      << toBccList << CryptoState::Plain << QList<ExpectedDialog>{} << ContactPreferences{};
+                                      << toBccList << CryptoState::Plain;
         //----------------------------------------------------------------------------------------------
         // One attendee, but without e-mail
         KCalendarCore::Attendee attendee(QStringLiteral("name1"), QString());
@@ -269,7 +194,7 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
         incidence->addAttendee(attendee);
         expectedResult = MailClient::ResultReallyNoAttendees;
         QTest::newRow("No attendees with email") << incidence << identity << bccMe << attachment << transport << expectedResult << -1 << QString() << toList
-                                                 << toCcList << toBccList << CryptoState::Plain << QList<ExpectedDialog>{} << ContactPreferences{};
+                                                 << toCcList << toBccList << CryptoState::Plain;
         //----------------------------------------------------------------------------------------------
         // One valid attendee
         attendee = KCalendarCore::Attendee(QStringLiteral("name1"), QStringLiteral("test@foo.org"));
@@ -279,7 +204,7 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
         expectedResult = MailClient::ResultSuccess;
         toList << QStringLiteral("test@foo.org");
         QTest::newRow("One attendee") << incidence << identity << bccMe << attachment << transport << expectedResult << expectedTransportId << expectedFrom
-                                      << toList << toCcList << toBccList << CryptoState::Plain << QList<ExpectedDialog>{} << ContactPreferences{};
+                                      << toList << toCcList << toBccList << CryptoState::Plain;
         //----------------------------------------------------------------------------------------------
         // One valid attendee
         attendee = KCalendarCore::Attendee(QStringLiteral("name1"), QStringLiteral("test@foo.org"));
@@ -290,8 +215,7 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
         expectedResult = MailClient::ResultSuccess;
         // Should default to the default transport
         QTest::newRow("Invalid transport") << incidence << identity << bccMe << attachment << invalidTransport << expectedResult << expectedTransportId
-                                           << expectedFrom << toList << toCcList << toBccList << CryptoState::Plain << QList<ExpectedDialog>{}
-                                           << ContactPreferences{};
+                                           << expectedFrom << toList << toCcList << toBccList << CryptoState::Plain;
 
         //----------------------------------------------------------------------------------------------
         // One valid attendee, identity wants to sign
@@ -302,7 +226,7 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
 
             QTest::newRow("One attendee, identity wants to sign")
                 << incidence << ident << bccMe << attachment << transport << expectedResult << expectedTransportId << expectedFrom << toList << toCcList
-                << toBccList << CryptoState::Signed << QList<ExpectedDialog>{} << ContactPreferences{};
+                << toBccList << CryptoState::Signed;
         }
 
         //----------------------------------------------------------------------------------------------
@@ -315,7 +239,7 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
 
             QTest::newRow("One attendee, identity wants to encrypt")
                 << inc << cryptoIdentity << bccMe << attachment << transport << expectedResult << expectedTransportId << expectedFrom
-                << QStringList({s_testEmail}) << toCcList << toBccList << CryptoState::Encrypted << QList<ExpectedDialog>{} << ContactPreferences{};
+                << QStringList({s_testEmail}) << toCcList << toBccList << CryptoState::Encrypted;
         }
 
         //----------------------------------------------------------------------------------------------
@@ -331,8 +255,7 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
 
             QTest::newRow("One attendee, attendee wants to encrypt")
                 << inc << ident << bccMe << attachment << transport << expectedResult << expectedTransportId << expectedFrom << QStringList({s_testEmail})
-                << toCcList << toBccList << CryptoState::Encrypted << QList<ExpectedDialog>{}
-                << ContactPreferences{{s_testEmail, createPreference(s_testGpgKey, Kleo::AlwaysEncrypt, Kleo::AlwaysSign)}};
+                << toCcList << toBccList << CryptoState::Encrypted;
         }
 
         //----------------------------------------------------------------------------------------------
@@ -347,10 +270,7 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
 
             QTest::newRow("Two attendees, one wants encryption, one has no key")
                 << inc << ident << bccMe << attachment << transport << expectedResult << expectedTransportId << expectedFrom
-                << QStringList({QStringLiteral("test@foo.org"), s_testEmail}) << toCcList << toBccList << CryptoState::Plain
-                << QList<ExpectedDialog>{{QStringLiteral("conflicting encryption preferences"),
-                                          ITIPHandlerDialogDelegate::SecondaryAction /* do not encrypt */}}
-                << ContactPreferences{{s_testEmail, createPreference(s_testGpgKey, Kleo::AlwaysEncrypt)}};
+                << QStringList({QStringLiteral("test@foo.org"), s_testEmail}) << toCcList << toBccList << CryptoState::Plain;
         }
 
         //----------------------------------------------------------------------------------------------
@@ -367,8 +287,7 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
 
             QTest::newRow("Two attendees, both have keys but only one explicitly wants encryption")
                 << inc << ident << bccMe << attachment << transport << expectedResult << expectedTransportId << expectedFrom
-                << QStringList({s_testEmail, s_test2Email}) << toCcList << toBccList << CryptoState::Encrypted << QList<ExpectedDialog>{}
-                << ContactPreferences{{s_test2Email, createPreference(s_test2GpgKey, Kleo::AlwaysEncrypt)}};
+                << QStringList({s_testEmail, s_test2Email}) << toCcList << toBccList << CryptoState::Encrypted;
         }
 
         //----------------------------------------------------------------------------------------------
@@ -382,7 +301,7 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
         toBccList.clear();
         toBccList << s_ourEmail;
         QTest::newRow("Test bcc") << incidence << identity << /*bccMe*/ true << attachment << transport << expectedResult << expectedTransportId << expectedFrom
-                                  << toList << toCcList << toBccList << CryptoState::Plain << QList<ExpectedDialog>{} << ContactPreferences{};
+                                  << toList << toCcList << toBccList << CryptoState::Plain;
         //----------------------------------------------------------------------------------------------
         // Test CC list
         attendee = KCalendarCore::Attendee(QStringLiteral("name1"), QStringLiteral("test@foo.org"));
@@ -403,7 +322,7 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
         toCcList.clear();
         toCcList << QStringLiteral("optional@foo.org") << QStringLiteral("non@foo.org");
         QTest::newRow("Test cc") << incidence << identity << /*bccMe*/ true << attachment << transport << expectedResult << expectedTransportId << expectedFrom
-                                 << toList << toCcList << toBccList << CryptoState::Plain << QList<ExpectedDialog>{} << ContactPreferences{};
+                                 << toList << toCcList << toBccList << CryptoState::Plain;
     }
 
     void testMailAttendees()
@@ -420,16 +339,14 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
         QFETCH(QStringList, expectedCcList);
         QFETCH(QStringList, expectedBccList);
         QFETCH(CryptoState, expectedCrypto);
-        QFETCH(QList<ExpectedDialog>, expectedDialogs);
-        QFETCH(ContactPreferences, contactPreferences);
 
         FakeMessageQueueJob::sUnitTestResults.clear();
 
-        FakeITIPHandlerDialogDelegate::expectedWarningTwoActionsCancelDialogs = expectedDialogs;
-        TestableMailClient::preferences = contactPreferences;
-
         mPendingSignals = 1;
-        mMailClient->mailAttendees(incidence, identity, KCalendarCore::iTIPRequest, bccMe, attachment, transport);
+        MailClient::MailPrivacyFlags privacy;
+        privacy.setFlag(MailClient::MailPrivacySign, expectedCrypto == CryptoState::Signed);
+        privacy.setFlag(MailClient::MailPrivacyEncrypt, expectedCrypto == CryptoState::Encrypted);
+        mMailClient->mailAttendees(incidence, identity, KCalendarCore::iTIPRequest, bccMe, attachment, transport, privacy);
         waitForSignals();
 
         if (mLastResult != expectedResult) {
@@ -463,10 +380,6 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
                 QCOMPARE(unitTestResult.message->contentType(KMime::CreatePolicy::DontCreate)->mimeType(), "multipart/encrypted");
                 break;
             }
-        }
-
-        if (!FakeITIPHandlerDialogDelegate::expectedWarningTwoActionsCancelDialogs.empty()) {
-            QFAIL("An expected dialog wasn't seen");
         }
     }
 

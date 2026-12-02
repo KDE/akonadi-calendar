@@ -145,11 +145,11 @@ target_link_libraries(
         KF6::JobWidgets
         KF6::XmlGui
         KPim6::AkonadiContactCore
+        KPim6::AkonadiContactWidgets
         KPim6::AkonadiMime
         KPim6::MailTransport
-        KPim6::MessageCore
-        KPim6::MessageComposer
         KPim6::Libkleo
+        QGpgmeQt6
 )
 
 set_target_properties(

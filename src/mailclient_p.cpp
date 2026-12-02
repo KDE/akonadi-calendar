@@ -24,90 +24,36 @@
 #include <MailTransport/Transport>
 #include <MailTransport/TransportManager>
 
+#include <KMime/Content>
 #include <KMime/Headers>
+#include <KMime/Message>
 
-#include <QGpgME/ExportJob>
-#include <QGpgME/ImportJob>
+#include <QGpgME/EncryptJob>
 #include <QGpgME/Protocol>
-#include <gpgme++/context.h>
-#include <gpgme++/importresult.h>
-
-#include <gpgme.h>
-
-#include <MessageComposer/ComposerJob>
-#include <MessageComposer/ContactPreference>
-#include <MessageComposer/InfoPart>
-#include <MessageComposer/ItipPart>
-#include <MessageComposer/KeyResolver>
-#include <MessageComposer/MessageComposerSettings>
-#include <MessageComposer/Util>
-#include <MessageCore/AutocryptStorage>
+#include <QGpgME/SignEncryptJob>
+#include <QGpgME/SignJob>
+#include <gpgme++/encryptionresult.h>
+#include <gpgme++/signingresult.h>
 
 #include <Libkleo/Enum>
 #include <Libkleo/ExpiryChecker>
+#include <Libkleo/ExpiryCheckerConfig>
 #include <Libkleo/ExpiryCheckerSettings>
+#include <Libkleo/Formatting>
+#include <Libkleo/KeyResolver>
 
+#include <KConfigGroup>
+#include <KGuiItem>
 #include <KJob>
 #include <KLocalizedString>
 #include <KMessageBox>
+#include <KSharedConfig>
+#include <KStandardGuiItem>
 
-#include <QTemporaryDir>
+#include <QDateTime>
 
 using namespace Qt::Literals::StringLiterals;
 using namespace Akonadi;
-
-// Crypto-related helpers
-static Kleo::chrono::days encryptOwnKeyNearExpiryWarningThresholdInDays()
-{
-    if (!MessageComposer::MessageComposerSettings::self()->cryptoWarnWhenNearExpire()) {
-        return Kleo::chrono::days{-1};
-    }
-    const int num = MessageComposer::MessageComposerSettings::self()->cryptoWarnOwnEncrKeyNearExpiryThresholdDays();
-    return Kleo::chrono::days{qMax(1, num)};
-}
-
-static Kleo::chrono::days encryptKeyNearExpiryWarningThresholdInDays()
-{
-    if (!MessageComposer::MessageComposerSettings::self()->cryptoWarnWhenNearExpire()) {
-        return Kleo::chrono::days{-1};
-    }
-    const int num = MessageComposer::MessageComposerSettings::self()->cryptoWarnEncrKeyNearExpiryThresholdDays();
-    return Kleo::chrono::days{qMax(1, num)};
-}
-
-static Kleo::chrono::days encryptRootCertNearExpiryWarningThresholdInDays()
-{
-    if (!MessageComposer::MessageComposerSettings::self()->cryptoWarnWhenNearExpire()) {
-        return Kleo::chrono::days{-1};
-    }
-    const int num = MessageComposer::MessageComposerSettings::self()->cryptoWarnEncrRootNearExpiryThresholdDays();
-    return Kleo::chrono::days{qMax(1, num)};
-}
-
-static Kleo::chrono::days encryptChainCertNearExpiryWarningThresholdInDays()
-{
-    if (!MessageComposer::MessageComposerSettings::self()->cryptoWarnWhenNearExpire()) {
-        return Kleo::chrono::days{-1};
-    }
-    const int num = MessageComposer::MessageComposerSettings::self()->cryptoWarnEncrChaincertNearExpiryThresholdDays();
-    return Kleo::chrono::days{qMax(1, num)};
-}
-
-static bool cryptoWarningUnsigned(const KIdentityManagementCore::Identity &identity)
-{
-    if (identity.encryptionOverride()) {
-        return identity.warnNotSign();
-    }
-    return MessageComposer::MessageComposerSettings::self()->cryptoWarningUnsigned();
-}
-
-static bool cryptoWarningUnencrypted(const KIdentityManagementCore::Identity &identity)
-{
-    if (identity.encryptionOverride()) {
-        return identity.warnNotEncrypt();
-    }
-    return MessageComposer::MessageComposerSettings::self()->cryptoWarningUnencrypted();
-}
 
 static QStringList extractEmailAndNormalize(const QString &email)
 {
@@ -121,200 +67,7 @@ static QStringList extractEmailAndNormalize(const QString &email)
     return normalizedEmail;
 }
 
-void MailClient::setAkonadiLookupEnabled(bool enabled)
-{
-    mAkonadiLookupEnabled = enabled;
-}
-
-std::optional<MessageComposer::ContactPreference> MailClient::contactPreference([[maybe_unused]] const QString &address)
-{
-    return {};
-}
-
-void MailClient::populateKeyResolverContactsPreferences(MessageComposer::KeyResolver &keyResolver, const QStringList &addresses)
-{
-    for (const auto &address : addresses) {
-        if (const auto &pref = contactPreference(address); pref.has_value()) {
-            keyResolver.setContactPreferences(address, *pref);
-        }
-    }
-}
-
-static bool populateKeyResolverEncryptionKeys(MessageComposer::KeyResolver &keyResolver, const KIdentityManagementCore::Identity &identity)
-{
-    QStringList encryptToSelfKeys;
-    if (!identity.pgpEncryptionKey().isEmpty()) {
-        encryptToSelfKeys.push_back(QString::fromLatin1(identity.pgpEncryptionKey()));
-    }
-    if (!identity.smimeEncryptionKey().isEmpty()) {
-        encryptToSelfKeys.push_back(QString::fromLatin1(identity.smimeEncryptionKey()));
-    }
-    if (const auto result = keyResolver.setEncryptToSelfKeys(encryptToSelfKeys); result != MessageComposer::ResolverResult::Ok) {
-        qCWarning(AKONADICALENDAR_LOG) << "KeyResolver - failed to set encrypto-to-self keys, result:" << result;
-        return false;
-    }
-
-    return true;
-}
-
-static bool populateKeyResolverSigningKeys(MessageComposer::KeyResolver &keyResolver, const KIdentityManagementCore::Identity &identity)
-{
-    QStringList signingKeys;
-    if (!identity.pgpSigningKey().isEmpty()) {
-        signingKeys.push_back(QString::fromLatin1(identity.pgpSigningKey()));
-    }
-    if (!identity.smimeSigningKey().isEmpty()) {
-        signingKeys.push_back(QString::fromLatin1(identity.smimeSigningKey()));
-    }
-    qCDebug(AKONADICALENDAR_LOG) << "Settings signing keys:" << signingKeys;
-    if (const auto result = keyResolver.setSigningKeys(signingKeys); result != MessageComposer::ResolverResult::Ok) {
-        qCWarning(AKONADICALENDAR_LOG) << "KeyResolver - failed to set signing keys, result:" << result;
-        return false;
-    }
-
-    return true;
-}
-
-std::vector<std::unique_ptr<MessageComposer::ComposerJob>>
-MailClient::buildComposers(const KCalendarCore::IncidenceBase::Ptr &incidence, const KIdentityManagementCore::Identity &identity, const MessageData &msg)
-{
-    // TODO: Those should be set based on whether the user selects "Sign" or "Encrypt" options
-    // in the incidence editor (similar to the "Sign" and "Encrypt" actions in KMail composer).
-    // Right now we do NOT have those actions in the UI, so we keep the values to false so that
-    // signing/encryption depends purely on current identity and attendee signing and encryption
-    // preferences.
-    bool signSomething = msg.sign;
-    const bool doSignCompletely = msg.sign;
-    bool encryptSomething = msg.encrypt;
-    const bool doEncryptCompletely = msg.encrypt;
-
-    std::unique_ptr<ITIPHandlerDialogDelegate> const dialogDelegate(
-        mFactory->createITIPHanderDialogDelegate(qSharedPointerCast<KCalendarCore::Incidence>(incidence), KCalendarCore::iTIPMethod::iTIPNoMethod));
-
-    auto expiryChecker = std::make_shared<Kleo::ExpiryChecker>(Kleo::ExpiryCheckerSettings{encryptOwnKeyNearExpiryWarningThresholdInDays(),
-                                                                                           encryptKeyNearExpiryWarningThresholdInDays(),
-                                                                                           encryptRootCertNearExpiryWarningThresholdInDays(),
-                                                                                           encryptChainCertNearExpiryWarningThresholdInDays()});
-    MessageComposer::KeyResolver keyResolver(/* encToSelf */ true, showKeyApprovalDialog(), identity.pgpAutoEncrypt(), Kleo::AutoFormat, expiryChecker);
-
-    const auto recipients = msg.to + msg.cc;
-    populateKeyResolverContactsPreferences(keyResolver, recipients);
-
-    keyResolver.setAkonadiLookupEnabled(mAkonadiLookupEnabled);
-    keyResolver.setAutocryptEnabled(identity.autocryptEnabled());
-    keyResolver.setPrimaryRecipients(recipients);
-    if (msg.bccMe) {
-        keyResolver.setSecondaryRecipients({msg.from});
-    }
-
-    if (!populateKeyResolverEncryptionKeys(keyResolver, identity)) {
-        return {};
-    }
-    if (!populateKeyResolverSigningKeys(keyResolver, identity)) {
-        return {};
-    }
-
-    bool result = true;
-    bool canceled = false;
-    bool signAttachments = false;
-    bool encryptAttachments = false;
-
-    signSomething = determineWhetherToSign(doSignCompletely, &keyResolver, dialogDelegate.get(), identity, signSomething, signAttachments, result, canceled);
-    if (!result) {
-        qCDebug(AKONADICALENDAR_LOG) << "KeyResolver failed to resolve signing keys - " << (canceled ? "operation canceled" : "an error occurred");
-        return {};
-    }
-
-    encryptSomething = determineWhetherToEncrypt(doEncryptCompletely,
-                                                 &keyResolver,
-                                                 dialogDelegate.get(),
-                                                 identity,
-                                                 encryptSomething,
-                                                 signSomething,
-                                                 encryptAttachments,
-                                                 result,
-                                                 canceled);
-    if (!result) {
-        qCDebug(AKONADICALENDAR_LOG) << "KeyResolver failed to resolve encryption keys - " << (canceled ? "operation canceled" : "an error occurred");
-        return {};
-    }
-
-    std::vector<std::unique_ptr<MessageComposer::ComposerJob>> composerJobs;
-
-    if (!signSomething && !encryptSomething) {
-        auto &composerJob = composerJobs.emplace_back(std::make_unique<MessageComposer::ComposerJob>());
-        const auto preferredCrypto = Kleo::stringToCryptoMessageFormat(identity.preferredCryptoMessageFormat());
-        if (preferredCrypto & Kleo::OpenPGPMIMEFormat) {
-            composerJob->setAutocryptEnabled(identity.autocryptEnabled());
-            if (!keyResolver.encryptToSelfKeysFor(Kleo::OpenPGPMIMEFormat).empty()) {
-                composerJob->setSenderEncryptionKey(keyResolver.encryptToSelfKeysFor(Kleo::OpenPGPMIMEFormat)[0]);
-            }
-        }
-        return composerJobs;
-    }
-
-    const auto kpgpResult = keyResolver.resolveAllKeys(signSomething, encryptSomething);
-    if (kpgpResult == MessageComposer::ResolverResult::Canceled) {
-        qCDebug(AKONADICALENDAR_LOG) << "resolveAllKeys: one key resolution canceled by user";
-        return {};
-    } else if (kpgpResult != MessageComposer::ResolverResult::Ok) {
-        // TODO handle failure
-        qCDebug(AKONADICALENDAR_LOG) << "resolveAllKeys: failed to resolve keys! oh no";
-        return {};
-    }
-
-    if (encryptSomething || signSomething) {
-        for (auto concreteFormat : {Kleo::OpenPGPMIMEFormat, Kleo::SMIMEFormat, Kleo::SMIMEOpaqueFormat, Kleo::InlineOpenPGPFormat}) {
-            const auto encData = keyResolver.encryptionItems(concreteFormat);
-            if (encData.empty()) {
-                continue;
-            }
-
-            if (!(concreteFormat & Kleo::AutoFormat)) {
-                continue;
-            }
-
-            auto composerJob = std::make_unique<MessageComposer::ComposerJob>();
-
-            if (encryptSomething || identity.autocryptEnabled()) {
-                QList<std::pair<QStringList, std::vector<GpgME::Key>>> data; // clazy:exclude=container-inside-loop
-                data.reserve(encData.size());
-                for (const auto &info : encData) {
-                    data.push_back(std::make_pair(info.recipients, info.keys));
-                    qCDebug(AKONADICALENDAR_LOG) << "Resolved keys for:" << info.recipients;
-                }
-                composerJob->setEncryptionKeys(data);
-                if (concreteFormat & Kleo::OpenPGPMIMEFormat && identity.autocryptEnabled()) {
-                    composerJob->setAutocryptEnabled(true);
-                    composerJob->setSenderEncryptionKey(keyResolver.encryptToSelfKeysFor(concreteFormat)[0]);
-                    QTemporaryDir dir;
-                    bool const specialGnupgHome = addKeysToContext(dir.path(), data, keyResolver.useAutocrypt());
-                    if (specialGnupgHome) {
-                        dir.setAutoRemove(false);
-                        composerJob->setGnupgHome(dir.path());
-                    }
-                }
-            }
-
-            if (signSomething) {
-                // find signing keys for this format
-                composerJob->setSigningKeys(keyResolver.signingKeys(concreteFormat));
-            }
-
-            composerJob->setCryptoMessageFormat(concreteFormat);
-            composerJob->setSignAndEncrypt(signSomething, encryptSomething);
-
-            composerJobs.push_back(std::move(composerJob));
-        }
-    } else {
-        composerJobs.emplace_back(std::make_unique<MessageComposer::ComposerJob>());
-    }
-
-    return composerJobs;
-}
-
 void MailClient::queueMessage(const MailTransport::Transport *transport,
-                              const MessageComposer::ComposerJob *composerJob,
                               const KCalendarCore::IncidenceBase::Ptr &incidence,
                               const KIdentityManagementCore::Identity &identity,
                               const MessageData &msg,
@@ -343,13 +96,13 @@ void MailClient::queueMessage(const MailTransport::Transport *transport,
         qjob->addressAttribute().setFrom(
             KEmailAddress::extractEmailAddress(KEmailAddress::normalizeAddressesAndEncodeIdn(transport->senderOverwriteAddress())));
     } else {
-        qjob->addressAttribute().setFrom(KEmailAddress::extractEmailAddress(KEmailAddress::normalizeAddressesAndEncodeIdn(composerJob->infoPart()->from())));
+        qjob->addressAttribute().setFrom(KEmailAddress::extractEmailAddress(KEmailAddress::normalizeAddressesAndEncodeIdn(msg.from)));
     }
 
-    qjob->addressAttribute().setTo(MessageComposer::Util::cleanUpEmailListAndEncoding(composerJob->infoPart()->to()));
-    qjob->addressAttribute().setCc(MessageComposer::Util::cleanUpEmailListAndEncoding(composerJob->infoPart()->cc()));
+    qjob->addressAttribute().setTo(extractEmailAndNormalize(msg.to.join(u", "_s)));
+    qjob->addressAttribute().setCc(extractEmailAndNormalize(msg.cc.join(u", "_s)));
     if (msg.bccMe) {
-        qjob->addressAttribute().setBcc({qjob->addressAttribute().from()});
+        qjob->addressAttribute().setBcc(extractEmailAndNormalize(msg.from));
     }
 
     message->assemble();
@@ -498,130 +251,12 @@ void MailClient::mailTo(const KCalendarCore::IncidenceBase::Ptr &incidence,
     send(incidence, identity, msg, mailTransport);
 }
 
-void MailClient::populateComposer(MessageComposer::ComposerJob *composerJob, const MessageData &msg)
-{
-    // gather config values
-    KConfig config(u"kmail2rc"_s);
-    KConfigGroup const configGroup(&config, u"Invitations"_s);
-    const bool outlookConformInvitation = configGroup.readEntry("LegacyBodyInvites", false);
-
-    auto *infoPart = composerJob->infoPart();
-    infoPart->setCc(msg.cc);
-    infoPart->setTo(msg.to);
-    infoPart->setFrom(msg.from);
-    if (msg.bccMe) {
-        infoPart->setBcc({msg.from});
-    }
-    infoPart->setSubject(msg.subject);
-
-    // Set User-Agent
-    auto header = new KMime::Headers::Generic("User-Agent");
-    header->fromUnicodeString(u"KOrganizer %1"_s.arg(QStringLiteral(AKONADI_CALENDAR_VERSION)));
-    QList<KMime::Headers::Base *> extras;
-    extras.push_back(header);
-    infoPart->setExtraHeaders(extras);
-
-    auto *itipPart = composerJob->itipPart();
-    itipPart->setOutlookConformInvitation(outlookConformInvitation);
-    itipPart->setInvitationBody(msg.body);
-    itipPart->setInvitation(msg.attachment);
-    itipPart->setMethod(msg.method);
-}
-
-bool MailClient::addKeysToContext(const QString &gnupgHome,
-                                  const QList<std::pair<QStringList, std::vector<GpgME::Key>>> &data,
-                                  const std::map<QByteArray, QString> &autocryptMap)
-{
-    bool needSpecialContext = false;
-
-    for (const auto &p : data) {
-        for (const auto &k : p.second) {
-            const auto it = autocryptMap.find(k.primaryFingerprint());
-            if (it != autocryptMap.end()) {
-                needSpecialContext = true;
-                break;
-            }
-        }
-        if (needSpecialContext) {
-            break;
-        }
-    }
-
-    if (!needSpecialContext) {
-        return false;
-    }
-    const QGpgME::Protocol *proto(QGpgME::openpgp());
-
-    const auto storage = MessageCore::AutocryptStorage::self();
-    QEventLoop loop;
-    int runningJobs = 0;
-    for (const auto &p : data) {
-        for (const auto &k : p.second) {
-            const auto it = autocryptMap.find(k.primaryFingerprint());
-            if (it == autocryptMap.end()) {
-                qCDebug(AKONADICALENDAR_LOG) << "Adding " << k.primaryFingerprint() << "via Export/Import";
-                auto exportJob = proto->publicKeyExportJob(false);
-                // clazy reports this as a lambda-in-connect issue. false positive
-                connect(exportJob,
-                        &QGpgME::ExportJob::result,
-                        exportJob,
-                        [&gnupgHome, &proto, &runningJobs, &loop, &k](const GpgME::Error &result,
-                                                                      const QByteArray &keyData,
-                                                                      [[maybe_unused]] const QString &auditLogAsHtml,
-                                                                      [[maybe_unused]] const GpgME::Error &auditLogError) {
-                            if (result) {
-#if GPGME_VERSION_NUMBER >= 0x011800 // 1.24.0
-                                qCWarning(AKONADICALENDAR_LOG) << "Failed to export " << k.primaryFingerprint() << result.asStdString();
-#else
-                                qCWarning(AKONADICALENDAR_LOG) << "Failed to export " << k.primaryFingerprint() << result.asString();
-#endif
-                                --runningJobs;
-                                if (runningJobs < 1) {
-                                    loop.quit();
-                                }
-                            }
-
-                            auto importJob = proto->importJob();
-                            QGpgME::Job::context(importJob)->setEngineHomeDirectory(gnupgHome.toUtf8().constData());
-                            importJob->exec(keyData);
-                            importJob->deleteLater();
-                            --runningJobs;
-                            if (runningJobs < 1) {
-                                loop.quit();
-                            }
-                        });
-                QStringList patterns;
-                patterns << QString::fromUtf8(k.primaryFingerprint());
-                runningJobs++;
-                exportJob->setExportFlags(GpgME::Context::ExportMinimal);
-                exportJob->start(patterns);
-            } else {
-                qCDebug(AKONADICALENDAR_LOG) << "Adding " << k.primaryFingerprint() << "from Autocrypt storage";
-                const auto recipient = storage->getRecipient(it->second.toUtf8());
-                auto key = recipient->gpgKey();
-                auto keydata = recipient->gpgKeydata();
-                if (QByteArray(key.primaryFingerprint()) != QByteArray(k.primaryFingerprint())) {
-                    qCDebug(AKONADICALENDAR_LOG) << "Using gossipkey";
-                    keydata = recipient->gossipKeydata();
-                }
-                auto importJob = proto->importJob();
-                QGpgME::Job::context(importJob)->setEngineHomeDirectory(gnupgHome.toUtf8().constData());
-                const auto result = importJob->exec(keydata);
-                importJob->deleteLater();
-            }
-        }
-    }
-    loop.exec();
-    return true;
-}
-
 void MailClient::send(const KCalendarCore::IncidenceBase::Ptr &incidence,
                       const KIdentityManagementCore::Identity &identity,
                       const MessageData &_msg,
                       const QString &mailTransport)
 {
     if (!MailTransport::TransportManager::self()->showTransportCreationDialog(nullptr, MailTransport::TransportManager::IfNoTransportExists)) {
-        qCritical() << "Error while creating transport";
         Q_EMIT finished(ResultErrorCreatingTransport, i18n("Error while creating transport"));
         return;
     }
@@ -637,26 +272,346 @@ void MailClient::send(const KCalendarCore::IncidenceBase::Ptr &incidence,
                                  << msg.body << "\nAttachment:\n"
                                  << msg.attachment << "\nmailTransport: " << mailTransport << "\nidentity:" << identity.identityName();
 
-    const MailTransport::Transport *transport = MailTransport::TransportManager::self()->transportByName(mailTransport);
+    const auto *transport = MailTransport::TransportManager::self()->transportByName(mailTransport);
     if (!transport) {
         qCritical() << "Error fetching transport; mailTransport" << mailTransport << MailTransport::TransportManager::self()->defaultTransportName();
         Q_EMIT finished(ResultErrorFetchingTransport, i18n("Error fetching transport. Unable to send invitations"));
         return;
     }
 
-    auto composerJobs = buildComposers(incidence, identity, msg);
-    for (auto &composerJobPtr : composerJobs) {
-        populateComposer(composerJobPtr.get(), msg);
-        auto *composerJob = composerJobPtr.release();
-        QObject::connect(composerJob, &MessageComposer::ComposerJob::result, this, [this, transport, composerJob, incidence, identity, msg]() {
-            const auto resultMessageList = composerJob->resultMessages();
-            for (const auto &resultMessage : resultMessageList) {
-                queueMessage(transport, composerJob, incidence, identity, msg, resultMessage);
-            }
-            composerJob->deleteLater();
-        });
-        composerJob->start();
+    const auto settings = KSharedConfig::openConfig(u"mailcomposerrc"_s);
+    const KConfigGroup cryptoSettings(settings, u"Composer"_s);
+    const bool sign = msg.sign || identity.pgpAutoSign();
+    const bool encrypt = msg.encrypt || identity.pgpAutoEncrypt();
+    std::unique_ptr<ITIPHandlerDialogDelegate> dialogDelegate(
+        mFactory->createITIPHanderDialogDelegate(qSharedPointerCast<KCalendarCore::Incidence>(incidence), KCalendarCore::iTIPMethod::iTIPNoMethod));
+    const bool warnUnsigned = identity.encryptionOverride() ? identity.warnNotSign() : cryptoSettings.readEntry(u"crypto-warning-unsigned"_s, false);
+    if (!sign && warnUnsigned
+        && dialogDelegate->warningContinueCancel(i18n("This invitation will not be signed."),
+                                                 i18nc("@title:window", "Unsigned Invitation"),
+                                                 KGuiItem(i18nc("@action:button", "Send &Unsigned")))
+            == KMessageBox::Cancel) {
+        Q_EMIT finished(ResultCanceled, i18n("Sending the invitation was canceled."));
+        return;
     }
+    const bool warnUnencrypted = identity.encryptionOverride() ? identity.warnNotEncrypt() : cryptoSettings.readEntry(u"crypto-warning-unencrypted"_s, false);
+    if (!encrypt && warnUnencrypted
+        && dialogDelegate->warningContinueCancel(i18n("This invitation will not be encrypted."),
+                                                 i18nc("@title:window", "Unencrypted Invitation"),
+                                                 KGuiItem(i18nc("@action:button", "Send &Unencrypted")))
+            == KMessageBox::Cancel) {
+        Q_EMIT finished(ResultCanceled, i18n("Sending the invitation was canceled."));
+        return;
+    }
+    composeAndQueue(transport, incidence, identity, msg);
+}
+
+static std::unique_ptr<KMime::Content> createInvitationContent(const QString &body, const QString &attachment, const QString &method)
+{
+    auto content = std::make_unique<KMime::Content>();
+    if (attachment.isEmpty()) {
+        content->contentType()->setMimeType("text/plain"_ba);
+        content->contentType()->setCharset("utf-8"_ba);
+        content->contentTransferEncoding()->setEncoding(KMime::Headers::CEquPr);
+        content->contentDisposition()->setDisposition(KMime::Headers::CDinline);
+        content->setBody(KMime::CRLFtoLF(body.toUtf8()));
+        content->assemble();
+        return content;
+    }
+
+    auto bodyPart = std::make_unique<KMime::Content>();
+    bodyPart->contentType()->setMimeType("text/plain"_ba);
+    bodyPart->contentType()->setCharset("utf-8"_ba);
+    bodyPart->contentTransferEncoding()->setEncoding(KMime::Headers::CEquPr);
+    bodyPart->contentDisposition()->setDisposition(KMime::Headers::CDinline);
+    bodyPart->setBody(KMime::CRLFtoLF(body.toUtf8()));
+    content->contentType()->setMimeType("multipart/alternative"_ba);
+    content->contentType()->setBoundary(KMime::multiPartBoundary());
+    content->appendContent(std::move(bodyPart));
+
+    auto calendarPart = std::make_unique<KMime::Content>();
+    calendarPart->contentType()->setMimeType("text/calendar"_ba);
+    calendarPart->contentType()->setCharset("utf-8"_ba);
+    calendarPart->contentType()->setParameter("method"_ba, method);
+    calendarPart->contentTransferEncoding()->setEncoding(KMime::Headers::CEquPr);
+    calendarPart->contentDisposition()->setDisposition(KMime::Headers::CDinline);
+    calendarPart->setBody(KMime::CRLFtoLF(attachment.toUtf8()));
+    content->appendContent(std::move(calendarPart));
+    content->assemble();
+    return content;
+}
+
+static std::shared_ptr<KMime::Message>
+createMessageHeaders(const QString &from, const QStringList &to, const QStringList &cc, bool bccMe, const QString &subject)
+{
+    auto message = std::make_shared<KMime::Message>();
+    message->userAgent()->fromUnicodeString(u"KOrganizer/%1"_s.arg(QString::fromLatin1(AKONADI_CALENDAR_VERSION)));
+    message->from()->fromUnicodeString(from);
+    message->to()->fromUnicodeString(to.join(u", "_s));
+    message->cc()->fromUnicodeString(cc.join(u", "_s));
+    if (bccMe) {
+        message->bcc()->fromUnicodeString(from);
+    }
+    message->date()->setDateTime(QDateTime::currentDateTime());
+    message->subject()->fromUnicodeString(subject);
+    return message;
+}
+
+static void attachEntity(KMime::Message &message, const KMime::Content &entity)
+{
+    message.contentType()->from7BitString(entity.contentType()->as7BitString());
+    if (entity.contents().empty()) {
+        message.setBody(entity.body());
+        return;
+    }
+    for (const auto *part : entity.contents()) {
+        message.appendContent(part->clone());
+    }
+}
+
+static void clearMessageBody(KMime::Message &message)
+{
+    const auto children = message.contents();
+    for (auto *child : children) {
+        message.takeContent(child);
+    }
+    message.setBody({});
+}
+
+static void setCryptoEntity(KMime::Message &message,
+                            const KMime::Content &original,
+                            const QByteArray &output,
+                            GpgME::Protocol protocol,
+                            bool sign,
+                            bool encrypt,
+                            const QByteArray &hashAlgorithm)
+{
+    clearMessageBody(message);
+    const bool openPgp = protocol == GpgME::OpenPGP;
+    if (encrypt && !openPgp) {
+        auto contentType = message.contentType();
+        contentType->setMimeType("application/pkcs7-mime"_ba);
+        contentType->setParameter("smime-type"_ba, u"enveloped-data"_s);
+        contentType->setParameter("name"_ba, u"smime.p7m"_s);
+        message.contentDisposition()->setDisposition(KMime::Headers::CDattachment);
+        message.contentDisposition()->setFilename(u"smime.p7m"_s);
+        message.contentTransferEncoding()->setEncoding(KMime::Headers::CEbase64);
+        message.setBody(output);
+        return;
+    }
+
+    if (sign) {
+        auto contentType = message.contentType();
+        contentType->setMimeType("multipart/signed"_ba);
+        contentType->setBoundary(KMime::multiPartBoundary());
+        contentType->setParameter("protocol"_ba, openPgp ? u"application/pgp-signature"_s : u"application/pkcs7-signature"_s);
+        contentType->setParameter("micalg"_ba,
+                                  openPgp ? u"pgp-"_s + QString::fromLatin1(hashAlgorithm).toLower() : QString::fromLatin1(hashAlgorithm).toLower());
+        message.appendContent(original.clone());
+        auto signature = std::make_unique<KMime::Content>();
+        signature->contentType()->setMimeType(openPgp ? "application/pgp-signature"_ba : "application/pkcs7-signature"_ba);
+        signature->contentDisposition()->setDisposition(KMime::Headers::CDattachment);
+        signature->contentDisposition()->setFilename(openPgp ? u"signature.asc"_s : u"smime.p7s"_s);
+        signature->contentTransferEncoding()->setEncoding(openPgp ? KMime::Headers::CE7Bit : KMime::Headers::CEbase64);
+        signature->setBody(output);
+        message.appendContent(std::move(signature));
+        return;
+    }
+
+    auto contentType = message.contentType();
+    contentType->setMimeType("multipart/encrypted"_ba);
+    contentType->setBoundary(KMime::multiPartBoundary());
+    contentType->setParameter("protocol"_ba, u"application/pgp-encrypted"_s);
+    auto version = std::make_unique<KMime::Content>();
+    version->contentType()->setMimeType("application/pgp-encrypted"_ba);
+    version->contentDisposition()->setDisposition(KMime::Headers::CDattachment);
+    version->contentTransferEncoding()->setEncoding(KMime::Headers::CE7Bit);
+    version->setBody("Version: 1"_ba);
+    message.appendContent(std::move(version));
+    auto ciphertext = std::make_unique<KMime::Content>();
+    ciphertext->contentType()->setMimeType("application/octet-stream"_ba);
+    ciphertext->contentDisposition()->setDisposition(KMime::Headers::CDattachment);
+    ciphertext->contentDisposition()->setFilename(u"encrypted.asc"_s);
+    ciphertext->contentTransferEncoding()->setEncoding(KMime::Headers::CE7Bit);
+    ciphertext->setBody(output);
+    message.appendContent(std::move(ciphertext));
+}
+
+void MailClient::composeAndQueue(const MailTransport::Transport *transport,
+                                 const KCalendarCore::IncidenceBase::Ptr &incidence,
+                                 const KIdentityManagementCore::Identity &identity,
+                                 const MessageData &msg)
+{
+    std::shared_ptr<KMime::Content> content = createInvitationContent(msg.body, msg.attachment, msg.method);
+    auto message = createMessageHeaders(msg.from, msg.to, msg.cc, msg.bccMe, msg.subject);
+
+    const bool sign = msg.sign || identity.pgpAutoSign();
+    const bool encrypt = msg.encrypt || identity.pgpAutoEncrypt();
+    if (!sign && !encrypt) {
+        attachEntity(*message, *content);
+        queueMessage(transport, incidence, identity, msg, message);
+        return;
+    }
+
+    auto resolver = new Kleo::KeyResolver(encrypt, sign, GpgME::UnknownProtocol, false);
+    resolver->setSender(KEmailAddress::extractEmailAddress(KEmailAddress::normalizeAddressesAndEncodeIdn(msg.from)));
+    resolver->setRecipients(msg.to + msg.cc);
+    QStringList signingKeys;
+    if (!identity.pgpSigningKey().isEmpty()) {
+        signingKeys.push_back(QString::fromLatin1(identity.pgpSigningKey()));
+    }
+    if (!identity.smimeSigningKey().isEmpty()) {
+        signingKeys.push_back(QString::fromLatin1(identity.smimeSigningKey()));
+    }
+    resolver->setSigningKeys(signingKeys);
+    resolver->setPreferredProtocol(identity.preferredCryptoMessageFormat().contains(u"smime"_s, Qt::CaseInsensitive) ? GpgME::CMS : GpgME::OpenPGP);
+
+    QMap<GpgME::Protocol, QMap<QString, QStringList>> keyOverrides;
+    if (!identity.pgpEncryptionKey().isEmpty()) {
+        keyOverrides[GpgME::OpenPGP][msg.from].push_back(QString::fromLatin1(identity.pgpEncryptionKey()));
+    }
+    if (!identity.smimeEncryptionKey().isEmpty()) {
+        keyOverrides[GpgME::CMS][msg.from].push_back(QString::fromLatin1(identity.smimeEncryptionKey()));
+    }
+    resolver->setOverrideKeys(keyOverrides);
+    connect(
+        resolver,
+        &Kleo::KeyResolver::keysResolved,
+        this,
+        [this, resolver, transport, incidence, identity, msg, content = std::move(content), message, sign, encrypt](bool success, bool) {
+            if (!success) {
+                Q_EMIT finished(ResultQueueJobError, i18n("Could not resolve cryptographic keys for the invitation."));
+                resolver->deleteLater();
+                return;
+            }
+            const auto solution = resolver->result();
+            resolver->deleteLater();
+            const auto protocol = solution.protocol;
+            if (protocol != GpgME::OpenPGP && protocol != GpgME::CMS) {
+                Q_EMIT finished(ResultQueueJobError, i18n("No supported cryptographic protocol was selected."));
+                return;
+            }
+
+            const auto config = KSharedConfig::openConfig(u"mailcomposerrc"_s);
+            const KConfigGroup cryptoSettings(config, u"Composer"_s);
+            if (cryptoSettings.readEntry(u"crypto-warn-when-near-expire"_s, true)) {
+                Kleo::ExpiryChecker expiryChecker{Kleo::ExpiryCheckerConfig{}.settings()};
+                bool continueSending = true;
+                connect(&expiryChecker,
+                        &Kleo::ExpiryChecker::expiryMessage,
+                        this,
+                        [&continueSending](const GpgME::Key &, const QString &warning, Kleo::ExpiryChecker::ExpiryInformation, bool) {
+                            if (KMessageBox::warningContinueCancel(nullptr,
+                                                                   warning,
+                                                                   i18nc("@title:window", "Key Expiry Warning"),
+                                                                   KStandardGuiItem::cont(),
+                                                                   KStandardGuiItem::cancel())
+                                == KMessageBox::Cancel) {
+                                continueSending = false;
+                            }
+                        });
+                for (const auto &key : solution.signingKeys) {
+                    expiryChecker.checkKey(key, Kleo::ExpiryChecker::OwnSigningKey);
+                }
+                const auto sender = KEmailAddress::extractEmailAddress(KEmailAddress::normalizeAddressesAndEncodeIdn(msg.from));
+                for (auto it = solution.encryptionKeys.cbegin(); it != solution.encryptionKeys.cend(); ++it) {
+                    const bool isOwnKey = it.key().compare(sender, Qt::CaseInsensitive) == 0;
+                    const auto flags = isOwnKey ? Kleo::ExpiryChecker::OwnEncryptionKey
+                                                : Kleo::ExpiryChecker::CheckFlags(Kleo::ExpiryChecker::EncryptionKey | Kleo::ExpiryChecker::CheckChain);
+                    for (const auto &key : it.value()) {
+                        expiryChecker.checkKey(key, flags);
+                    }
+                }
+                if (!continueSending) {
+                    Q_EMIT finished(ResultCanceled, i18n("Sending the invitation was canceled."));
+                    return;
+                }
+            }
+
+            std::vector<GpgME::Key> recipients;
+            for (const auto &keys : solution.encryptionKeys) {
+                for (const auto &key : keys) {
+                    recipients.push_back(key);
+                }
+            }
+            const auto clearText = KMime::LFtoCRLF(content->encodedContent());
+            const auto *cryptoProtocol = protocol == GpgME::OpenPGP ? QGpgME::openpgp() : QGpgME::smime();
+            auto finishWithCrypto = [this, transport, incidence, identity, msg, content, message, protocol, sign, encrypt](const QByteArray &output,
+                                                                                                                           const QByteArray &hashAlgorithm) {
+                setCryptoEntity(*message, *content, output, protocol, sign, encrypt, hashAlgorithm);
+                queueMessage(transport, incidence, identity, msg, message);
+            };
+            auto failCrypto = [this](const GpgME::Error &error) {
+                Q_EMIT finished(ResultQueueJobError, Kleo::Formatting::errorAsString(error));
+            };
+
+            if (sign && encrypt) {
+                auto job = cryptoProtocol->signEncryptJob(protocol == GpgME::OpenPGP, false);
+                connect(job,
+                        &QGpgME::SignEncryptJob::result,
+                        this,
+                        [finishWithCrypto, failCrypto](const GpgME::SigningResult &signingResult,
+                                                       const GpgME::EncryptionResult &encryptionResult,
+                                                       const QByteArray &cipherText,
+                                                       const QString &,
+                                                       const GpgME::Error &) {
+                            if (signingResult.error()) {
+                                failCrypto(signingResult.error());
+                                return;
+                            }
+                            if (encryptionResult.error()) {
+                                failCrypto(encryptionResult.error());
+                                return;
+                            }
+                            const auto hash = signingResult.createdSignature(0).hashAlgorithmAsString();
+                            finishWithCrypto(cipherText, hash);
+                        });
+                const auto error = job->start(solution.signingKeys, recipients, clearText, false);
+                if (error.code()) {
+                    failCrypto(error);
+                }
+            } else if (sign) {
+                auto job = cryptoProtocol->signJob(protocol == GpgME::OpenPGP, false);
+                if (protocol == GpgME::CMS) {
+                    job->setOutputIsBase64Encoded(true);
+                }
+                connect(job,
+                        &QGpgME::SignJob::result,
+                        this,
+                        [finishWithCrypto, failCrypto](const GpgME::SigningResult &result, const QByteArray &signature, const QString &, const GpgME::Error &) {
+                            if (result.error()) {
+                                failCrypto(result.error());
+                                return;
+                            }
+                            finishWithCrypto(signature, result.createdSignature(0).hashAlgorithmAsString());
+                        });
+                const auto error = job->start(solution.signingKeys, clearText, GpgME::Detached);
+                if (error.code()) {
+                    failCrypto(error);
+                }
+            } else {
+                auto job = cryptoProtocol->encryptJob(protocol == GpgME::OpenPGP, false);
+                if (protocol == GpgME::CMS) {
+                    job->setOutputIsBase64Encoded(true);
+                }
+                connect(
+                    job,
+                    &QGpgME::EncryptJob::result,
+                    this,
+                    [finishWithCrypto, failCrypto](const GpgME::EncryptionResult &result, const QByteArray &cipherText, const QString &, const GpgME::Error &) {
+                        if (result.error()) {
+                            failCrypto(result.error());
+                            return;
+                        }
+                        finishWithCrypto(cipherText, {});
+                    });
+                const auto error = job->start(recipients, clearText, false);
+                if (error.code()) {
+                    failCrypto(error);
+                }
+            }
+        });
+    resolver->start(showKeyApprovalDialog(), nullptr);
 }
 
 void MailClient::handleQueueJobFinished(KJob *job)
@@ -669,274 +624,11 @@ void MailClient::handleQueueJobFinished(KJob *job)
     }
 }
 
-bool MailClient::determineWhetherToSign(bool doSignCompletely,
-                                        MessageComposer::KeyResolver *keyResolver,
-                                        ITIPHandlerDialogDelegate *dialogDelegate,
-                                        const KIdentityManagementCore::Identity &identity,
-                                        bool signSomething,
-                                        bool &signAttachments,
-                                        bool &result,
-                                        bool &canceled)
-{
-    bool sign = false;
-    switch (keyResolver->checkSigningPreferences(signSomething)) {
-    case Kleo::DoIt:
-        if (!signSomething) {
-            signAttachments = true;
-            return true;
-        }
-        sign = true;
-        break;
-    case Kleo::DontDoIt:
-        sign = false;
-        break;
-    case Kleo::AskOpportunistic:
-        assert(0);
-    case Kleo::Ask: {
-        // the user wants to be asked or has to be asked
-        const QString msg = i18n(
-            "Examination of the recipient's signing preferences "
-            "yielded that you be asked whether or not to sign "
-            "this message.\n"
-            "Sign this message?");
-        switch (dialogDelegate->warningTwoActionsCancel(msg,
-                                                        i18n("Sign Message?"),
-                                                        KGuiItem(i18nc("to sign", "&Sign")),
-                                                        KGuiItem(i18nc("@action:button", "Do &Not Sign")))) {
-        case ITIPHandlerDialogDelegate::CancelAction:
-            result = false;
-            canceled = true;
-            return false;
-        case ITIPHandlerDialogDelegate::PrimaryAction:
-            signAttachments = true;
-            return true;
-        case ITIPHandlerDialogDelegate::SecondaryAction:
-            signAttachments = false;
-            return false;
-        default:
-            qCWarning(AKONADICALENDAR_LOG) << "Unhandled MessageBox response";
-            return false;
-        }
-        break;
-    }
-    case Kleo::Conflict: {
-        // warn the user that there are conflicting signing preferences
-        const QString msg = i18n(
-            "There are conflicting signing preferences "
-            "for these recipients.\n"
-            "Sign this message?");
-        switch (dialogDelegate->warningTwoActionsCancel(msg,
-                                                        i18n("Sign Message?"),
-                                                        KGuiItem(i18nc("to sign", "&Sign")),
-                                                        KGuiItem(i18nc("@action:button", "Do &Not Sign")))) {
-        case ITIPHandlerDialogDelegate::CancelAction:
-            result = false;
-            canceled = true;
-            return false;
-        case ITIPHandlerDialogDelegate::PrimaryAction:
-            signAttachments = true;
-            return true;
-        case ITIPHandlerDialogDelegate::SecondaryAction:
-            signAttachments = false;
-            return false;
-        default:
-            qCWarning(AKONADICALENDAR_LOG) << "Unhandled MessageBox response";
-            return false;
-        }
-        break;
-    }
-    case Kleo::Impossible: {
-        const QString msg = i18n(
-            "You have requested to sign this message, "
-            "but no valid signing keys have been configured "
-            "for this identity.");
-        if (dialogDelegate->warningContinueCancel(msg, i18nc("@title:window", "Send Unsigned?"), KGuiItem(i18nc("@action:button", "Send &Unsigned")))
-            == KMessageBox::Cancel) {
-            result = false;
-            return false;
-        } else {
-            signAttachments = false;
-            return false;
-        }
-    }
-    }
-
-    if (!sign || !doSignCompletely) {
-        if (cryptoWarningUnsigned(identity)) {
-            const QString msg = sign && !doSignCompletely ? i18n(
-                                                                "Some parts of this message will not be signed.\n"
-                                                                "Sending only partially signed messages might violate site policy.\n"
-                                                                "Sign all parts instead?") // oh, I hate this...
-                                                          : i18n(
-                                                                "This message will not be signed.\n"
-                                                                "Sending unsigned message might violate site policy.\n"
-                                                                "Sign message instead?"); // oh, I hate this...
-            const QString buttonText = sign && !doSignCompletely ? i18n("&Sign All Parts") : i18n("&Sign");
-            switch (dialogDelegate->warningTwoActionsCancel(msg,
-                                                            i18nc("@title:window", "Unsigned-Message Warning"),
-                                                            KGuiItem(buttonText),
-                                                            KGuiItem(i18nc("@action:button", "Send &As Is")))) {
-            case ITIPHandlerDialogDelegate::CancelAction:
-                result = false;
-                canceled = true;
-                return false;
-            case ITIPHandlerDialogDelegate::PrimaryAction:
-                signAttachments = true;
-                return true;
-            case ITIPHandlerDialogDelegate::SecondaryAction:
-                return sign || doSignCompletely;
-            default:
-                qCWarning(AKONADICALENDAR_LOG) << "Unhandled MessageBox response";
-                return false;
-            }
-        }
-    }
-    return sign || doSignCompletely;
-}
-
-bool MailClient::determineWhetherToEncrypt(bool doEncryptCompletely,
-                                           MessageComposer::KeyResolver *keyResolver,
-                                           ITIPHandlerDialogDelegate *dialogDelegate,
-                                           const KIdentityManagementCore::Identity &identity,
-                                           bool encryptSomething,
-                                           bool signSomething,
-                                           bool &encryptAttachments,
-                                           bool &result,
-                                           bool &canceled)
-{
-    bool encrypt = false;
-    bool opportunistic = false;
-
-    const auto encryptionPrefs = keyResolver->checkEncryptionPreferences(encryptSomething);
-    qDebug() << "DetermineWhetherToEncrypt:" << encryptionPrefs;
-
-    switch (encryptionPrefs) {
-    case Kleo::DoIt:
-        if (!encryptSomething) {
-            encryptAttachments = true;
-            return true;
-        }
-        encrypt = true;
-        break;
-    case Kleo::DontDoIt:
-        encrypt = false;
-        break;
-    case Kleo::AskOpportunistic:
-        opportunistic = true;
-        // fall through...
-        [[fallthrough]];
-    case Kleo::Ask: {
-        // the user wants to be asked or has to be asked
-        const QString msg = opportunistic ? i18n(
-                                                "Valid trusted encryption keys were found for all recipients.\n"
-                                                "Encrypt this message?")
-                                          : i18n(
-                                                "Examination of the recipient's encryption preferences "
-                                                "yielded that you be asked whether or not to encrypt "
-                                                "this message.\n"
-                                                "Encrypt this message?");
-        switch (dialogDelegate->warningTwoActionsCancel(msg,
-                                                        i18nc("@title:window", "Encrypt Message?"),
-                                                        KGuiItem(signSomething ? i18n("Sign && &Encrypt") : i18n("&Encrypt")),
-                                                        KGuiItem(signSomething ? i18n("&Sign Only") : i18n("&Send As-Is")))) {
-        case ITIPHandlerDialogDelegate::CancelAction:
-            result = false;
-            canceled = true;
-            return false;
-        case ITIPHandlerDialogDelegate::PrimaryAction:
-            encryptAttachments = true;
-            return true;
-        case ITIPHandlerDialogDelegate::SecondaryAction:
-            encryptAttachments = false;
-            return false;
-        default:
-            qCWarning(AKONADICALENDAR_LOG) << "Unhandled MessageBox response";
-            return false;
-        }
-        break;
-    }
-    case Kleo::Conflict: {
-        // warn the user that there are conflicting encryption preferences
-        const QString msg = i18n(
-            "There are conflicting encryption preferences "
-            "for these recipients.\n"
-            "Encrypt this message?");
-        switch (dialogDelegate->warningTwoActionsCancel(msg,
-                                                        i18n("Encrypt Message?"),
-                                                        KGuiItem(i18nc("@action:button", "&Encrypt")),
-                                                        KGuiItem(i18nc("@action:button", "Do &Not Encrypt")))) {
-        case ITIPHandlerDialogDelegate::CancelAction:
-            result = false;
-            canceled = true;
-            return false;
-        case ITIPHandlerDialogDelegate::PrimaryAction:
-            encryptAttachments = true;
-            return true;
-        case ITIPHandlerDialogDelegate::SecondaryAction:
-            encryptAttachments = false;
-            return false;
-        default:
-            qCWarning(AKONADICALENDAR_LOG) << "Unhandled MessageBox response";
-            return false;
-        }
-        break;
-    }
-    case Kleo::Impossible: {
-        const QString msg = i18n(
-            "You have requested to encrypt this message, "
-            "and to encrypt a copy to yourself, "
-            "but no valid trusted encryption keys have been "
-            "configured for this identity.");
-        if (dialogDelegate->warningContinueCancel(msg, i18n("Send Unencrypted?"), KGuiItem(i18nc("@action:button", "Send &Unencrypted")))
-            == ITIPHandlerDialogDelegate::CancelAction) {
-            result = false;
-            return false;
-        } else {
-            encryptAttachments = false;
-            return false;
-        }
-    }
-    }
-
-    if (!encrypt || !doEncryptCompletely) {
-        if (cryptoWarningUnencrypted(identity)) {
-            const QString msg = !doEncryptCompletely ? i18n(
-                                                           "Some parts of this message will not be encrypted.\n"
-                                                           "Sending only partially encrypted messages might violate "
-                                                           "site policy and/or leak sensitive information.\n"
-                                                           "Encrypt all parts instead?") // oh, I hate this...
-                                                     : i18n(
-                                                           "This message will not be encrypted.\n"
-                                                           "Sending unencrypted messages might violate site policy and/or "
-                                                           "leak sensitive information.\n"
-                                                           "Encrypt messages instead?"); // oh, I hate this...
-            const QString buttonText = !doEncryptCompletely ? i18n("&Encrypt All Parts") : i18n("&Encrypt");
-            switch (dialogDelegate->warningTwoActionsCancel(msg,
-                                                            i18n("Unencrypted Message Warning"),
-                                                            KGuiItem(buttonText),
-                                                            KGuiItem(signSomething ? i18n("&Sign Only") : i18n("&Send As-Is")))) {
-            case ITIPHandlerDialogDelegate::CancelAction:
-                result = false;
-                canceled = true;
-                return false;
-            case ITIPHandlerDialogDelegate::PrimaryAction:
-                encryptAttachments = true;
-                return true;
-            case ITIPHandlerDialogDelegate::SecondaryAction:
-                return encrypt || doEncryptCompletely;
-            default:
-                qCWarning(AKONADICALENDAR_LOG) << "Unhandled MessageBox response";
-                return false;
-            }
-        }
-    }
-
-    return encrypt || doEncryptCompletely;
-}
-
 bool MailClient::showKeyApprovalDialog() const
 {
-    return MessageComposer::MessageComposerSettings::self()->cryptoShowKeysForApproval();
+    const auto config = KSharedConfig::openConfig(u"mailcomposerrc"_s);
+    const KConfigGroup settings(config, u"Composer"_s);
+    return settings.readEntry(u"crypto-show-keys-for-approval"_s, true);
 }
 
 #include "moc_mailclient_p.cpp"

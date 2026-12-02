@@ -53,7 +53,10 @@ if(AKONADI_ICAL_RESOURCE)
             KF6::Contacts
             KPim6::AkonadiMime
             KPim6::IdentityManagementCore
-            KPim6::MessageComposer
+            KPim6::Libkleo
+            KPim6::MailTransport
+            QGpgmeQt6
+            KF6::ConfigCore
     )
     add_gpg_crypto_akonadi_test( mailclienttest "mailclienttest")
 endif()

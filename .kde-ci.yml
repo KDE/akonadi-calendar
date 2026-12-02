@@ -15,7 +15,7 @@ Dependencies:
       'pim/akonadi-contacts': '@same'
       'pim/kidentitymanagement': '@same'
       'pim/kmailtransport': '@same'
-      'pim/messagelib': '@same'
+      'pim/libkleo': '@same'
 
 Options:
   require-passing-tests-on: ['Linux', 'FreeBSD']
