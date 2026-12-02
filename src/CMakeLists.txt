@@ -30,6 +30,8 @@ target_sources(
         etmcalendar.cpp
         etmcalendar.h
         etmcalendar_p.h
+        etmcalendaractivitiessortfilterproxymodel.h
+        etmcalendaractivitiessortfilterproxymodel.cpp
         fetchjobcalendar.cpp
         fetchjobcalendar.h
         fetchjobcalendar_p.h

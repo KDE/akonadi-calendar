@@ -20,7 +20,7 @@ namespace Akonadi
 class Monitor;
 class ETMCalendarPrivate;
 class EntityTreeModel;
-
+class AccountActivitiesAbstract;
 /*!
  * \brief A KCalendarCore::Calendar that uses an EntityTreeModel to populate itself.
  *
@@ -156,6 +156,13 @@ public:
      * \sa setCollectionFilteringEnabled()
      */
     [[nodiscard]] bool collectionFilteringEnabled() const;
+
+    /*!
+     * Sets \a accountActivities, used to hide incidences of resources
+     * that are not enabled in the current activity.
+     * \since 6.9
+     */
+    void setAccountActivities(Akonadi::AccountActivitiesAbstract *accountActivities);
 
 Q_SIGNALS:
     // NOLINTBEGIN(readability-inconsistent-declaration-parameter-name)
