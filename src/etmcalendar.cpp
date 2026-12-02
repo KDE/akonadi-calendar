@@ -12,6 +12,7 @@
 #include "calfilterpartstatusproxymodel.h"
 #include "calfilterproxymodel.h"
 #include "etmcalendar_p.h"
+#include "etmcalendaractivitiessortfilterproxymodel.h"
 #include "kcolumnfilterproxymodel_p.h"
 
 #include <Akonadi/CollectionFilterProxyModel>
@@ -149,9 +150,12 @@ void ETMCalendarPrivate::setupFilteredETM()
     mSelectionProxy->setFilterBehavior(KSelectionProxyModel::ChildrenOfExactSelection);
     mSelectionProxy->setSourceModel(mETM.data());
 
+    mETMCalendarActivitiesSortFilterProxyModel = new ETMCalendarActivitiesSortFilterProxyModel(this);
+    mETMCalendarActivitiesSortFilterProxyModel->setSourceModel(mSelectionProxy);
+
     mCalFilterProxyModel = new CalFilterProxyModel(this);
     mCalFilterProxyModel->setFilter(q->filter());
-    mCalFilterProxyModel->setSourceModel(mSelectionProxy);
+    mCalFilterProxyModel->setSourceModel(mETMCalendarActivitiesSortFilterProxyModel);
     mCalFilterProxyModel->setObjectName("KCalendarCore::CalFilter filtering"_L1);
 
     mCalFilterPartStatusProxyModel = new CalFilterPartStatusProxyModel(this);
@@ -548,6 +552,12 @@ bool ETMCalendar::collectionFilteringEnabled() const
 {
     Q_D(const ETMCalendar);
     return d->mCollectionFilteringEnabled;
+}
+
+void ETMCalendar::setAccountActivities(AccountActivitiesAbstract *accountActivities)
+{
+    Q_D(ETMCalendar);
+    d->mETMCalendarActivitiesSortFilterProxyModel->setAccountActivities(accountActivities);
 }
 
 void ETMCalendarPrivate::updateLoadingState()

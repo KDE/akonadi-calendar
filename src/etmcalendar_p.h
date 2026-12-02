@@ -24,11 +24,13 @@ class KSelectionProxyModel;
 using namespace Qt::Literals::StringLiterals;
 namespace Akonadi
 {
+class AccountActivitiesAbstract;
 class EntityTreeModel;
 class EntityMimeTypeFilterModel;
 class CollectionFilterProxyModel;
 class CalFilterProxyModel;
 class CalFilterPartStatusProxyModel;
+class ETMCalendarActivitiesSortFilterProxyModel;
 
 static bool isStructuralCollection(const Akonadi::Collection &collection)
 {
@@ -131,6 +133,7 @@ public:
     bool mCollectionFilteringEnabled = true;
     QSet<Akonadi::Collection::Id> mPopulatedCollectionIds;
     QStringList mMimeTypes;
+    Akonadi::ETMCalendarActivitiesSortFilterProxyModel *mETMCalendarActivitiesSortFilterProxyModel = nullptr;
 
 private:
     ETMCalendar *const q;
