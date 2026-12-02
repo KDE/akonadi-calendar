@@ -110,4 +110,8 @@ ecm_installed_library_check_include_strings(KPim6AkonadiCalendarCore
     PREFIX Akonadi
 )
 
-ecm_generate_qdoc(KPim6AkonadiCalendarCore akonadicalendarcore.qdocconf)
+ecm_generate_qdoc(KPim6AkonadiCalendarCore akonadicalendarcore.qdocconf
+    HEADERS
+        ${AkonadiCalendarCore_HEADERS}
+        akonadicalendarcore_qdocmoduleheader.h
+)
