@@ -542,7 +542,7 @@ void IncidenceTreeModelPrivate::onModelAboutToBeReset()
 
 void IncidenceTreeModelPrivate::onModelReset()
 {
-    reset(/**silent=*/false);
+    reset(/**silent=*/true);
     q->endResetModel();
 }
 
