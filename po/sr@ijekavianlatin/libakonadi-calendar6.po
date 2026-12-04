@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libakonadi-calendar5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:04+0000\n"
+"POT-Creation-Date: 2026-12-04 01:02+0000\n"
 "PO-Revision-Date: 2017-12-17 18:01+0100\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -308,7 +308,7 @@ msgstr ""
 "njegovdomen.rs neće proći."
 
 #: calendarutils.cpp:103 calendarutils.cpp:120 calendarutils.cpp:168
-#: todomodel.cpp:488
+#: todomodel.cpp:484
 #, fuzzy, kde-format
 #| msgctxt "@title:column calendar title"
 #| msgid "Calendar"
@@ -2336,26 +2336,26 @@ msgctxt "delimiter for joining category/tag names"
 msgid ","
 msgstr ""
 
-#: todomodel.cpp:470
+#: todomodel.cpp:466
 #, fuzzy, kde-format
 #| msgctxt "@title:column calendar event summary"
 #| msgid "Summary"
 msgid "Summary"
 msgstr "sažetak"
 
-#: todomodel.cpp:472
+#: todomodel.cpp:468
 #, kde-format
 msgid "Recurs"
 msgstr ""
 
-#: todomodel.cpp:474
+#: todomodel.cpp:470
 #, fuzzy, kde-format
 #| msgctxt "@title:column todo item priority"
 #| msgid "Priority"
 msgid "Priority"
 msgstr "prioritet"
 
-#: todomodel.cpp:476
+#: todomodel.cpp:472
 #, fuzzy, kde-format
 #| msgctxt "@title:column todo item completion in percent"
 #| msgid "Complete"
@@ -2363,21 +2363,21 @@ msgctxt "@title:column percent complete"
 msgid "Complete"
 msgstr "dovršenost"
 
-#: todomodel.cpp:478
+#: todomodel.cpp:474
 #, fuzzy, kde-format
 #| msgctxt "@title:column calendar event start date and time"
 #| msgid "Start Date and Time"
 msgid "Start Date"
 msgstr "datum i vreme početka"
 
-#: todomodel.cpp:480
+#: todomodel.cpp:476
 #, fuzzy, kde-format
 #| msgctxt "@title:column todo item due date and time"
 #| msgid "Due Date and Time"
 msgid "Due Date"
 msgstr "datom i vreme roka"
 
-#: todomodel.cpp:482
+#: todomodel.cpp:478
 #, fuzzy, kde-format
 #| msgctxt "@title:column todo item completion in percent"
 #| msgid "Complete"
@@ -2385,12 +2385,12 @@ msgctxt "@title:column date completed"
 msgid "Completed"
 msgstr "dovršenost"
 
-#: todomodel.cpp:484
+#: todomodel.cpp:480
 #, kde-format
 msgid "Tags"
 msgstr ""
 
-#: todomodel.cpp:486
+#: todomodel.cpp:482
 #, kde-format
 msgid "Description"
 msgstr ""
