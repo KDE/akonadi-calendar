@@ -12,6 +12,7 @@
 #include <Akonadi/IncidenceChanger>
 #include <KIO/ApplicationLauncherJob>
 #include <KIdentityManagementCore/Utils>
+#include <kconfig_version.h>
 
 #include <KCheckableProxyModel>
 #include <KConfigGroup>
@@ -44,7 +45,11 @@ KalendarAlarmClient::KalendarAlarmClient(QObject *parent)
         KConfigGroup newGroup = m_config->group(suspendedGroupName).group(group);
         oldConfig->group(suspendedGroupName).group(group).moveValuesTo(newGroup);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    oldConfig->syncNow();
+#else
     oldConfig->sync();
+#endif
 
     mCheckTimer.setSingleShot(true);
     mCheckTimer.setTimerType(Qt::VeryCoarseTimer);
@@ -226,7 +231,11 @@ void KalendarAlarmClient::storeNotification(AlarmNotification *notification)
     }
     notificationGroup.writeEntry("RemindAt", notification->remindAt());
     notificationGroup.writeEntry("WasSuspensed", notification->wasSuspended());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    m_config->syncNow();
+#else
     m_config->sync();
+#endif
 }
 
 void KalendarAlarmClient::removeNotification(AlarmNotification *notification)
@@ -239,7 +248,11 @@ void KalendarAlarmClient::removeNotification(AlarmNotification *notification)
     KConfigGroup suspendedGroup(m_config, QLatin1StringView(mySuspensedGroupName));
     KConfigGroup notificationGroup(&suspendedGroup, QLatin1StringView(notificationUidData));
     notificationGroup.deleteGroup();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    m_config->syncNow();
+#else
     m_config->sync();
+#endif
 }
 
 void KalendarAlarmClient::addNotification(const QString &uid, const QString &text, const QDateTime &occurrence, const QDateTime &remindTime, bool wasSuspended)
@@ -416,7 +429,11 @@ void KalendarAlarmClient::saveLastCheckTime()
 {
     KConfigGroup cg(m_config, QStringLiteral("Alarms"));
     cg.writeEntry("CalendarsLastChecked", mLastChecked);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    m_config->syncNow();
+#else
     m_config->sync();
+#endif
 }
 
 // based on KCalendarCore::Calendar::appendRecurringAlarms()
