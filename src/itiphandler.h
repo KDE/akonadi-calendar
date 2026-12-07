@@ -89,19 +89,24 @@ class AKONADI_CALENDAR_EXPORT ITIPHandlerDialogDelegate : public QObject
 public:
     // Possible default actions
     /*!
+     * \value ActionAsk Ask the user for a decision
+     * \value ActionSendMessage Answer with Yes
+     * \value ActionDontSendMessage Answer with No
      */
     enum Action {
-        ActionAsk, /*!< Ask the user for a decision */
-        ActionSendMessage, /*!< Answer with Yes */
-        ActionDontSendMessage /*!< Answer with No */
+        ActionAsk,
+        ActionSendMessage,
+        ActionDontSendMessage
     };
 
     // How will receive the mail afterwards
     /*!
+     * \value Organizer the organizer of the incidence
+     * \value Attendees the attendees of the incidence
      */
     enum Recipient {
-        Organizer, /*!< the organizer of the incidence */
-        Attendees /*!< the attendees of the incidence */
+        Organizer,
+        Attendees
     };
 
     /*!
@@ -311,11 +316,14 @@ class AKONADI_CALENDAR_EXPORT ITIPHandler : public QObject
     Q_OBJECT
 public:
     /*!
+     * \value ResultError An unexpected error occurred
+     * \value ResultSuccess The invitation was successfully handled.
+     * \value ResultCancelled User cancelled the operation (since 4.12).
      */
     enum Result {
-        ResultError, /*!< An unexpected error occurred */
-        ResultSuccess, /*!< The invitation was successfully handled. */
-        ResultCancelled /*!< User cancelled the operation. \since 4.12 */
+        ResultError,
+        ResultSuccess,
+        ResultCancelled
     };
 
     /*!

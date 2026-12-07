@@ -84,12 +84,11 @@ public:
      */
     [[nodiscard]] Akonadi::Item::List itemList(const KCalendarCore::Incidence::List &incidenceList) const;
 
+    // TODO: unit-test
     /*!
      * Returns the child incidences of the parent identified by \a parentUid.
      * Only the direct children are returned
      * \a parentUid identifier of the parent incidence
-     *///TODO: unit-test
-    /*!
      */
     [[nodiscard]] KCalendarCore::Incidence::List childIncidences(const QString &parentUid) const;
 

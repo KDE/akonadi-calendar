@@ -724,7 +724,7 @@ void FreeBusyManager::setCalendar(const Akonadi::ETMCalendar::Ptr &c)
     QTimer::singleShot(0, this, SLOT(uploadFreeBusy()));
 }
 
-/*!
+/*
   This method is called when the user has selected to publish its
   free/busy list or when the delay have passed.
 */

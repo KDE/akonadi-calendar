@@ -23,8 +23,13 @@ namespace Akonadi
 {
 class EntityTreeModel;
 class IncidenceChangerPrivate;
+class History;
 
 /*!
+ * \class Akonadi::IncidenceChanger
+ * \inmodule AkonadiCalendar
+ * \inheaderfile Akonadi/IncidenceChanger
+ *
  * \brief IncidenceChanger is the preferred way to easily create, modify and delete incidences.
  *
  * It hides the communication with akonadi from the library user.
@@ -68,14 +73,6 @@ class IncidenceChangerPrivate;
  *
  * \author Sérgio Martins <iamsergio@gmail.com>
  * \since 4.11
- */
-
-class History;
-
-/*!
- * \class Akonadi::IncidenceChanger
- * \inmodule AkonadiCalendar
- * \inheaderfile Akonadi/IncidenceChanger
  */
 class AKONADI_CALENDAR_EXPORT IncidenceChanger : public QObject
 {

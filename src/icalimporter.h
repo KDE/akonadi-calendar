@@ -1,4 +1,4 @@
-/*!
+/*
   This file is part of the akonadi-calendar library.
 
   SPDX-FileCopyrightText: 2013 Sérgio Martins <iamsergio@gmail.com>
@@ -17,15 +17,6 @@
 
 #include <memory>
 
-/*!
- * \class Akonadi::ICalImporter
- * \inmodule AkonadiCalendar
- * \inheaderfile Akonadi/ICalImporter
- *
- * A class to import ical calendar files into akonadi.
- *
- * \since 4.12
- */
 namespace Akonadi
 {
 class IncidenceChanger;
@@ -35,6 +26,10 @@ class ICalImporterPrivate;
  * \class Akonadi::ICalImporter
  * \inmodule AkonadiCalendar
  * \inheaderfile Akonadi/ICalImporter
+ *
+ * A class to import ical calendar files into akonadi.
+ *
+ * \since 4.12
  */
 class AKONADI_CALENDAR_EXPORT ICalImporter : public QObject
 {
