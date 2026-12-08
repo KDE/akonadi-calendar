@@ -31,7 +31,7 @@ namespace
 class EphemeralItem
 {
 public:
-    EphemeralItem(const Akonadi::Item &item)
+    EphemeralItem(const Akonadi::Item &item) // NOLINT(misc-explicit-constructor)
         : mItem(item)
     {
     }
@@ -148,7 +148,7 @@ Akonadi::Collection findResourceCollection(const QString &resource)
 
 Akonadi::Item createIncidence(const Akonadi::Collection &parent, const QString &summary, const QString &uid = {})
 {
-    auto event = KCalendarCore::Event::Ptr::create();
+    auto const event = KCalendarCore::Event::Ptr::create();
     event->setSummary(summary);
     event->setDtStart(QDateTime(QDate::currentDate(), QTime(10, 0, 0), QTimeZone::utc()));
     event->setDtEnd(QDateTime(QDate::currentDate(), QTime(11, 0, 0), QTimeZone::utc()));
@@ -178,7 +178,7 @@ std::unique_ptr<Akonadi::Monitor> createMonitor()
     return monitor;
 }
 
-bool waitForEtmToPopulate(Akonadi::EntityTreeModel *etm)
+bool waitForEtmToPopulate(Akonadi::EntityTreeModel const *etm)
 {
     return QTest::qWaitFor([etm]() {
         return etm->isFullyPopulated();
@@ -186,14 +186,14 @@ bool waitForEtmToPopulate(Akonadi::EntityTreeModel *etm)
 }
 
 // Returns the ETM's version of the item, invalid if the ETM doesn't have it
-Akonadi::Item etmItem(Akonadi::EntityTreeModel *etm, const Akonadi::Item &item)
+Akonadi::Item etmItem(Akonadi::EntityTreeModel const *etm, const Akonadi::Item &item)
 {
     const auto indexes = Akonadi::EntityTreeModel::modelIndexesForItem(etm, item);
     return indexes.isEmpty() ? Akonadi::Item() : indexes.first().data(Akonadi::EntityTreeModel::ItemRole).value<Akonadi::Item>();
 }
 
 // Waits until the ETM holds the given revision of the item
-bool waitForItemRevision(Akonadi::EntityTreeModel *etm, const Akonadi::Item &item)
+bool waitForItemRevision(const Akonadi::EntityTreeModel *etm, const Akonadi::Item &item)
 {
     return QTest::qWaitFor([etm, &item]() {
         const auto current = etmItem(etm, item);
@@ -258,7 +258,7 @@ void CollectionCalendarTest::initTestCase()
 
 void CollectionCalendarTest::testPopulateFromReadyETM()
 {
-    auto monitor = createMonitor();
+    auto const monitor = createMonitor();
     Akonadi::EntityTreeModel etm(monitor.get());
     QVERIFY(waitForEtmToPopulate(&etm));
 
@@ -270,7 +270,7 @@ void CollectionCalendarTest::testPopulateFromReadyETM()
 
 void CollectionCalendarTest::testPopulateWhenETMLoads()
 {
-    auto monitor = createMonitor();
+    auto const monitor = createMonitor();
     Akonadi::EntityTreeModel etm(monitor.get());
     Akonadi::CollectionCalendar const calendar(&etm, testCollection);
     QVERIFY(!etm.isFullyPopulated());
@@ -284,7 +284,7 @@ void CollectionCalendarTest::testPopulateWhenETMLoads()
 
 void CollectionCalendarTest::testItemAdded()
 {
-    auto monitor = createMonitor();
+    auto const monitor = createMonitor();
     Akonadi::EntityTreeModel etm(monitor.get());
     QVERIFY(waitForEtmToPopulate(&etm));
 
@@ -302,7 +302,7 @@ void CollectionCalendarTest::testItemAdded()
     QCOMPARE(*newItem.payload<KCalendarCore::Event::Ptr>(), *item->payload<KCalendarCore::Event::Ptr>());
 
     // Also make sure that the incidence is actually obtainable from the calendar
-    auto newEvent = calendar.event(item->gid());
+    auto const newEvent = calendar.event(item->gid());
     QVERIFY(newEvent);
     QCOMPARE(*newItem.payload<KCalendarCore::Event::Ptr>(), *newEvent);
 
@@ -311,7 +311,7 @@ void CollectionCalendarTest::testItemAdded()
 
 void CollectionCalendarTest::testItemRemoved()
 {
-    auto monitor = createMonitor();
+    auto const monitor = createMonitor();
     Akonadi::EntityTreeModel etm(monitor.get());
     QVERIFY(waitForEtmToPopulate(&etm));
 
@@ -338,7 +338,7 @@ void CollectionCalendarTest::testItemRemoved()
 
 void CollectionCalendarTest::testItemChanged()
 {
-    auto monitor = createMonitor();
+    auto const monitor = createMonitor();
     Akonadi::EntityTreeModel etm(monitor.get());
     QVERIFY(waitForEtmToPopulate(&etm));
 
@@ -370,19 +370,19 @@ void CollectionCalendarTest::testItemChanged()
 
 void CollectionCalendarTest::testPopulatedItemChanged()
 {
-    auto monitor = createMonitor();
+    auto const monitor = createMonitor();
     Akonadi::EntityTreeModel etm(monitor.get());
     QVERIFY(waitForEtmToPopulate(&etm));
 
     // The calendar loads this item from the ETM when it is created
-    QSignalSpy itemChangedSpy(monitor.get(), &Akonadi::Monitor::itemChanged);
+    QSignalSpy const itemChangedSpy(monitor.get(), &Akonadi::Monitor::itemChanged);
     EphemeralItem item = createIncidence(testCollection, QStringLiteral("Populated"));
     // Wait for the resource to set the remote id, so that the calendar doesn't see that change
     QTRY_VERIFY(std::any_of(itemChangedSpy.cbegin(), itemChangedSpy.cend(), [&item](const QList<QVariant> &args) {
         return args[0].value<Akonadi::Item>().id() == item->id();
     }));
     *item = etmItem(&etm, *item);
-    Akonadi::CollectionCalendar calendar(&etm, testCollection);
+    Akonadi::CollectionCalendar const calendar(&etm, testCollection);
     const QString oldUid = item->payload<KCalendarCore::Event::Ptr>()->uid();
     QVERIFY(calendar.event(oldUid));
 
@@ -412,7 +412,7 @@ void CollectionCalendarTest::testPopulatedItemChanged()
 
 void CollectionCalendarTest::testUnrelatedItemIsNotSeen()
 {
-    auto monitor = createMonitor();
+    auto const monitor = createMonitor();
     Akonadi::EntityTreeModel etm(monitor.get());
     QVERIFY(waitForEtmToPopulate(&etm));
     QSignalSpy etmAddedSpy(&etm, &Akonadi::EntityTreeModel::rowsInserted);
@@ -462,14 +462,14 @@ void CollectionCalendarTest::testUnrelatedItemIsNotSeen()
 
 void CollectionCalendarTest::testDuplicateUid()
 {
-    auto monitor = createMonitor();
+    auto const monitor = createMonitor();
     Akonadi::EntityTreeModel etm(monitor.get());
     QVERIFY(waitForEtmToPopulate(&etm));
 
     Akonadi::CollectionCalendar calendar(&etm, testCollection);
     Observer observer(calendar);
 
-    EphemeralItem kept = createIncidence(testCollection, QStringLiteral("Kept"));
+    EphemeralItem const kept = createIncidence(testCollection, QStringLiteral("Kept"));
     QVERIFY(observer.incidenceAddedSpy.wait());
     const QString uid = kept->gid();
     QCOMPARE(calendar.item(uid).id(), kept->id());

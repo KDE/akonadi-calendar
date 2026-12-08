@@ -443,7 +443,7 @@ void MailClient::composeAndQueue(const MailTransport::Transport *transport,
                                  const MessageData &msg)
 {
     std::shared_ptr<KMime::Content> content = createInvitationContent(msg.body, msg.attachment, msg.method);
-    auto message = createMessageHeaders(msg.from, msg.to, msg.cc, msg.bccMe, msg.subject);
+    auto const message = createMessageHeaders(msg.from, msg.to, msg.cc, msg.bccMe, msg.subject);
 
     const bool sign = msg.sign || identity.pgpAutoSign();
     const bool encrypt = msg.encrypt || identity.pgpAutoEncrypt();
@@ -495,7 +495,7 @@ void MailClient::composeAndQueue(const MailTransport::Transport *transport,
             const auto config = KSharedConfig::openConfig(u"mailcomposerrc"_s);
             const KConfigGroup cryptoSettings(config, u"Composer"_s);
             if (cryptoSettings.readEntry(u"crypto-warn-when-near-expire"_s, true)) {
-                Kleo::ExpiryChecker expiryChecker{Kleo::ExpiryCheckerConfig{}.settings()};
+                Kleo::ExpiryChecker const expiryChecker{Kleo::ExpiryCheckerConfig{}.settings()};
                 bool continueSending = true;
                 connect(&expiryChecker,
                         &Kleo::ExpiryChecker::expiryMessage,
@@ -536,12 +536,13 @@ void MailClient::composeAndQueue(const MailTransport::Transport *transport,
             }
             const auto clearText = KMime::LFtoCRLF(content->encodedContent());
             const auto *cryptoProtocol = protocol == GpgME::OpenPGP ? QGpgME::openpgp() : QGpgME::smime();
-            auto finishWithCrypto = [this, transport, incidence, identity, msg, content, message, protocol, sign, encrypt](const QByteArray &output,
-                                                                                                                           const QByteArray &hashAlgorithm) {
-                setCryptoEntity(*message, *content, output, protocol, sign, encrypt, hashAlgorithm);
-                queueMessage(transport, incidence, identity, msg, message);
-            };
-            auto failCrypto = [this](const GpgME::Error &error) {
+            auto const finishWithCrypto =
+                [this, transport, incidence, identity, msg, content, message, protocol, sign, encrypt](const QByteArray &output,
+                                                                                                       const QByteArray &hashAlgorithm) {
+                    setCryptoEntity(*message, *content, output, protocol, sign, encrypt, hashAlgorithm);
+                    queueMessage(transport, incidence, identity, msg, message);
+                };
+            auto const failCrypto = [this](const GpgME::Error &error) {
                 Q_EMIT finished(ResultQueueJobError, Kleo::Formatting::errorAsString(error));
             };
 

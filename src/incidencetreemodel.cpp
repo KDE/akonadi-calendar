@@ -168,7 +168,7 @@ void IncidenceTreeModelPrivate::onDataChanged(const QModelIndex &begin, const QM
             Node::Ptr const node = m_uidMap.value(rawNode->uid); // Looks hackish but it's safe
             Q_ASSERT(node);
             Node::Ptr const oldParentNode = node->parentNode;
-            auto item = q->data(index, Akonadi::EntityTreeModel::ItemRole).value<Akonadi::Item>();
+            auto const item = q->data(index, Akonadi::EntityTreeModel::ItemRole).value<Akonadi::Item>();
             Q_ASSERT(item.isValid());
             KCalendarCore::Incidence::Ptr const incidence =
                 !item.hasPayload<KCalendarCore::Incidence::Ptr>() ? KCalendarCore::Incidence::Ptr() : item.payload<KCalendarCore::Incidence::Ptr>();

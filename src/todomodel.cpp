@@ -37,7 +37,7 @@ public:
         if (!mEtm) {
             auto *model = q->sourceModel();
             while (model) {
-                if (auto *proxy = qobject_cast<QAbstractProxyModel *>(model); proxy) {
+                if (auto const *proxy = qobject_cast<QAbstractProxyModel *>(model); proxy) {
                     model = proxy->sourceModel();
                 } else if (auto *etm = qobject_cast<Akonadi::EntityTreeModel *>(model); etm) {
                     mEtm = etm;
@@ -136,7 +136,7 @@ QVariant TodoModel::data(const QModelIndex &index, int role) const
     if (!todo) {
         qCCritical(AKONADICALENDAR_LOG) << "item.hasPayload()" << item.hasPayload();
         if (item.hasPayload<KCalendarCore::Incidence::Ptr>()) {
-            auto incidence = item.payload<KCalendarCore::Incidence::Ptr>();
+            auto const incidence = item.payload<KCalendarCore::Incidence::Ptr>();
             if (incidence) {
                 qCCritical(AKONADICALENDAR_LOG) << "It's actually " << incidence->type();
             }

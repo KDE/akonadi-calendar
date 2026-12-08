@@ -174,7 +174,7 @@ void CalendarBasePrivate::internalUpdate(const Akonadi::Item &item)
 
         // Check if RELATED-TO changed, updating parenting information
         handleParentChanged(newIncidence);
-        *(existingIncidence.data()) = *(newIncidence.data());
+        *existingIncidence.data() = *newIncidence.data();
     } else { // seenItem must be valid
         mItemsByCollection.insert(item.storageCollectionId(), item);
         mItemById.insert(item.id(), item); // The item needs updating too, revision changed.
@@ -303,7 +303,7 @@ void CalendarBasePrivate::slotModifyFinished(int changeId, const Akonadi::Item &
         if (localIncidence) {
             // update our local one
             const QScopedValueRollback modificationGuard(mModificationInProgress, true);
-            *(static_cast<KCalendarCore::IncidenceBase *>(localIncidence.data())) = *(incidence.data());
+            *(static_cast<KCalendarCore::IncidenceBase *>(localIncidence.data())) = *incidence.data();
         } else {
             // This shouldn't happen, unless the incidence gets deleted between event loops
             qCWarning(AKONADICALENDAR_LOG) << "CalendarBasePrivate::slotModifyFinished() Incidence was deleted already probably? id=" << item.id();
@@ -425,7 +425,7 @@ Akonadi::Item CalendarBase::item(Akonadi::Item::Id id) const
 {
     Q_D(const CalendarBase);
     Akonadi::Item i;
-    auto it = d->mItemById.constFind(id);
+    auto const it = d->mItemById.constFind(id);
     if (it != d->mItemById.cend()) {
         i = *it;
     }
@@ -441,10 +441,10 @@ Akonadi::Item CalendarBase::item(const QString &uid) const
         return i;
     }
 
-    auto it = d->mItemIdByUid.constFind(uid);
+    auto const it = d->mItemIdByUid.constFind(uid);
     if (it != d->mItemIdByUid.cend()) {
         const Akonadi::Item::Id id = *it;
-        auto it2 = d->mItemById.constFind(id);
+        auto const it2 = d->mItemById.constFind(id);
         if (it2 == d->mItemById.cend()) {
             qCritical() << "Item with id " << id << "(uid=" << uid << ") not found, but in uid map";
             Q_ASSERT_X(false, "CalendarBase::item", "not in mItemById");

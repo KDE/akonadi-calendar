@@ -23,7 +23,7 @@ public:
     Q_ENUM(SuspendUnit)
 
 Q_SIGNALS:
-    void suspendRequested(std::chrono::seconds seconds);
+    void suspendRequested(std::chrono::seconds);
     void cancelRequested();
 
 private:

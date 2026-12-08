@@ -39,7 +39,7 @@ KCalendarCore::Incidence::Ptr CalendarUtils::incidence(const Akonadi::Item &item
 KCalendarCore::Event::Ptr CalendarUtils::event(const Akonadi::Item &item)
 {
     try {
-        auto incidence = item.payload<KCalendarCore::Incidence::Ptr>();
+        auto const incidence = item.payload<KCalendarCore::Incidence::Ptr>();
         if (incidence && incidence->type() == KCalendarCore::Incidence::TypeEvent) {
             return item.payload<KCalendarCore::Event::Ptr>();
         }
@@ -52,7 +52,7 @@ KCalendarCore::Event::Ptr CalendarUtils::event(const Akonadi::Item &item)
 KCalendarCore::Todo::Ptr CalendarUtils::todo(const Akonadi::Item &item)
 {
     try {
-        auto incidence = item.payload<KCalendarCore::Incidence::Ptr>();
+        auto const incidence = item.payload<KCalendarCore::Incidence::Ptr>();
         if (incidence && incidence->type() == KCalendarCore::Incidence::TypeTodo) {
             return item.payload<KCalendarCore::Todo::Ptr>();
         }
@@ -65,7 +65,7 @@ KCalendarCore::Todo::Ptr CalendarUtils::todo(const Akonadi::Item &item)
 KCalendarCore::Journal::Ptr CalendarUtils::journal(const Akonadi::Item &item)
 {
     try {
-        auto incidence = item.payload<KCalendarCore::Incidence::Ptr>();
+        auto const incidence = item.payload<KCalendarCore::Incidence::Ptr>();
         if (incidence && incidence->type() == KCalendarCore::Incidence::TypeJournal) {
             return item.payload<KCalendarCore::Journal::Ptr>();
         }

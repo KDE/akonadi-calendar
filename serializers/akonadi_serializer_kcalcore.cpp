@@ -108,7 +108,7 @@ void SerializerPluginKCalCore::serialize(const Item &item, const QByteArray &lab
     if (label != Item::FullPayload || !item.hasPayload<Incidence::Ptr>()) {
         return;
     }
-    auto i = item.payload<Incidence::Ptr>();
+    auto const i = item.payload<Incidence::Ptr>();
 
     static const bool binarySerializer = qEnvironmentVariableIntValue("KCALCORE_BINARY_SERIALIZER") == 1;
 

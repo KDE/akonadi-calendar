@@ -26,7 +26,7 @@ namespace
 const int defSuspendVal = 5;
 const SuspendDialog::SuspendUnit defSuspendUnit = SuspendDialog::SuspendInMinutes;
 
-std::chrono::seconds delayFromGui(QSpinBox *spinBox, QComboBox *suspendUnitCombo)
+std::chrono::seconds delayFromGui(QSpinBox const *spinBox, QComboBox const *suspendUnitCombo)
 {
     int unit = 1;
     switch (suspendUnitCombo->currentIndex()) {

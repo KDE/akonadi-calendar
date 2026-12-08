@@ -421,7 +421,7 @@ void IncidenceChangerPrivate::handleModifyJobResult(KJob *job)
 
         QMetaObject::invokeMethod(this, "performNextModification", Qt::QueuedConnection, Q_ARG(Akonadi::Item::Id, item.id()));
     } else { // success
-        (*(s_latestRevisionByItemId()))[item.id()] = item.revision();
+        (*s_latestRevisionByItemId())[item.id()] = item.revision();
         change->newItem = item;
         if (change->recordToHistory && !change->originalItems.isEmpty()) {
             Q_ASSERT(change->originalItems.count() == 1);
@@ -989,7 +989,7 @@ void IncidenceChangerPrivate::performModification2(int changeId, ITIPHandlerHelp
     const uint atomicOperationId = change->atomicOperationId;
     const bool hasAtomicOperationId = atomicOperationId != 0;
 
-    QHash<Akonadi::Item::Id, int> &latestRevisionByItemId = *(s_latestRevisionByItemId());
+    QHash<Akonadi::Item::Id, int> &latestRevisionByItemId = *s_latestRevisionByItemId();
     if (latestRevisionByItemId.contains(id) && latestRevisionByItemId[id] > newItem.revision()) {
         /* When a ItemModifyJob ends, the application can still modify the old items if the user
          * is quick because the ETM wasn't updated yet, and we'll get a STORE error, because

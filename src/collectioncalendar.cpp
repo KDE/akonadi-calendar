@@ -206,7 +206,7 @@ private:
             updatedItem.setPayload(existingIncidence.staticCast<KCalendarCore::Incidence>());
             mItemById.insert(item.id(), updatedItem); // The item needs updating too, revision changed.
 
-            (*existingIncidence.data()) = *(newIncidence.data());
+            (*existingIncidence.data()) = *newIncidence.data();
         } else { // oldItem must be valid
             mItemById.insert(item.id(), item); // The item needs updating too, revision changed.
             // The item changed it's UID, update our maps, the Google resource changes the UID when we create incidences.
