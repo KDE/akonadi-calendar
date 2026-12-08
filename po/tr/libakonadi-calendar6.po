@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:02+0000\n"
-"PO-Revision-Date: 2026-12-03 20:16+0300\n"
+"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"PO-Revision-Date: 2026-12-07 17:33+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -688,13 +688,13 @@ msgctxt "@title:window"
 msgid "Message Not Sent"
 msgstr "İleti Gönderilmedi"
 
-#: itiphandler.h:135 itiphandler.h:153 itiphandler.h:169 itiphandler.h:182
+#: itiphandler.h:140 itiphandler.h:158 itiphandler.h:174 itiphandler.h:187
 #, kde-format
 msgctxt "@action:button dialog positive answer"
 msgid "Send Email"
 msgstr "E-posta Gönder"
 
-#: itiphandler.h:136 itiphandler.h:154 itiphandler.h:170 itiphandler.h:183
+#: itiphandler.h:141 itiphandler.h:159 itiphandler.h:175 itiphandler.h:188
 #, kde-format
 msgctxt "@action:button dialog negative answer"
 msgid "Do Not Send"
@@ -1612,7 +1612,7 @@ msgid ""
 "only or disabled calendar."
 msgstr ""
 "Olay veya görev takviminizden kaldırılamıyor. Ya daha önce silindi ya da "
-"sizin tarafından sahiplenilmemiş durumda. Saltokunur veya etkin olmayan bir "
+"sizin tarafından sahiplenilmemiş durumda. Salt okunur veya etkin olmayan bir "
 "takvime de ait olabilir."
 
 #: scheduler_p.cpp:424 scheduler_p.cpp:439 scheduler_p.cpp:575
