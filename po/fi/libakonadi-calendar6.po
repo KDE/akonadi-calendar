@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libakonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"POT-Creation-Date: 2026-12-09 01:07+0000\n"
 "PO-Revision-Date: 2026-09-07 19:04+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -694,7 +694,7 @@ msgid "Do Not Send"
 msgstr "Älä lähetä"
 
 #: itiphandler_p.cpp:61 itiphandler_p.cpp:63 itiphandler_p.cpp:118
-#: itiphandlerhelper_p.cpp:507
+#: itiphandlerhelper_p.cpp:498
 #, kde-format
 msgid "Error: %1"
 msgstr "Virhe: %1"
@@ -768,12 +768,12 @@ msgctxt "@title:window"
 msgid "Group Scheduling Email"
 msgstr "Ryhmäaikataulutusviesti"
 
-#: itiphandlerhelper_p.cpp:145
+#: itiphandlerhelper_p.cpp:136
 #, kde-kuit-format
 msgid "<placeholder>No summary given</placeholder>"
 msgstr "<placeholder>Ei yhteenvetoa</placeholder>"
 
-#: itiphandlerhelper_p.cpp:246
+#: itiphandlerhelper_p.cpp:237
 #, kde-format
 msgid ""
 "The event \"%1\" includes other people.\n"
@@ -782,7 +782,7 @@ msgstr ""
 "Tapahtumaan ”%1” on muitakin osallistujia.\n"
 "Haluatko lähettää heille kutsun sähköpostitse?"
 
-#: itiphandlerhelper_p.cpp:251
+#: itiphandlerhelper_p.cpp:242
 #, kde-format
 msgid ""
 "The todo \"%1\" includes other people.\n"
@@ -791,7 +791,7 @@ msgstr ""
 "Tehtävään ”%1” on muitakin osallistujia.\n"
 "Haluatko lähettää heille kutsun sähköpostitse?"
 
-#: itiphandlerhelper_p.cpp:256
+#: itiphandlerhelper_p.cpp:247
 #, kde-format
 msgid ""
 "This incidence includes other people. Should an email be sent to the "
@@ -800,7 +800,7 @@ msgstr ""
 "Tähän esiintymään sisältyy muitakin henkilöitä. Lähetetäänkö osallistujille "
 "sähköposti?"
 
-#: itiphandlerhelper_p.cpp:280
+#: itiphandlerhelper_p.cpp:271
 #, kde-format
 msgid ""
 "You are not the organizer of this event. Editing it will bring your calendar "
@@ -809,7 +809,7 @@ msgstr ""
 "Et ole tämän tapahtuman järjestäjä. Muokkaus saattaa kalenterisi "
 "ristiriitaan järjestäjän kalenterin kanssa. Haluatko varmasti muokata?"
 
-#: itiphandlerhelper_p.cpp:311
+#: itiphandlerhelper_p.cpp:302
 #, kde-format
 msgid ""
 "You changed the invitation \"%1\".\n"
@@ -818,19 +818,19 @@ msgstr ""
 "Muutit kutsua ”%1”.\n"
 "Haluatko lähettää osallistujille päivitysviestin sähköpostitse?"
 
-#: itiphandlerhelper_p.cpp:319 itiphandlerhelper_p.cpp:335
-#: itiphandlerhelper_p.cpp:347
+#: itiphandlerhelper_p.cpp:310 itiphandlerhelper_p.cpp:326
+#: itiphandlerhelper_p.cpp:338
 #, kde-format
 msgctxt "@action:button"
 msgid "Send Update"
 msgstr "Lähetä päivitys"
 
-#: itiphandlerhelper_p.cpp:329 itiphandlerhelper_p.cpp:407
+#: itiphandlerhelper_p.cpp:320 itiphandlerhelper_p.cpp:398
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this task?"
 msgstr "Haluatko lähettää tämän tehtävän järjestäjälle tilapäivityksen?"
 
-#: itiphandlerhelper_p.cpp:340
+#: itiphandlerhelper_p.cpp:331
 #, kde-format
 msgid ""
 "Your status as an attendee of this event changed. Do you want to send a "
@@ -839,7 +839,7 @@ msgstr ""
 "Osallistujaroolisi tapahtumassa on muuttunut. Haluatko lähettää tapahtuman "
 "järjestäjälle tilapäivityksen?"
 
-#: itiphandlerhelper_p.cpp:383
+#: itiphandlerhelper_p.cpp:374
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -848,7 +848,7 @@ msgstr ""
 "Poistit kutsun ”%1”.\n"
 "Haluatko lähettää osallistujille sähköpostia, että tapahtuma on peruutettu?"
 
-#: itiphandlerhelper_p.cpp:388
+#: itiphandlerhelper_p.cpp:379
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -857,7 +857,7 @@ msgstr ""
 "Poistit kutsun ”%1”.\n"
 "Haluatko lähettää osallistujille sähköpostia, että tehtävä on peruutettu?"
 
-#: itiphandlerhelper_p.cpp:393
+#: itiphandlerhelper_p.cpp:384
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -866,18 +866,18 @@ msgstr ""
 "Poistit kutsun ”%1”.\n"
 "Haluatko lähettää osallistujille sähköpostia, että päiväkirja on peruutettu?"
 
-#: itiphandlerhelper_p.cpp:410
+#: itiphandlerhelper_p.cpp:401
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this journal?"
 msgstr "Haluatko lähettää tämän päiväkirjan järjestäjälle tilapäivityksen?"
 
-#: itiphandlerhelper_p.cpp:415 itiphandlerhelper_p.cpp:436
+#: itiphandlerhelper_p.cpp:406 itiphandlerhelper_p.cpp:427
 #, kde-format
 msgctxt "@action:button dialog positive answer"
 msgid "Send Update"
 msgstr "Lähetä päivitys"
 
-#: itiphandlerhelper_p.cpp:430
+#: itiphandlerhelper_p.cpp:421
 #, kde-format
 msgid ""
 "You had previously accepted an invitation to this event. Do you want to send "
@@ -886,17 +886,17 @@ msgstr ""
 "Olet aiemmin hyväksynyt kutsun tähän tapahtumaan. Haluatko lähettää "
 "järjestäjälle päivitetyn vastauksen, jossa hylkäät kutsun?"
 
-#: itiphandlerhelper_p.cpp:475 mailscheduler_p.cpp:126
+#: itiphandlerhelper_p.cpp:466 mailscheduler_p.cpp:126
 #, kde-format
 msgid "Counter proposal: %1"
 msgstr "Vastaehdotus: %1"
 
-#: itiphandlerhelper_p.cpp:492
+#: itiphandlerhelper_p.cpp:483
 #, kde-format
 msgid "Sending group scheduling email failed."
 msgstr "Ryhmäaikataulutusviestin lähettäminen epäonnistui."
 
-#: itiphandlerhelper_p.cpp:500
+#: itiphandlerhelper_p.cpp:491
 #, kde-format
 msgctxt "@action:button dialog positive answer to abort question"
 msgid "Abort Update"
@@ -1067,267 +1067,94 @@ msgstr ""
 "Päiväkirjan teksti:\n"
 "%1\n"
 
-#: mailclient_p.cpp:380 mailclient_p.cpp:418
+#: mailclient_p.cpp:133 mailclient_p.cpp:171
 #, kde-format
 msgid "There are no attendees to e-mail"
 msgstr "Ei osallistujia, joille lähettää sähköpostia"
 
-#: mailclient_p.cpp:426
+#: mailclient_p.cpp:179
 #, kde-format
 msgid "Free Busy Object"
 msgstr "Varaustietokohde"
 
-#: mailclient_p.cpp:460 mailclient_p.cpp:491
+#: mailclient_p.cpp:213 mailclient_p.cpp:244
 #, kde-format
 msgid "Free Busy Message"
 msgstr "Varaustietoviesti"
 
-#: mailclient_p.cpp:625
+#: mailclient_p.cpp:260
 #, kde-format
 msgid "Error while creating transport"
 msgstr "Virhe luotaessa postinvälitystä"
 
-#: mailclient_p.cpp:643
+#: mailclient_p.cpp:278
 #, kde-format
 msgid "Error fetching transport. Unable to send invitations"
 msgstr "Virhe noudettaessa postinvälitystä. Kutsuja ei voi lähettää"
 
-#: mailclient_p.cpp:666
+#: mailclient_p.cpp:290
 #, kde-format
-msgid "Error queuing message in outbox: %1"
-msgstr "Virhe vietäessä viestiä lähteneiden jonoon: %1"
-
-#: mailclient_p.cpp:698
-#, kde-format
-msgid ""
-"Examination of the recipient's signing preferences yielded that you be asked "
-"whether or not to sign this message.\n"
-"Sign this message?"
+msgid "This invitation will not be signed."
 msgstr ""
-"Vastaanottajien allekirjoitustoiveiden tutkinnassa päädyttiin siihen, että "
-"sinulta on kysyttävä.\n"
-"Allekirjoitetaanko viesti?"
 
-#: mailclient_p.cpp:703 mailclient_p.cpp:729
-#, kde-format
-msgid "Sign Message?"
-msgstr "Allekirjoitetaanko viesti?"
-
-#: mailclient_p.cpp:704 mailclient_p.cpp:730
-#, kde-format
-msgctxt "to sign"
-msgid "&Sign"
-msgstr "&Allekirjoita"
-
-#: mailclient_p.cpp:705 mailclient_p.cpp:731
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Sign"
-msgstr "&Älä allekirjoita"
-
-#: mailclient_p.cpp:725
-#, kde-format
-msgid ""
-"There are conflicting signing preferences for these recipients.\n"
-"Sign this message?"
-msgstr ""
-"Näillä vastaanottajilla allekirjoitustoiveissa on ristiriitoja.\n"
-"Allekirjoitetaanko viesti?"
-
-#: mailclient_p.cpp:750
-#, kde-format
-msgid ""
-"You have requested to sign this message, but no valid signing keys have been "
-"configured for this identity."
-msgstr ""
-"Pyysit allekirjoittamaan viestin, mutta tälle henkilöydelle ei ole asetettu "
-"kelvollisia allekirjoitusavaimia."
-
-#: mailclient_p.cpp:753
-#, kde-format
+#: mailclient_p.cpp:291
+#, fuzzy, kde-format
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Send Unsigned?"
-msgstr "Lähetetäänkö allekirjoittamatta?"
+msgid "Unsigned Invitation"
+msgstr "Hylätyt kutsut"
 
-#: mailclient_p.cpp:753
+#: mailclient_p.cpp:292
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "Lähetä &allekirjoittamatta"
 
-#: mailclient_p.cpp:767
+#: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
-msgid ""
-"Some parts of this message will not be signed.\n"
-"Sending only partially signed messages might violate site policy.\n"
-"Sign all parts instead?"
+msgid "Sending the invitation was canceled."
 msgstr ""
-"Joitakin viestin osia ei allekirjoiteta.\n"
-"Osin allekirjoitettujen viestien lähettäminen voi rikkoa "
-"palvelinkäytänteitä.\n"
-"Allekirjoitetaanko kaikki osat?"
 
-#: mailclient_p.cpp:771
+#: mailclient_p.cpp:299
 #, kde-format
-msgid ""
-"This message will not be signed.\n"
-"Sending unsigned message might violate site policy.\n"
-"Sign message instead?"
+msgid "This invitation will not be encrypted."
 msgstr ""
-"Tätä viestiä ei allekirjoiteta.\n"
-"Allekirjoittamattoman viestin lähettäminen voi rikkoa palvelinkäytänteitä.\n"
-"Allekirjoitetaanko viesti?"
 
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign All Parts"
-msgstr "Allekirjoita &kaikki osat"
-
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign"
-msgstr "&Allekirjoita"
-
-#: mailclient_p.cpp:776
-#, kde-format
+#: mailclient_p.cpp:300
+#, fuzzy, kde-format
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Unsigned-Message Warning"
-msgstr "Varoitus allekirjoittamattomasta viestistä"
+msgid "Unencrypted Invitation"
+msgstr "Hylätyt kutsut"
 
-#: mailclient_p.cpp:778
-#, kde-format
-msgctxt "@action:button"
-msgid "Send &As Is"
-msgstr "Lähetä s&ellaisenaan"
-
-#: mailclient_p.cpp:831
-#, kde-format
-msgid ""
-"Valid trusted encryption keys were found for all recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"Kaikille vastaanottajille ei löytynyt kelvollisia luotettuja salausavaimia.\n"
-"Salataanko viesti?"
-
-#: mailclient_p.cpp:834
-#, kde-format
-msgid ""
-"Examination of the recipient's encryption preferences yielded that you be "
-"asked whether or not to encrypt this message.\n"
-"Encrypt this message?"
-msgstr ""
-"Vastaanottajien salaustoiveiden tutkinnassa päädyttiin siihen, että sinulta "
-"on kysyttävä.\n"
-"Salataanko viesti?"
-
-#: mailclient_p.cpp:839
-#, kde-format
-msgctxt "@title:window"
-msgid "Encrypt Message?"
-msgstr "Salataanko viesti?"
-
-#: mailclient_p.cpp:840
-#, kde-format
-msgid "Sign && &Encrypt"
-msgstr "Allekirjoita ja &salaa"
-
-#: mailclient_p.cpp:840 mailclient_p.cpp:913
-#, kde-format
-msgid "&Encrypt"
-msgstr "&Salaa"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Sign Only"
-msgstr "A&inoastaan allekirjoita"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Send As-Is"
-msgstr "Lähetä s&ellaisenaan"
-
-#: mailclient_p.cpp:861
-#, kde-format
-msgid ""
-"There are conflicting encryption preferences for these recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"Näillä vastaanottajilla salaustoiveissa on ristiriitoja.\n"
-"Salataanko viesti?"
-
-#: mailclient_p.cpp:865
-#, kde-format
-msgid "Encrypt Message?"
-msgstr "Salataanko viesti?"
-
-#: mailclient_p.cpp:866
-#, kde-format
-msgctxt "@action:button"
-msgid "&Encrypt"
-msgstr "&Salaa"
-
-#: mailclient_p.cpp:867
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Encrypt"
-msgstr "&Älä salaa"
-
-#: mailclient_p.cpp:886
-#, kde-format
-msgid ""
-"You have requested to encrypt this message, and to encrypt a copy to "
-"yourself, but no valid trusted encryption keys have been configured for this "
-"identity."
-msgstr ""
-"Pyysit salaamaan viestin sekä kopion itsellesi, mutta tälle henkilöydelle ei "
-"ole asetettu kelvollisia luotettuja salausavaimia."
-
-#: mailclient_p.cpp:890
-#, kde-format
-msgid "Send Unencrypted?"
-msgstr "Lähetetäänkö salaamatta?"
-
-#: mailclient_p.cpp:890
+#: mailclient_p.cpp:301
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "Lähetä &salaamatta"
 
-#: mailclient_p.cpp:904
+#: mailclient_p.cpp:483
 #, kde-format
-msgid ""
-"Some parts of this message will not be encrypted.\n"
-"Sending only partially encrypted messages might violate site policy and/or "
-"leak sensitive information.\n"
-"Encrypt all parts instead?"
+msgid "Could not resolve cryptographic keys for the invitation."
 msgstr ""
-"Joitakin viestin osia ei salata.\n"
-"Vain osin salattujen viestien lähettäminen voi rikkoa palvelinkäytänteitä "
-"tai paljastaa arkaluontoista tietoa.\n"
-"Salataanko sen sijaan kaikki osat?"
 
-#: mailclient_p.cpp:909
+#: mailclient_p.cpp:491
 #, kde-format
-msgid ""
-"This message will not be encrypted.\n"
-"Sending unencrypted messages might violate site policy and/or leak sensitive "
-"information.\n"
-"Encrypt messages instead?"
+msgid "No supported cryptographic protocol was selected."
 msgstr ""
-"Tätä viestiä ei salata.\n"
-"Salaamattomien viestien lähettäminen voi rikkoa palvelinkäytänteitä tai "
-"paljastaa arkaluontoista tietoa.\n"
-"Salataanko viestit sen sijaan?"
 
-#: mailclient_p.cpp:913
+#: mailclient_p.cpp:506
 #, kde-format
-msgid "&Encrypt All Parts"
-msgstr "Salaa &kaikki osat"
+msgctxt "@title:window"
+msgid "Key Expiry Warning"
+msgstr ""
 
-#: mailclient_p.cpp:915
+#: mailclient_p.cpp:622
 #, kde-format
-msgid "Unencrypted Message Warning"
-msgstr "Varoitus salaamattomasta viestistä"
+msgid "Error queuing message in outbox: %1"
+msgstr "Virhe vietäessä viestiä lähteneiden jonoon: %1"
 
 #: mailscheduler_p.cpp:199
 #, kde-format
@@ -2217,6 +2044,168 @@ msgstr "Kuvaus"
 #, kde-format
 msgid "Purging completed to-dos"
 msgstr "Tyhjennetään valmiit tehtävät"
+
+#~ msgid ""
+#~ "Examination of the recipient's signing preferences yielded that you be "
+#~ "asked whether or not to sign this message.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "Vastaanottajien allekirjoitustoiveiden tutkinnassa päädyttiin siihen, "
+#~ "että sinulta on kysyttävä.\n"
+#~ "Allekirjoitetaanko viesti?"
+
+#~ msgid "Sign Message?"
+#~ msgstr "Allekirjoitetaanko viesti?"
+
+#~ msgctxt "to sign"
+#~ msgid "&Sign"
+#~ msgstr "&Allekirjoita"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Sign"
+#~ msgstr "&Älä allekirjoita"
+
+#~ msgid ""
+#~ "There are conflicting signing preferences for these recipients.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "Näillä vastaanottajilla allekirjoitustoiveissa on ristiriitoja.\n"
+#~ "Allekirjoitetaanko viesti?"
+
+#~ msgid ""
+#~ "You have requested to sign this message, but no valid signing keys have "
+#~ "been configured for this identity."
+#~ msgstr ""
+#~ "Pyysit allekirjoittamaan viestin, mutta tälle henkilöydelle ei ole "
+#~ "asetettu kelvollisia allekirjoitusavaimia."
+
+#~ msgctxt "@title:window"
+#~ msgid "Send Unsigned?"
+#~ msgstr "Lähetetäänkö allekirjoittamatta?"
+
+#~ msgid ""
+#~ "Some parts of this message will not be signed.\n"
+#~ "Sending only partially signed messages might violate site policy.\n"
+#~ "Sign all parts instead?"
+#~ msgstr ""
+#~ "Joitakin viestin osia ei allekirjoiteta.\n"
+#~ "Osin allekirjoitettujen viestien lähettäminen voi rikkoa "
+#~ "palvelinkäytänteitä.\n"
+#~ "Allekirjoitetaanko kaikki osat?"
+
+#~ msgid ""
+#~ "This message will not be signed.\n"
+#~ "Sending unsigned message might violate site policy.\n"
+#~ "Sign message instead?"
+#~ msgstr ""
+#~ "Tätä viestiä ei allekirjoiteta.\n"
+#~ "Allekirjoittamattoman viestin lähettäminen voi rikkoa "
+#~ "palvelinkäytänteitä.\n"
+#~ "Allekirjoitetaanko viesti?"
+
+#~ msgid "&Sign All Parts"
+#~ msgstr "Allekirjoita &kaikki osat"
+
+#~ msgid "&Sign"
+#~ msgstr "&Allekirjoita"
+
+#~ msgctxt "@title:window"
+#~ msgid "Unsigned-Message Warning"
+#~ msgstr "Varoitus allekirjoittamattomasta viestistä"
+
+#~ msgctxt "@action:button"
+#~ msgid "Send &As Is"
+#~ msgstr "Lähetä s&ellaisenaan"
+
+#~ msgid ""
+#~ "Valid trusted encryption keys were found for all recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Kaikille vastaanottajille ei löytynyt kelvollisia luotettuja "
+#~ "salausavaimia.\n"
+#~ "Salataanko viesti?"
+
+#~ msgid ""
+#~ "Examination of the recipient's encryption preferences yielded that you be "
+#~ "asked whether or not to encrypt this message.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Vastaanottajien salaustoiveiden tutkinnassa päädyttiin siihen, että "
+#~ "sinulta on kysyttävä.\n"
+#~ "Salataanko viesti?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Encrypt Message?"
+#~ msgstr "Salataanko viesti?"
+
+#~ msgid "Sign && &Encrypt"
+#~ msgstr "Allekirjoita ja &salaa"
+
+#~ msgid "&Encrypt"
+#~ msgstr "&Salaa"
+
+#~ msgid "&Sign Only"
+#~ msgstr "A&inoastaan allekirjoita"
+
+#~ msgid "&Send As-Is"
+#~ msgstr "Lähetä s&ellaisenaan"
+
+#~ msgid ""
+#~ "There are conflicting encryption preferences for these recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Näillä vastaanottajilla salaustoiveissa on ristiriitoja.\n"
+#~ "Salataanko viesti?"
+
+#~ msgid "Encrypt Message?"
+#~ msgstr "Salataanko viesti?"
+
+#~ msgctxt "@action:button"
+#~ msgid "&Encrypt"
+#~ msgstr "&Salaa"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Encrypt"
+#~ msgstr "&Älä salaa"
+
+#~ msgid ""
+#~ "You have requested to encrypt this message, and to encrypt a copy to "
+#~ "yourself, but no valid trusted encryption keys have been configured for "
+#~ "this identity."
+#~ msgstr ""
+#~ "Pyysit salaamaan viestin sekä kopion itsellesi, mutta tälle henkilöydelle "
+#~ "ei ole asetettu kelvollisia luotettuja salausavaimia."
+
+#~ msgid "Send Unencrypted?"
+#~ msgstr "Lähetetäänkö salaamatta?"
+
+#~ msgid ""
+#~ "Some parts of this message will not be encrypted.\n"
+#~ "Sending only partially encrypted messages might violate site policy and/"
+#~ "or leak sensitive information.\n"
+#~ "Encrypt all parts instead?"
+#~ msgstr ""
+#~ "Joitakin viestin osia ei salata.\n"
+#~ "Vain osin salattujen viestien lähettäminen voi rikkoa palvelinkäytänteitä "
+#~ "tai paljastaa arkaluontoista tietoa.\n"
+#~ "Salataanko sen sijaan kaikki osat?"
+
+#~ msgid ""
+#~ "This message will not be encrypted.\n"
+#~ "Sending unencrypted messages might violate site policy and/or leak "
+#~ "sensitive information.\n"
+#~ "Encrypt messages instead?"
+#~ msgstr ""
+#~ "Tätä viestiä ei salata.\n"
+#~ "Salaamattomien viestien lähettäminen voi rikkoa palvelinkäytänteitä tai "
+#~ "paljastaa arkaluontoista tietoa.\n"
+#~ "Salataanko viestit sen sijaan?"
+
+#~ msgid "&Encrypt All Parts"
+#~ msgstr "Salaa &kaikki osat"
+
+#~ msgid "Unencrypted Message Warning"
+#~ msgstr "Varoitus salaamattomasta viestistä"
 
 #~ msgid "Error message: %1"
 #~ msgstr "Virheviesti: %1"

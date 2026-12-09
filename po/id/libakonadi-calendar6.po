@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"POT-Creation-Date: 2026-12-09 01:07+0000\n"
 "PO-Revision-Date: 2024-09-28 17:47+0700\n"
 "Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -732,7 +732,7 @@ msgid "Do Not Send"
 msgstr "Jangan Kirim"
 
 #: itiphandler_p.cpp:61 itiphandler_p.cpp:63 itiphandler_p.cpp:118
-#: itiphandlerhelper_p.cpp:507
+#: itiphandlerhelper_p.cpp:498
 #, kde-format
 msgid "Error: %1"
 msgstr "Galat: %1"
@@ -806,12 +806,12 @@ msgctxt "@title:window"
 msgid "Group Scheduling Email"
 msgstr "Email Penjadwalan Grup"
 
-#: itiphandlerhelper_p.cpp:145
+#: itiphandlerhelper_p.cpp:136
 #, kde-kuit-format
 msgid "<placeholder>No summary given</placeholder>"
 msgstr "<placeholder>Tidak ada ringkasan yang diberikan</placeholder>"
 
-#: itiphandlerhelper_p.cpp:246
+#: itiphandlerhelper_p.cpp:237
 #, kde-format
 msgid ""
 "The event \"%1\" includes other people.\n"
@@ -820,7 +820,7 @@ msgstr ""
 "Acara \"%1\" termasuk orang lain.\n"
 "Apakah Anda ingin mengemail undangan kepada peserta?"
 
-#: itiphandlerhelper_p.cpp:251
+#: itiphandlerhelper_p.cpp:242
 #, kde-format
 msgid ""
 "The todo \"%1\" includes other people.\n"
@@ -829,7 +829,7 @@ msgstr ""
 "Rencana \"%1\" termasuk orang lain.\n"
 "Apakah Anda ingin mengemail undangan kepada peserta?"
 
-#: itiphandlerhelper_p.cpp:256
+#: itiphandlerhelper_p.cpp:247
 #, kde-format
 msgid ""
 "This incidence includes other people. Should an email be sent to the "
@@ -837,7 +837,7 @@ msgid ""
 msgstr ""
 "Insiden termasuk orang lain. Apakah email harus dikirimkan kepada peserta?"
 
-#: itiphandlerhelper_p.cpp:280
+#: itiphandlerhelper_p.cpp:271
 #, kde-format
 msgid ""
 "You are not the organizer of this event. Editing it will bring your calendar "
@@ -847,7 +847,7 @@ msgstr ""
 "tak tersinkronisasikan dengan kalender penyelenggara. Apakah Anda benar-"
 "benar ingin mengeditnya?"
 
-#: itiphandlerhelper_p.cpp:311
+#: itiphandlerhelper_p.cpp:302
 #, kde-format
 msgid ""
 "You changed the invitation \"%1\".\n"
@@ -856,20 +856,20 @@ msgstr ""
 "Anda mengubah undangan  \"%1\".\n"
 "Apakah Anda ingin mengemail kepada peserta dalam sebuah pesan pembaruan?"
 
-#: itiphandlerhelper_p.cpp:319 itiphandlerhelper_p.cpp:335
-#: itiphandlerhelper_p.cpp:347
+#: itiphandlerhelper_p.cpp:310 itiphandlerhelper_p.cpp:326
+#: itiphandlerhelper_p.cpp:338
 #, kde-format
 msgctxt "@action:button"
 msgid "Send Update"
 msgstr "Kirim Pembaruan"
 
-#: itiphandlerhelper_p.cpp:329 itiphandlerhelper_p.cpp:407
+#: itiphandlerhelper_p.cpp:320 itiphandlerhelper_p.cpp:398
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this task?"
 msgstr ""
 "Apakah Anda ingin mengirim pembaruan status ke penyelenggara pada tugas ini?"
 
-#: itiphandlerhelper_p.cpp:340
+#: itiphandlerhelper_p.cpp:331
 #, kde-format
 msgid ""
 "Your status as an attendee of this event changed. Do you want to send a "
@@ -878,7 +878,7 @@ msgstr ""
 "Statusmu sebagai peserta acara ini berubah. Apakah Anda ingin mengirim "
 "pembaruan status ke penyelenggara acara?"
 
-#: itiphandlerhelper_p.cpp:383
+#: itiphandlerhelper_p.cpp:374
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -887,7 +887,7 @@ msgstr ""
 "Anda menghapus undangan \"%1\".\n"
 "Apakah Anda ingin mengirim email kepada peserta bahwa acara dibatalkan?"
 
-#: itiphandlerhelper_p.cpp:388
+#: itiphandlerhelper_p.cpp:379
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -897,7 +897,7 @@ msgstr ""
 "Apakah Anda ingin mengirim email kepada para peserta bahwa rencana itu "
 "dibatalkan?"
 
-#: itiphandlerhelper_p.cpp:393
+#: itiphandlerhelper_p.cpp:384
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -906,19 +906,19 @@ msgstr ""
 "Anda menghapus undangan \"%1\".\n"
 "Apakah Anda ingin mengirim email kepada peserta bahwa jurnal dibatalkan?"
 
-#: itiphandlerhelper_p.cpp:410
+#: itiphandlerhelper_p.cpp:401
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this journal?"
 msgstr ""
 "Apakah Anda ingin mengirim pembaruan status ke penyelenggara jurnal ini?"
 
-#: itiphandlerhelper_p.cpp:415 itiphandlerhelper_p.cpp:436
+#: itiphandlerhelper_p.cpp:406 itiphandlerhelper_p.cpp:427
 #, kde-format
 msgctxt "@action:button dialog positive answer"
 msgid "Send Update"
 msgstr "Kirim Pembaruan"
 
-#: itiphandlerhelper_p.cpp:430
+#: itiphandlerhelper_p.cpp:421
 #, kde-format
 msgid ""
 "You had previously accepted an invitation to this event. Do you want to send "
@@ -927,17 +927,17 @@ msgstr ""
 "Anda sebelumnya telah menerima undangan ke acara ini. Apakah Anda ingin "
 "mengirim tanggapan terbaru kepada penyelenggara yang menolak undangan?"
 
-#: itiphandlerhelper_p.cpp:475 mailscheduler_p.cpp:126
+#: itiphandlerhelper_p.cpp:466 mailscheduler_p.cpp:126
 #, kde-format
 msgid "Counter proposal: %1"
 msgstr "Usulan: %1"
 
-#: itiphandlerhelper_p.cpp:492
+#: itiphandlerhelper_p.cpp:483
 #, kde-format
 msgid "Sending group scheduling email failed."
 msgstr "Mengirim email penjadwalan grup gagal."
 
-#: itiphandlerhelper_p.cpp:500
+#: itiphandlerhelper_p.cpp:491
 #, kde-format
 msgctxt "@action:button dialog positive answer to abort question"
 msgid "Abort Update"
@@ -1109,268 +1109,94 @@ msgid ""
 "%1\n"
 msgstr ""
 
-#: mailclient_p.cpp:380 mailclient_p.cpp:418
+#: mailclient_p.cpp:133 mailclient_p.cpp:171
 #, kde-format
 msgid "There are no attendees to e-mail"
 msgstr "Tidak ada peserta yang akan diemail"
 
-#: mailclient_p.cpp:426
+#: mailclient_p.cpp:179
 #, kde-format
 msgid "Free Busy Object"
 msgstr "Obyek Senggang Sibuk"
 
-#: mailclient_p.cpp:460 mailclient_p.cpp:491
+#: mailclient_p.cpp:213 mailclient_p.cpp:244
 #, kde-format
 msgid "Free Busy Message"
 msgstr "Pesan Senggang Sibuk"
 
-#: mailclient_p.cpp:625
+#: mailclient_p.cpp:260
 #, kde-format
 msgid "Error while creating transport"
 msgstr "Galat selagi membuat transpor"
 
-#: mailclient_p.cpp:643
+#: mailclient_p.cpp:278
 #, kde-format
 msgid "Error fetching transport. Unable to send invitations"
 msgstr "Galat mengambil transpor. Tak bisa mengirim undangan"
 
-#: mailclient_p.cpp:666
+#: mailclient_p.cpp:290
 #, kde-format
-msgid "Error queuing message in outbox: %1"
-msgstr "Galat mengantrekan pesan di kotak keluar: %1"
-
-#: mailclient_p.cpp:698
-#, kde-format
-msgid ""
-"Examination of the recipient's signing preferences yielded that you be asked "
-"whether or not to sign this message.\n"
-"Sign this message?"
+msgid "This invitation will not be signed."
 msgstr ""
-"Pemeriksaan terhadap preferensi penandatanganan penerima menunjukkan bahwa "
-"Anda ditanya apakah menandatangani pesan ini atau tidak.\n"
-"Tanda tangani pesan ini?"
 
-#: mailclient_p.cpp:703 mailclient_p.cpp:729
-#, kde-format
-msgid "Sign Message?"
-msgstr "Apakah Tanda Tangani Pesan?"
-
-#: mailclient_p.cpp:704 mailclient_p.cpp:730
-#, kde-format
-msgctxt "to sign"
-msgid "&Sign"
-msgstr "&Tanda tangani"
-
-#: mailclient_p.cpp:705 mailclient_p.cpp:731
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Sign"
-msgstr "&Jangan Tanda Tangani"
-
-#: mailclient_p.cpp:725
-#, kde-format
-msgid ""
-"There are conflicting signing preferences for these recipients.\n"
-"Sign this message?"
-msgstr ""
-"Ada preferensi penandatanganan yang konflik terhadap penerimaan tersebut.\n"
-"Tanda tangani pesan ini?"
-
-#: mailclient_p.cpp:750
-#, kde-format
-msgid ""
-"You have requested to sign this message, but no valid signing keys have been "
-"configured for this identity."
-msgstr ""
-"Anda telah diminta untuk menandatangani pesan ini, tetapi tidak ada kunci "
-"penandatanganan valid yang telah dikonfigurasi untuk identitas ini."
-
-#: mailclient_p.cpp:753
-#, kde-format
+#: mailclient_p.cpp:291
+#, fuzzy, kde-format
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Send Unsigned?"
-msgstr "Apakah Kirim Tak Tertandatangani?"
+msgid "Unsigned Invitation"
+msgstr "Undangan Ditolak"
 
-#: mailclient_p.cpp:753
+#: mailclient_p.cpp:292
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "Kirim Tak &Tertandatangani"
 
-#: mailclient_p.cpp:767
+#: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
-msgid ""
-"Some parts of this message will not be signed.\n"
-"Sending only partially signed messages might violate site policy.\n"
-"Sign all parts instead?"
+msgid "Sending the invitation was canceled."
 msgstr ""
-"Beberapa bagian pesan ini belum ditandatangani.\n"
-"Pengiriman pesan yang hanya sebagian yang ditandatangani mungkin menyalahi "
-"kebijakan situs.\n"
-"Tanda tangani semua bagian sebagai gantinya?"
 
-#: mailclient_p.cpp:771
+#: mailclient_p.cpp:299
 #, kde-format
-msgid ""
-"This message will not be signed.\n"
-"Sending unsigned message might violate site policy.\n"
-"Sign message instead?"
+msgid "This invitation will not be encrypted."
 msgstr ""
-"Pesan ini tidak akan ditandatangani.\n"
-"Mengirim pesan yang tak ditandatangani mungkin menyalahi kebijakan situs.\n"
-"Tanda tangani pesan sebagai gantinya?"
 
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign All Parts"
-msgstr "&Tanda tangani Semua Bagian"
-
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign"
-msgstr "&Tanda tangani"
-
-#: mailclient_p.cpp:776
-#, kde-format
+#: mailclient_p.cpp:300
+#, fuzzy, kde-format
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Unsigned-Message Warning"
-msgstr "Peringatan Pesan Tak Tertandatangani"
+msgid "Unencrypted Invitation"
+msgstr "Undangan Ditolak"
 
-#: mailclient_p.cpp:778
-#, kde-format
-msgctxt "@action:button"
-msgid "Send &As Is"
-msgstr "Kirim &Apa Adanya"
-
-#: mailclient_p.cpp:831
-#, kde-format
-msgid ""
-"Valid trusted encryption keys were found for all recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"Kunci enkripsi terpercaya valid yang ditemukan untuk semua penerimaan.\n"
-"Enkripsikan pesan ini?"
-
-#: mailclient_p.cpp:834
-#, kde-format
-msgid ""
-"Examination of the recipient's encryption preferences yielded that you be "
-"asked whether or not to encrypt this message.\n"
-"Encrypt this message?"
-msgstr ""
-"Pemeriksaan preferensi enkripsi penerima menunjukkan bahwa Anda ditanya "
-"apakah akan mengenkripsi pesan ini atau tidak.\n"
-"Enkripsikan pesan ini?"
-
-#: mailclient_p.cpp:839
-#, kde-format
-msgctxt "@title:window"
-msgid "Encrypt Message?"
-msgstr "Enkripsi Pesan?"
-
-#: mailclient_p.cpp:840
-#, kde-format
-msgid "Sign && &Encrypt"
-msgstr "Tanda tangani && &Enkripsi"
-
-#: mailclient_p.cpp:840 mailclient_p.cpp:913
-#, kde-format
-msgid "&Encrypt"
-msgstr "&Enkripsi"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Sign Only"
-msgstr "&Tanda Tangani Saja"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Send As-Is"
-msgstr "&Kirim Apa Adanya"
-
-#: mailclient_p.cpp:861
-#, kde-format
-msgid ""
-"There are conflicting encryption preferences for these recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"Ada preferensi enkripsi yang konflik untuk penerima tersebut.\n"
-"Enkripsikan pesan ini?"
-
-#: mailclient_p.cpp:865
-#, kde-format
-msgid "Encrypt Message?"
-msgstr "Enkripsikan Pesan?"
-
-#: mailclient_p.cpp:866
-#, kde-format
-msgctxt "@action:button"
-msgid "&Encrypt"
-msgstr "&Enkripsi"
-
-#: mailclient_p.cpp:867
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Encrypt"
-msgstr "&Jangan Enkripsikan"
-
-#: mailclient_p.cpp:886
-#, kde-format
-msgid ""
-"You have requested to encrypt this message, and to encrypt a copy to "
-"yourself, but no valid trusted encryption keys have been configured for this "
-"identity."
-msgstr ""
-"Anda memiliki permintaan untuk mengenkripsi pesan ini, dan untuk "
-"mengenkripsi salinan untuk Anda sendiri, tetapi tidak ada kunci enkripsi "
-"terpercaya yang valid untuk identitas ini."
-
-#: mailclient_p.cpp:890
-#, kde-format
-msgid "Send Unencrypted?"
-msgstr "Kirim Tak Terenkripsi?"
-
-#: mailclient_p.cpp:890
+#: mailclient_p.cpp:301
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "Kirim &Tak Terenkripsi"
 
-#: mailclient_p.cpp:904
+#: mailclient_p.cpp:483
 #, kde-format
-msgid ""
-"Some parts of this message will not be encrypted.\n"
-"Sending only partially encrypted messages might violate site policy and/or "
-"leak sensitive information.\n"
-"Encrypt all parts instead?"
+msgid "Could not resolve cryptographic keys for the invitation."
 msgstr ""
-"Beberapa bagian pesan ini tidak dienkripsi.\n"
-"Pengiriman pesan yang hanya sebagian yang dienkripsi mungkin menyalahi "
-"kebijakan situs dan/atau bocornya informasi yang sensitif.\n"
-"Enkripsikan semua bagian sebagai gantinya?"
 
-#: mailclient_p.cpp:909
+#: mailclient_p.cpp:491
 #, kde-format
-msgid ""
-"This message will not be encrypted.\n"
-"Sending unencrypted messages might violate site policy and/or leak sensitive "
-"information.\n"
-"Encrypt messages instead?"
+msgid "No supported cryptographic protocol was selected."
 msgstr ""
-"Pesan ini tidak akan dienkripsi.\n"
-"Pengiriman pesan tak terenkripsi mungkin menyalahi kebijakan situs dan/atau "
-"membocorkan informasi sensitif.\n"
-"Enkripsi pesan sebagai gantinya?"
 
-#: mailclient_p.cpp:913
+#: mailclient_p.cpp:506
 #, kde-format
-msgid "&Encrypt All Parts"
-msgstr "&Enkripsi Semua Bagian"
+msgctxt "@title:window"
+msgid "Key Expiry Warning"
+msgstr ""
 
-#: mailclient_p.cpp:915
+#: mailclient_p.cpp:622
 #, kde-format
-msgid "Unencrypted Message Warning"
-msgstr "Peringatan Pesan Tak Terenkripsi"
+msgid "Error queuing message in outbox: %1"
+msgstr "Galat mengantrekan pesan di kotak keluar: %1"
 
 #: mailscheduler_p.cpp:199
 #, kde-format
@@ -2291,6 +2117,169 @@ msgstr "Deskripsi"
 #, kde-format
 msgid "Purging completed to-dos"
 msgstr "Memusnahkan rencana yang dirampungkan"
+
+#~ msgid ""
+#~ "Examination of the recipient's signing preferences yielded that you be "
+#~ "asked whether or not to sign this message.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "Pemeriksaan terhadap preferensi penandatanganan penerima menunjukkan "
+#~ "bahwa Anda ditanya apakah menandatangani pesan ini atau tidak.\n"
+#~ "Tanda tangani pesan ini?"
+
+#~ msgid "Sign Message?"
+#~ msgstr "Apakah Tanda Tangani Pesan?"
+
+#~ msgctxt "to sign"
+#~ msgid "&Sign"
+#~ msgstr "&Tanda tangani"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Sign"
+#~ msgstr "&Jangan Tanda Tangani"
+
+#~ msgid ""
+#~ "There are conflicting signing preferences for these recipients.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "Ada preferensi penandatanganan yang konflik terhadap penerimaan "
+#~ "tersebut.\n"
+#~ "Tanda tangani pesan ini?"
+
+#~ msgid ""
+#~ "You have requested to sign this message, but no valid signing keys have "
+#~ "been configured for this identity."
+#~ msgstr ""
+#~ "Anda telah diminta untuk menandatangani pesan ini, tetapi tidak ada kunci "
+#~ "penandatanganan valid yang telah dikonfigurasi untuk identitas ini."
+
+#~ msgctxt "@title:window"
+#~ msgid "Send Unsigned?"
+#~ msgstr "Apakah Kirim Tak Tertandatangani?"
+
+#~ msgid ""
+#~ "Some parts of this message will not be signed.\n"
+#~ "Sending only partially signed messages might violate site policy.\n"
+#~ "Sign all parts instead?"
+#~ msgstr ""
+#~ "Beberapa bagian pesan ini belum ditandatangani.\n"
+#~ "Pengiriman pesan yang hanya sebagian yang ditandatangani mungkin "
+#~ "menyalahi kebijakan situs.\n"
+#~ "Tanda tangani semua bagian sebagai gantinya?"
+
+#~ msgid ""
+#~ "This message will not be signed.\n"
+#~ "Sending unsigned message might violate site policy.\n"
+#~ "Sign message instead?"
+#~ msgstr ""
+#~ "Pesan ini tidak akan ditandatangani.\n"
+#~ "Mengirim pesan yang tak ditandatangani mungkin menyalahi kebijakan "
+#~ "situs.\n"
+#~ "Tanda tangani pesan sebagai gantinya?"
+
+#~ msgid "&Sign All Parts"
+#~ msgstr "&Tanda tangani Semua Bagian"
+
+#~ msgid "&Sign"
+#~ msgstr "&Tanda tangani"
+
+#~ msgctxt "@title:window"
+#~ msgid "Unsigned-Message Warning"
+#~ msgstr "Peringatan Pesan Tak Tertandatangani"
+
+#~ msgctxt "@action:button"
+#~ msgid "Send &As Is"
+#~ msgstr "Kirim &Apa Adanya"
+
+#~ msgid ""
+#~ "Valid trusted encryption keys were found for all recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Kunci enkripsi terpercaya valid yang ditemukan untuk semua penerimaan.\n"
+#~ "Enkripsikan pesan ini?"
+
+#~ msgid ""
+#~ "Examination of the recipient's encryption preferences yielded that you be "
+#~ "asked whether or not to encrypt this message.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Pemeriksaan preferensi enkripsi penerima menunjukkan bahwa Anda ditanya "
+#~ "apakah akan mengenkripsi pesan ini atau tidak.\n"
+#~ "Enkripsikan pesan ini?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Encrypt Message?"
+#~ msgstr "Enkripsi Pesan?"
+
+#~ msgid "Sign && &Encrypt"
+#~ msgstr "Tanda tangani && &Enkripsi"
+
+#~ msgid "&Encrypt"
+#~ msgstr "&Enkripsi"
+
+#~ msgid "&Sign Only"
+#~ msgstr "&Tanda Tangani Saja"
+
+#~ msgid "&Send As-Is"
+#~ msgstr "&Kirim Apa Adanya"
+
+#~ msgid ""
+#~ "There are conflicting encryption preferences for these recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Ada preferensi enkripsi yang konflik untuk penerima tersebut.\n"
+#~ "Enkripsikan pesan ini?"
+
+#~ msgid "Encrypt Message?"
+#~ msgstr "Enkripsikan Pesan?"
+
+#~ msgctxt "@action:button"
+#~ msgid "&Encrypt"
+#~ msgstr "&Enkripsi"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Encrypt"
+#~ msgstr "&Jangan Enkripsikan"
+
+#~ msgid ""
+#~ "You have requested to encrypt this message, and to encrypt a copy to "
+#~ "yourself, but no valid trusted encryption keys have been configured for "
+#~ "this identity."
+#~ msgstr ""
+#~ "Anda memiliki permintaan untuk mengenkripsi pesan ini, dan untuk "
+#~ "mengenkripsi salinan untuk Anda sendiri, tetapi tidak ada kunci enkripsi "
+#~ "terpercaya yang valid untuk identitas ini."
+
+#~ msgid "Send Unencrypted?"
+#~ msgstr "Kirim Tak Terenkripsi?"
+
+#~ msgid ""
+#~ "Some parts of this message will not be encrypted.\n"
+#~ "Sending only partially encrypted messages might violate site policy and/"
+#~ "or leak sensitive information.\n"
+#~ "Encrypt all parts instead?"
+#~ msgstr ""
+#~ "Beberapa bagian pesan ini tidak dienkripsi.\n"
+#~ "Pengiriman pesan yang hanya sebagian yang dienkripsi mungkin menyalahi "
+#~ "kebijakan situs dan/atau bocornya informasi yang sensitif.\n"
+#~ "Enkripsikan semua bagian sebagai gantinya?"
+
+#~ msgid ""
+#~ "This message will not be encrypted.\n"
+#~ "Sending unencrypted messages might violate site policy and/or leak "
+#~ "sensitive information.\n"
+#~ "Encrypt messages instead?"
+#~ msgstr ""
+#~ "Pesan ini tidak akan dienkripsi.\n"
+#~ "Pengiriman pesan tak terenkripsi mungkin menyalahi kebijakan situs dan/"
+#~ "atau membocorkan informasi sensitif.\n"
+#~ "Enkripsi pesan sebagai gantinya?"
+
+#~ msgid "&Encrypt All Parts"
+#~ msgstr "&Enkripsi Semua Bagian"
+
+#~ msgid "Unencrypted Message Warning"
+#~ msgstr "Peringatan Pesan Tak Terenkripsi"
 
 #~ msgid "Error message: %1"
 #~ msgstr "Pesan galat: %1"

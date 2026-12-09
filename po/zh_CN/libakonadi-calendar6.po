@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"POT-Creation-Date: 2026-12-09 01:07+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -675,7 +675,7 @@ msgid "Do Not Send"
 msgstr "不发送"
 
 #: itiphandler_p.cpp:61 itiphandler_p.cpp:63 itiphandler_p.cpp:118
-#: itiphandlerhelper_p.cpp:507
+#: itiphandlerhelper_p.cpp:498
 #, kde-format
 msgid "Error: %1"
 msgstr "错误：%1"
@@ -749,12 +749,12 @@ msgctxt "@title:window"
 msgid "Group Scheduling Email"
 msgstr "分组日程安排邮件"
 
-#: itiphandlerhelper_p.cpp:145
+#: itiphandlerhelper_p.cpp:136
 #, kde-kuit-format
 msgid "<placeholder>No summary given</placeholder>"
 msgstr "<placeholder>无摘要</placeholder>"
 
-#: itiphandlerhelper_p.cpp:246
+#: itiphandlerhelper_p.cpp:237
 #, kde-format
 msgid ""
 "The event \"%1\" includes other people.\n"
@@ -763,7 +763,7 @@ msgstr ""
 "事件“%1”中还包括其他人。\n"
 "您想要向这些参与者们邮寄邀请信吗？"
 
-#: itiphandlerhelper_p.cpp:251
+#: itiphandlerhelper_p.cpp:242
 #, kde-format
 msgid ""
 "The todo \"%1\" includes other people.\n"
@@ -772,14 +772,14 @@ msgstr ""
 "待办“%1”中还包括其他人。\n"
 "您想要向这些参与者们邮寄邀请信吗？"
 
-#: itiphandlerhelper_p.cpp:256
+#: itiphandlerhelper_p.cpp:247
 #, kde-format
 msgid ""
 "This incidence includes other people. Should an email be sent to the "
 "attendees?"
 msgstr "此事件包括了其他人。是否要向参与者们发送信件？"
 
-#: itiphandlerhelper_p.cpp:280
+#: itiphandlerhelper_p.cpp:271
 #, kde-format
 msgid ""
 "You are not the organizer of this event. Editing it will bring your calendar "
@@ -788,7 +788,7 @@ msgstr ""
 "您不是事件的组织者，因此编辑本事件会使得它与组织者的日程不同步。您确认要编辑"
 "它吗？"
 
-#: itiphandlerhelper_p.cpp:311
+#: itiphandlerhelper_p.cpp:302
 #, kde-format
 msgid ""
 "You changed the invitation \"%1\".\n"
@@ -797,26 +797,26 @@ msgstr ""
 "您已经更改了邀请“%1”。\n"
 "您想要向参与者们发送通知信件吗？"
 
-#: itiphandlerhelper_p.cpp:319 itiphandlerhelper_p.cpp:335
-#: itiphandlerhelper_p.cpp:347
+#: itiphandlerhelper_p.cpp:310 itiphandlerhelper_p.cpp:326
+#: itiphandlerhelper_p.cpp:338
 #, kde-format
 msgctxt "@action:button"
 msgid "Send Update"
 msgstr "发送更新"
 
-#: itiphandlerhelper_p.cpp:329 itiphandlerhelper_p.cpp:407
+#: itiphandlerhelper_p.cpp:320 itiphandlerhelper_p.cpp:398
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this task?"
 msgstr "您想要向任务的组织者发送状态更新通知信吗？"
 
-#: itiphandlerhelper_p.cpp:340
+#: itiphandlerhelper_p.cpp:331
 #, kde-format
 msgid ""
 "Your status as an attendee of this event changed. Do you want to send a "
 "status update to the event organizer?"
 msgstr "您在此事件中的参与状态已经改变。您想要向事件组织者发送通知信吗？"
 
-#: itiphandlerhelper_p.cpp:383
+#: itiphandlerhelper_p.cpp:374
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -825,7 +825,7 @@ msgstr ""
 "您已经删除了邀请“%1”。\n"
 "您想要向参与者们发送事件取消通知信吗？"
 
-#: itiphandlerhelper_p.cpp:388
+#: itiphandlerhelper_p.cpp:379
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -834,7 +834,7 @@ msgstr ""
 "您已经删除了邀请“%1”。\n"
 "您想要向参与者们发送待办取消通知信吗？"
 
-#: itiphandlerhelper_p.cpp:393
+#: itiphandlerhelper_p.cpp:384
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -843,18 +843,18 @@ msgstr ""
 "您已经删除了邀请“%1”。\n"
 "您想要向参与者们发送日记取消通知信吗？"
 
-#: itiphandlerhelper_p.cpp:410
+#: itiphandlerhelper_p.cpp:401
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this journal?"
 msgstr "您想要向日记的组织者发送状态更新通知信吗？"
 
-#: itiphandlerhelper_p.cpp:415 itiphandlerhelper_p.cpp:436
+#: itiphandlerhelper_p.cpp:406 itiphandlerhelper_p.cpp:427
 #, kde-format
 msgctxt "@action:button dialog positive answer"
 msgid "Send Update"
 msgstr "发送更新"
 
-#: itiphandlerhelper_p.cpp:430
+#: itiphandlerhelper_p.cpp:421
 #, kde-format
 msgid ""
 "You had previously accepted an invitation to this event. Do you want to send "
@@ -862,17 +862,17 @@ msgid ""
 msgstr ""
 "您之前接受了此活动的邀请。您想要向该活动的组织者重新发送拒绝邀请的回复吗？"
 
-#: itiphandlerhelper_p.cpp:475 mailscheduler_p.cpp:126
+#: itiphandlerhelper_p.cpp:466 mailscheduler_p.cpp:126
 #, kde-format
 msgid "Counter proposal: %1"
 msgstr "对案：%1"
 
-#: itiphandlerhelper_p.cpp:492
+#: itiphandlerhelper_p.cpp:483
 #, kde-format
 msgid "Sending group scheduling email failed."
 msgstr "发送分组日程安排邮件失败。"
 
-#: itiphandlerhelper_p.cpp:500
+#: itiphandlerhelper_p.cpp:491
 #, kde-format
 msgctxt "@action:button dialog positive answer to abort question"
 msgid "Abort Update"
@@ -1040,260 +1040,94 @@ msgstr ""
 "日记文本：\n"
 "%1\n"
 
-#: mailclient_p.cpp:380 mailclient_p.cpp:418
+#: mailclient_p.cpp:133 mailclient_p.cpp:171
 #, kde-format
 msgid "There are no attendees to e-mail"
 msgstr "没有其他可发电子邮件的参与者"
 
-#: mailclient_p.cpp:426
+#: mailclient_p.cpp:179
 #, kde-format
 msgid "Free Busy Object"
 msgstr "忙碌空闲对象"
 
-#: mailclient_p.cpp:460 mailclient_p.cpp:491
+#: mailclient_p.cpp:213 mailclient_p.cpp:244
 #, kde-format
 msgid "Free Busy Message"
 msgstr "忙碌空闲消息"
 
-#: mailclient_p.cpp:625
+#: mailclient_p.cpp:260
 #, kde-format
 msgid "Error while creating transport"
 msgstr "创建传输时出错"
 
-#: mailclient_p.cpp:643
+#: mailclient_p.cpp:278
 #, kde-format
 msgid "Error fetching transport. Unable to send invitations"
 msgstr "获取传输时出错。无法发送邀请。"
 
-#: mailclient_p.cpp:666
+#: mailclient_p.cpp:290
 #, kde-format
-msgid "Error queuing message in outbox: %1"
-msgstr "消息排队出错，位于发件箱： %1"
-
-#: mailclient_p.cpp:698
-#, kde-format
-msgid ""
-"Examination of the recipient's signing preferences yielded that you be asked "
-"whether or not to sign this message.\n"
-"Sign this message?"
+msgid "This invitation will not be signed."
 msgstr ""
-"根据收件人签名首选项的检查，要询问您是否签名此信件。\n"
-"您要签名此信件吗？"
 
-#: mailclient_p.cpp:703 mailclient_p.cpp:729
-#, kde-format
-msgid "Sign Message?"
-msgstr "签名信件吗？"
-
-#: mailclient_p.cpp:704 mailclient_p.cpp:730
-#, kde-format
-msgctxt "to sign"
-msgid "&Sign"
-msgstr "签名(&S)"
-
-#: mailclient_p.cpp:705 mailclient_p.cpp:731
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Sign"
-msgstr "不签名(&N)"
-
-#: mailclient_p.cpp:725
-#, kde-format
-msgid ""
-"There are conflicting signing preferences for these recipients.\n"
-"Sign this message?"
-msgstr ""
-"这些收件人的签名首选项设置存在冲突。\n"
-"要签名此信件吗？"
-
-#: mailclient_p.cpp:750
-#, kde-format
-msgid ""
-"You have requested to sign this message, but no valid signing keys have been "
-"configured for this identity."
-msgstr "此信件要求您签名，但是没有为此身份配置有效的签名密钥。"
-
-#: mailclient_p.cpp:753
-#, kde-format
+#: mailclient_p.cpp:291
+#, fuzzy, kde-format
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Send Unsigned?"
-msgstr "不签名发送？"
+msgid "Unsigned Invitation"
+msgstr "已拒绝的邀请"
 
-#: mailclient_p.cpp:753
+#: mailclient_p.cpp:292
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "不签名发送(&U)"
 
-#: mailclient_p.cpp:767
+#: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
-msgid ""
-"Some parts of this message will not be signed.\n"
-"Sending only partially signed messages might violate site policy.\n"
-"Sign all parts instead?"
+msgid "Sending the invitation was canceled."
 msgstr ""
-"此信件的部分内容将不被签名。\n"
-"发送仅部分签名的信件可能违反站点规定。\n"
-"要改为签名全部内容吗？"
 
-#: mailclient_p.cpp:771
+#: mailclient_p.cpp:299
 #, kde-format
-msgid ""
-"This message will not be signed.\n"
-"Sending unsigned message might violate site policy.\n"
-"Sign message instead?"
+msgid "This invitation will not be encrypted."
 msgstr ""
-"此信件将不被签名。\n"
-"发送未签名的信件可能违反站点规定。\n"
-"要改为签名信件吗？"
 
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign All Parts"
-msgstr "签名所有部分(&S)"
-
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign"
-msgstr "签名(&S)"
-
-#: mailclient_p.cpp:776
-#, kde-format
+#: mailclient_p.cpp:300
+#, fuzzy, kde-format
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Unsigned-Message Warning"
-msgstr "未签名信件警告"
+msgid "Unencrypted Invitation"
+msgstr "已拒绝的邀请"
 
-#: mailclient_p.cpp:778
-#, kde-format
-msgctxt "@action:button"
-msgid "Send &As Is"
-msgstr "原样发送(&A)"
-
-#: mailclient_p.cpp:831
-#, kde-format
-msgid ""
-"Valid trusted encryption keys were found for all recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"找到了所有收件人的有效已信任加密密钥。\n"
-"要加密此信件吗？"
-
-#: mailclient_p.cpp:834
-#, kde-format
-msgid ""
-"Examination of the recipient's encryption preferences yielded that you be "
-"asked whether or not to encrypt this message.\n"
-"Encrypt this message?"
-msgstr ""
-"根据收件人签名首选项的检查，要询问您是否加密此信件。\n"
-"您要加密此信件吗？"
-
-#: mailclient_p.cpp:839
-#, kde-format
-msgctxt "@title:window"
-msgid "Encrypt Message?"
-msgstr "加密信件吗？"
-
-#: mailclient_p.cpp:840
-#, kde-format
-msgid "Sign && &Encrypt"
-msgstr "签名并加密(&E)"
-
-#: mailclient_p.cpp:840 mailclient_p.cpp:913
-#, kde-format
-msgid "&Encrypt"
-msgstr "加密(&E)"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Sign Only"
-msgstr "仅签名(&S)"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Send As-Is"
-msgstr "原样发送(&S)"
-
-#: mailclient_p.cpp:861
-#, kde-format
-msgid ""
-"There are conflicting encryption preferences for these recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"这些收件人的加密首选项设置存在冲突。\n"
-"要加密此信件吗？"
-
-#: mailclient_p.cpp:865
-#, kde-format
-msgid "Encrypt Message?"
-msgstr "加密信件吗？"
-
-#: mailclient_p.cpp:866
-#, kde-format
-msgctxt "@action:button"
-msgid "&Encrypt"
-msgstr "加密(&E)"
-
-#: mailclient_p.cpp:867
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Encrypt"
-msgstr "不加密(&N)"
-
-#: mailclient_p.cpp:886
-#, kde-format
-msgid ""
-"You have requested to encrypt this message, and to encrypt a copy to "
-"yourself, but no valid trusted encryption keys have been configured for this "
-"identity."
-msgstr ""
-"此信件要求您加密，并且发送一份加密后的副本给您自己，但是没有为此身份配置有效"
-"的已信任加密密钥。"
-
-#: mailclient_p.cpp:890
-#, kde-format
-msgid "Send Unencrypted?"
-msgstr "不加密发送吗？"
-
-#: mailclient_p.cpp:890
+#: mailclient_p.cpp:301
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "不加密发送(&U)"
 
-#: mailclient_p.cpp:904
+#: mailclient_p.cpp:483
 #, kde-format
-msgid ""
-"Some parts of this message will not be encrypted.\n"
-"Sending only partially encrypted messages might violate site policy and/or "
-"leak sensitive information.\n"
-"Encrypt all parts instead?"
+msgid "Could not resolve cryptographic keys for the invitation."
 msgstr ""
-"此信件的部分内容将不被加密。\n"
-"发送仅部分加密的信件可能违反站点规定和泄露敏感信息。\n"
-"要改为加密全部内容吗？"
 
-#: mailclient_p.cpp:909
+#: mailclient_p.cpp:491
 #, kde-format
-msgid ""
-"This message will not be encrypted.\n"
-"Sending unencrypted messages might violate site policy and/or leak sensitive "
-"information.\n"
-"Encrypt messages instead?"
+msgid "No supported cryptographic protocol was selected."
 msgstr ""
-"此信件将不被加密。\n"
-"发送不加密的信件可能违反站点规定和泄露敏感信息。\n"
-"要改为加密信件吗？"
 
-#: mailclient_p.cpp:913
+#: mailclient_p.cpp:506
 #, kde-format
-msgid "&Encrypt All Parts"
-msgstr "加密所有部分(&E)"
+msgctxt "@title:window"
+msgid "Key Expiry Warning"
+msgstr ""
 
-#: mailclient_p.cpp:915
+#: mailclient_p.cpp:622
 #, kde-format
-msgid "Unencrypted Message Warning"
-msgstr "未加密信件警告"
+msgid "Error queuing message in outbox: %1"
+msgstr "消息排队出错，位于发件箱： %1"
 
 #: mailscheduler_p.cpp:199
 #, kde-format
@@ -2145,3 +1979,156 @@ msgstr "描述"
 #, kde-format
 msgid "Purging completed to-dos"
 msgstr "正在删除已完成待办事项"
+
+#~ msgid ""
+#~ "Examination of the recipient's signing preferences yielded that you be "
+#~ "asked whether or not to sign this message.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "根据收件人签名首选项的检查，要询问您是否签名此信件。\n"
+#~ "您要签名此信件吗？"
+
+#~ msgid "Sign Message?"
+#~ msgstr "签名信件吗？"
+
+#~ msgctxt "to sign"
+#~ msgid "&Sign"
+#~ msgstr "签名(&S)"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Sign"
+#~ msgstr "不签名(&N)"
+
+#~ msgid ""
+#~ "There are conflicting signing preferences for these recipients.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "这些收件人的签名首选项设置存在冲突。\n"
+#~ "要签名此信件吗？"
+
+#~ msgid ""
+#~ "You have requested to sign this message, but no valid signing keys have "
+#~ "been configured for this identity."
+#~ msgstr "此信件要求您签名，但是没有为此身份配置有效的签名密钥。"
+
+#~ msgctxt "@title:window"
+#~ msgid "Send Unsigned?"
+#~ msgstr "不签名发送？"
+
+#~ msgid ""
+#~ "Some parts of this message will not be signed.\n"
+#~ "Sending only partially signed messages might violate site policy.\n"
+#~ "Sign all parts instead?"
+#~ msgstr ""
+#~ "此信件的部分内容将不被签名。\n"
+#~ "发送仅部分签名的信件可能违反站点规定。\n"
+#~ "要改为签名全部内容吗？"
+
+#~ msgid ""
+#~ "This message will not be signed.\n"
+#~ "Sending unsigned message might violate site policy.\n"
+#~ "Sign message instead?"
+#~ msgstr ""
+#~ "此信件将不被签名。\n"
+#~ "发送未签名的信件可能违反站点规定。\n"
+#~ "要改为签名信件吗？"
+
+#~ msgid "&Sign All Parts"
+#~ msgstr "签名所有部分(&S)"
+
+#~ msgid "&Sign"
+#~ msgstr "签名(&S)"
+
+#~ msgctxt "@title:window"
+#~ msgid "Unsigned-Message Warning"
+#~ msgstr "未签名信件警告"
+
+#~ msgctxt "@action:button"
+#~ msgid "Send &As Is"
+#~ msgstr "原样发送(&A)"
+
+#~ msgid ""
+#~ "Valid trusted encryption keys were found for all recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "找到了所有收件人的有效已信任加密密钥。\n"
+#~ "要加密此信件吗？"
+
+#~ msgid ""
+#~ "Examination of the recipient's encryption preferences yielded that you be "
+#~ "asked whether or not to encrypt this message.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "根据收件人签名首选项的检查，要询问您是否加密此信件。\n"
+#~ "您要加密此信件吗？"
+
+#~ msgctxt "@title:window"
+#~ msgid "Encrypt Message?"
+#~ msgstr "加密信件吗？"
+
+#~ msgid "Sign && &Encrypt"
+#~ msgstr "签名并加密(&E)"
+
+#~ msgid "&Encrypt"
+#~ msgstr "加密(&E)"
+
+#~ msgid "&Sign Only"
+#~ msgstr "仅签名(&S)"
+
+#~ msgid "&Send As-Is"
+#~ msgstr "原样发送(&S)"
+
+#~ msgid ""
+#~ "There are conflicting encryption preferences for these recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "这些收件人的加密首选项设置存在冲突。\n"
+#~ "要加密此信件吗？"
+
+#~ msgid "Encrypt Message?"
+#~ msgstr "加密信件吗？"
+
+#~ msgctxt "@action:button"
+#~ msgid "&Encrypt"
+#~ msgstr "加密(&E)"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Encrypt"
+#~ msgstr "不加密(&N)"
+
+#~ msgid ""
+#~ "You have requested to encrypt this message, and to encrypt a copy to "
+#~ "yourself, but no valid trusted encryption keys have been configured for "
+#~ "this identity."
+#~ msgstr ""
+#~ "此信件要求您加密，并且发送一份加密后的副本给您自己，但是没有为此身份配置有"
+#~ "效的已信任加密密钥。"
+
+#~ msgid "Send Unencrypted?"
+#~ msgstr "不加密发送吗？"
+
+#~ msgid ""
+#~ "Some parts of this message will not be encrypted.\n"
+#~ "Sending only partially encrypted messages might violate site policy and/"
+#~ "or leak sensitive information.\n"
+#~ "Encrypt all parts instead?"
+#~ msgstr ""
+#~ "此信件的部分内容将不被加密。\n"
+#~ "发送仅部分加密的信件可能违反站点规定和泄露敏感信息。\n"
+#~ "要改为加密全部内容吗？"
+
+#~ msgid ""
+#~ "This message will not be encrypted.\n"
+#~ "Sending unencrypted messages might violate site policy and/or leak "
+#~ "sensitive information.\n"
+#~ "Encrypt messages instead?"
+#~ msgstr ""
+#~ "此信件将不被加密。\n"
+#~ "发送不加密的信件可能违反站点规定和泄露敏感信息。\n"
+#~ "要改为加密信件吗？"
+
+#~ msgid "&Encrypt All Parts"
+#~ msgstr "加密所有部分(&E)"
+
+#~ msgid "Unencrypted Message Warning"
+#~ msgstr "未加密信件警告"

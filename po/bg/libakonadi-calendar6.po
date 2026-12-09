@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"POT-Creation-Date: 2026-12-09 01:07+0000\n"
 "PO-Revision-Date: 2026-08-13 10:13+0200\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -702,7 +702,7 @@ msgid "Do Not Send"
 msgstr "Да не се изпраща"
 
 #: itiphandler_p.cpp:61 itiphandler_p.cpp:63 itiphandler_p.cpp:118
-#: itiphandlerhelper_p.cpp:507
+#: itiphandlerhelper_p.cpp:498
 #, kde-format
 msgid "Error: %1"
 msgstr "Грешка: %1"
@@ -776,12 +776,12 @@ msgctxt "@title:window"
 msgid "Group Scheduling Email"
 msgstr "Имейл за групово планиране"
 
-#: itiphandlerhelper_p.cpp:145
+#: itiphandlerhelper_p.cpp:136
 #, kde-kuit-format
 msgid "<placeholder>No summary given</placeholder>"
 msgstr "<placeholder> Не е дадено обобщение </placeholder>"
 
-#: itiphandlerhelper_p.cpp:246
+#: itiphandlerhelper_p.cpp:237
 #, kde-format
 msgid ""
 "The event \"%1\" includes other people.\n"
@@ -790,7 +790,7 @@ msgstr ""
 "Събитието „%1“ включва други хора. \n"
 "Искате ли да изпратите поканата по имейл до присъстващите?"
 
-#: itiphandlerhelper_p.cpp:251
+#: itiphandlerhelper_p.cpp:242
 #, kde-format
 msgid ""
 "The todo \"%1\" includes other people.\n"
@@ -799,7 +799,7 @@ msgstr ""
 "Заданието „%1“ включва други хора. \n"
 "Искате ли да изпратите поканата по имейл до присъстващите?"
 
-#: itiphandlerhelper_p.cpp:256
+#: itiphandlerhelper_p.cpp:247
 #, kde-format
 msgid ""
 "This incidence includes other people. Should an email be sent to the "
@@ -808,7 +808,7 @@ msgstr ""
 "Този случай включва други хора. Трябва ли да се изпрати имейл до "
 "присъстващите?"
 
-#: itiphandlerhelper_p.cpp:280
+#: itiphandlerhelper_p.cpp:271
 #, kde-format
 msgid ""
 "You are not the organizer of this event. Editing it will bring your calendar "
@@ -818,7 +818,7 @@ msgstr ""
 "несинхронизиране на календара ви с календара на организатора. Наистина ли "
 "искате да го редактирате?"
 
-#: itiphandlerhelper_p.cpp:311
+#: itiphandlerhelper_p.cpp:302
 #, kde-format
 msgid ""
 "You changed the invitation \"%1\".\n"
@@ -827,21 +827,21 @@ msgstr ""
 "Променихте поканата „%1“. \n"
 "Искате ли да изпратите на участниците съобщение за актуализация по имейл?"
 
-#: itiphandlerhelper_p.cpp:319 itiphandlerhelper_p.cpp:335
-#: itiphandlerhelper_p.cpp:347
+#: itiphandlerhelper_p.cpp:310 itiphandlerhelper_p.cpp:326
+#: itiphandlerhelper_p.cpp:338
 #, kde-format
 msgctxt "@action:button"
 msgid "Send Update"
 msgstr "Изпращане на актуализация"
 
-#: itiphandlerhelper_p.cpp:329 itiphandlerhelper_p.cpp:407
+#: itiphandlerhelper_p.cpp:320 itiphandlerhelper_p.cpp:398
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this task?"
 msgstr ""
 "Искате ли да изпратите актуализация на състоянието на организатора на тази "
 "задача?"
 
-#: itiphandlerhelper_p.cpp:340
+#: itiphandlerhelper_p.cpp:331
 #, kde-format
 msgid ""
 "Your status as an attendee of this event changed. Do you want to send a "
@@ -850,7 +850,7 @@ msgstr ""
 "Състоянието ви като участник в това събитие се промени. Искате ли да "
 "изпратите актуализация на състоянието на организатора на събитието?"
 
-#: itiphandlerhelper_p.cpp:383
+#: itiphandlerhelper_p.cpp:374
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -859,7 +859,7 @@ msgstr ""
 "Премахнахте поканата „%1“ . \n"
 "Искате ли да изпратите имейл до присъстващите, че събитието е отменено?"
 
-#: itiphandlerhelper_p.cpp:388
+#: itiphandlerhelper_p.cpp:379
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -868,7 +868,7 @@ msgstr ""
 "Премахнахте поканата „%1“ . \n"
 "Искате ли да изпратите имейл до присъстващите, че заданието е отменено?"
 
-#: itiphandlerhelper_p.cpp:393
+#: itiphandlerhelper_p.cpp:384
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -877,20 +877,20 @@ msgstr ""
 "Премахнахте поканата „%1“ . \n"
 "Искате ли да изпратите имейл до присъстващите, че списанието е отменено?"
 
-#: itiphandlerhelper_p.cpp:410
+#: itiphandlerhelper_p.cpp:401
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this journal?"
 msgstr ""
 "Искате ли да изпратите актуализация на състоянието на организатора на това "
 "списание?"
 
-#: itiphandlerhelper_p.cpp:415 itiphandlerhelper_p.cpp:436
+#: itiphandlerhelper_p.cpp:406 itiphandlerhelper_p.cpp:427
 #, kde-format
 msgctxt "@action:button dialog positive answer"
 msgid "Send Update"
 msgstr "Изпращане на актуализация"
 
-#: itiphandlerhelper_p.cpp:430
+#: itiphandlerhelper_p.cpp:421
 #, kde-format
 msgid ""
 "You had previously accepted an invitation to this event. Do you want to send "
@@ -899,17 +899,17 @@ msgstr ""
 "По-рано сте приели покана за това събитие. Искате ли да изпратите "
 "актуализиран отговор на организатора, който отказва поканата?"
 
-#: itiphandlerhelper_p.cpp:475 mailscheduler_p.cpp:126
+#: itiphandlerhelper_p.cpp:466 mailscheduler_p.cpp:126
 #, kde-format
 msgid "Counter proposal: %1"
 msgstr "Броячно предложение: %1"
 
-#: itiphandlerhelper_p.cpp:492
+#: itiphandlerhelper_p.cpp:483
 #, kde-format
 msgid "Sending group scheduling email failed."
 msgstr "Изпращането на имейл за групово планиране е неуспешно."
 
-#: itiphandlerhelper_p.cpp:500
+#: itiphandlerhelper_p.cpp:491
 #, kde-format
 msgctxt "@action:button dialog positive answer to abort question"
 msgid "Abort Update"
@@ -1080,267 +1080,94 @@ msgstr ""
 "Текст на дневника:\n"
 "%1\n"
 
-#: mailclient_p.cpp:380 mailclient_p.cpp:418
+#: mailclient_p.cpp:133 mailclient_p.cpp:171
 #, kde-format
 msgid "There are no attendees to e-mail"
 msgstr "Няма участници в имейла"
 
-#: mailclient_p.cpp:426
+#: mailclient_p.cpp:179
 #, kde-format
 msgid "Free Busy Object"
 msgstr "Обект заетост"
 
-#: mailclient_p.cpp:460 mailclient_p.cpp:491
+#: mailclient_p.cpp:213 mailclient_p.cpp:244
 #, kde-format
 msgid "Free Busy Message"
 msgstr "Безплатно заето съобщение"
 
-#: mailclient_p.cpp:625
+#: mailclient_p.cpp:260
 #, kde-format
 msgid "Error while creating transport"
 msgstr "Грешка при създаване на транспорт"
 
-#: mailclient_p.cpp:643
+#: mailclient_p.cpp:278
 #, kde-format
 msgid "Error fetching transport. Unable to send invitations"
 msgstr "Грешка при извличането на транспорта. Не може да се изпратят покани"
 
-#: mailclient_p.cpp:666
+#: mailclient_p.cpp:290
 #, kde-format
-msgid "Error queuing message in outbox: %1"
-msgstr "Грешка при изпращане на съобщение на опашка в изходящи: %1"
-
-#: mailclient_p.cpp:698
-#, kde-format
-msgid ""
-"Examination of the recipient's signing preferences yielded that you be asked "
-"whether or not to sign this message.\n"
-"Sign this message?"
+msgid "This invitation will not be signed."
 msgstr ""
-"Проверката на предпочитанията за подписване на получателя даде резултат да "
-"бъдете попитани дали да подпишете това съобщение или не. \n"
-"Искате ли да подпишете това съобщение?"
 
-#: mailclient_p.cpp:703 mailclient_p.cpp:729
-#, kde-format
-msgid "Sign Message?"
-msgstr "Подписване на писмото?"
-
-#: mailclient_p.cpp:704 mailclient_p.cpp:730
-#, kde-format
-msgctxt "to sign"
-msgid "&Sign"
-msgstr "&Подписване"
-
-#: mailclient_p.cpp:705 mailclient_p.cpp:731
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Sign"
-msgstr "Без &подписване"
-
-#: mailclient_p.cpp:725
-#, kde-format
-msgid ""
-"There are conflicting signing preferences for these recipients.\n"
-"Sign this message?"
-msgstr ""
-"Има противоречиви предпочитания за подписване за тези получатели. \n"
-"Искате ли да подпишете това съобщение?"
-
-#: mailclient_p.cpp:750
-#, kde-format
-msgid ""
-"You have requested to sign this message, but no valid signing keys have been "
-"configured for this identity."
-msgstr ""
-"Поискахте да подпишете това съобщение, но не са конфигурирани валидни "
-"ключове за подписване за тази самоличност."
-
-#: mailclient_p.cpp:753
-#, kde-format
+#: mailclient_p.cpp:291
+#, fuzzy, kde-format
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Send Unsigned?"
-msgstr "Изпращане без подпис?"
+msgid "Unsigned Invitation"
+msgstr "Отхвърлени покани"
 
-#: mailclient_p.cpp:753
+#: mailclient_p.cpp:292
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "Изпращане &неподписано"
 
-#: mailclient_p.cpp:767
+#: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
-msgid ""
-"Some parts of this message will not be signed.\n"
-"Sending only partially signed messages might violate site policy.\n"
-"Sign all parts instead?"
+msgid "Sending the invitation was canceled."
 msgstr ""
-"Някои части от това съобщение няма да бъдат подписани. \n"
-"Изпращането само на частично подписани съобщения може да наруши правилата на "
-"сайта. \n"
-"Вместо това да подпишете всички части?"
 
-#: mailclient_p.cpp:771
+#: mailclient_p.cpp:299
 #, kde-format
-msgid ""
-"This message will not be signed.\n"
-"Sending unsigned message might violate site policy.\n"
-"Sign message instead?"
+msgid "This invitation will not be encrypted."
 msgstr ""
-"Това съобщение няма да бъде подписано. \n"
-"Изпращането на неподписано съобщение може да наруши правилата на сайта. \n"
-"Вместо това да подпишете съобщение?"
 
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign All Parts"
-msgstr "&Подписване на всички части"
-
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign"
-msgstr "&Подписване"
-
-#: mailclient_p.cpp:776
-#, kde-format
+#: mailclient_p.cpp:300
+#, fuzzy, kde-format
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Unsigned-Message Warning"
-msgstr "Предупреждение за неподписано съобщение"
+msgid "Unencrypted Invitation"
+msgstr "Отхвърлени покани"
 
-#: mailclient_p.cpp:778
-#, kde-format
-msgctxt "@action:button"
-msgid "Send &As Is"
-msgstr "Изпращане &както е"
-
-#: mailclient_p.cpp:831
-#, kde-format
-msgid ""
-"Valid trusted encryption keys were found for all recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"Намерени са валидни надеждни ключове за шифроване за всички получатели. \n"
-"Шифроване на това съобщение?"
-
-#: mailclient_p.cpp:834
-#, kde-format
-msgid ""
-"Examination of the recipient's encryption preferences yielded that you be "
-"asked whether or not to encrypt this message.\n"
-"Encrypt this message?"
-msgstr ""
-"Проучването на предпочитанията за криптиране на получателя доведе до това, "
-"че ще бъдете попитани дали да шифровате това съобщение или не. \n"
-"Шифроване на това съобщение?"
-
-#: mailclient_p.cpp:839
-#, kde-format
-msgctxt "@title:window"
-msgid "Encrypt Message?"
-msgstr "Шифроване на писмото?"
-
-#: mailclient_p.cpp:840
-#, kde-format
-msgid "Sign && &Encrypt"
-msgstr "Подписване и &криптиране"
-
-#: mailclient_p.cpp:840 mailclient_p.cpp:913
-#, kde-format
-msgid "&Encrypt"
-msgstr "&Шифроване"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Sign Only"
-msgstr "&Подписване само на"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Send As-Is"
-msgstr "&Изпращане както е"
-
-#: mailclient_p.cpp:861
-#, kde-format
-msgid ""
-"There are conflicting encryption preferences for these recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"Има противоречиви предпочитания за криптиране за тези получатели. \n"
-"Шифроване на това съобщение?"
-
-#: mailclient_p.cpp:865
-#, kde-format
-msgid "Encrypt Message?"
-msgstr "Шифроване на писмото?"
-
-#: mailclient_p.cpp:866
-#, kde-format
-msgctxt "@action:button"
-msgid "&Encrypt"
-msgstr "&Шифроване"
-
-#: mailclient_p.cpp:867
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Encrypt"
-msgstr "Без &шифриране"
-
-#: mailclient_p.cpp:886
-#, kde-format
-msgid ""
-"You have requested to encrypt this message, and to encrypt a copy to "
-"yourself, but no valid trusted encryption keys have been configured for this "
-"identity."
-msgstr ""
-"Поискахте да шифровате това съобщение и да шифровате копие до себе си, но за "
-"тази самоличност не са конфигурирани валидни надеждни ключове за криптиране."
-
-#: mailclient_p.cpp:890
-#, kde-format
-msgid "Send Unencrypted?"
-msgstr "Изпращане нешифровано?"
-
-#: mailclient_p.cpp:890
+#: mailclient_p.cpp:301
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "Изпращане &нешифровано"
 
-#: mailclient_p.cpp:904
+#: mailclient_p.cpp:483
 #, kde-format
-msgid ""
-"Some parts of this message will not be encrypted.\n"
-"Sending only partially encrypted messages might violate site policy and/or "
-"leak sensitive information.\n"
-"Encrypt all parts instead?"
+msgid "Could not resolve cryptographic keys for the invitation."
 msgstr ""
-"Някои части от това съобщение няма да бъдат криптирани. \n"
-"Изпращането само на частично шифровани съобщения може да наруши политиката "
-"на сайта и/или да изтече чувствителна информация. \n"
-"Вместо това да шифровате всички части?"
 
-#: mailclient_p.cpp:909
+#: mailclient_p.cpp:491
 #, kde-format
-msgid ""
-"This message will not be encrypted.\n"
-"Sending unencrypted messages might violate site policy and/or leak sensitive "
-"information.\n"
-"Encrypt messages instead?"
+msgid "No supported cryptographic protocol was selected."
 msgstr ""
-"Това съобщение няма да бъде криптирано. \n"
-"Изпращането на нешифровани съобщения може да наруши политиката на сайта и/"
-"или да изведе чувствителна информация. \n"
-"Вместо това да шифрова съобщения?"
 
-#: mailclient_p.cpp:913
+#: mailclient_p.cpp:506
 #, kde-format
-msgid "&Encrypt All Parts"
-msgstr "&Шифроване на всички части"
+msgctxt "@title:window"
+msgid "Key Expiry Warning"
+msgstr ""
 
-#: mailclient_p.cpp:915
+#: mailclient_p.cpp:622
 #, kde-format
-msgid "Unencrypted Message Warning"
-msgstr "Предупреждение за нешифровано съобщение"
+msgid "Error queuing message in outbox: %1"
+msgstr "Грешка при изпращане на съобщение на опашка в изходящи: %1"
 
 #: mailscheduler_p.cpp:199
 #, kde-format
@@ -2242,3 +2069,164 @@ msgstr "Описание"
 #, kde-format
 msgid "Purging completed to-dos"
 msgstr "Пречистване на завършени задачи"
+
+#~ msgid ""
+#~ "Examination of the recipient's signing preferences yielded that you be "
+#~ "asked whether or not to sign this message.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "Проверката на предпочитанията за подписване на получателя даде резултат "
+#~ "да бъдете попитани дали да подпишете това съобщение или не. \n"
+#~ "Искате ли да подпишете това съобщение?"
+
+#~ msgid "Sign Message?"
+#~ msgstr "Подписване на писмото?"
+
+#~ msgctxt "to sign"
+#~ msgid "&Sign"
+#~ msgstr "&Подписване"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Sign"
+#~ msgstr "Без &подписване"
+
+#~ msgid ""
+#~ "There are conflicting signing preferences for these recipients.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "Има противоречиви предпочитания за подписване за тези получатели. \n"
+#~ "Искате ли да подпишете това съобщение?"
+
+#~ msgid ""
+#~ "You have requested to sign this message, but no valid signing keys have "
+#~ "been configured for this identity."
+#~ msgstr ""
+#~ "Поискахте да подпишете това съобщение, но не са конфигурирани валидни "
+#~ "ключове за подписване за тази самоличност."
+
+#~ msgctxt "@title:window"
+#~ msgid "Send Unsigned?"
+#~ msgstr "Изпращане без подпис?"
+
+#~ msgid ""
+#~ "Some parts of this message will not be signed.\n"
+#~ "Sending only partially signed messages might violate site policy.\n"
+#~ "Sign all parts instead?"
+#~ msgstr ""
+#~ "Някои части от това съобщение няма да бъдат подписани. \n"
+#~ "Изпращането само на частично подписани съобщения може да наруши правилата "
+#~ "на сайта. \n"
+#~ "Вместо това да подпишете всички части?"
+
+#~ msgid ""
+#~ "This message will not be signed.\n"
+#~ "Sending unsigned message might violate site policy.\n"
+#~ "Sign message instead?"
+#~ msgstr ""
+#~ "Това съобщение няма да бъде подписано. \n"
+#~ "Изпращането на неподписано съобщение може да наруши правилата на сайта. \n"
+#~ "Вместо това да подпишете съобщение?"
+
+#~ msgid "&Sign All Parts"
+#~ msgstr "&Подписване на всички части"
+
+#~ msgid "&Sign"
+#~ msgstr "&Подписване"
+
+#~ msgctxt "@title:window"
+#~ msgid "Unsigned-Message Warning"
+#~ msgstr "Предупреждение за неподписано съобщение"
+
+#~ msgctxt "@action:button"
+#~ msgid "Send &As Is"
+#~ msgstr "Изпращане &както е"
+
+#~ msgid ""
+#~ "Valid trusted encryption keys were found for all recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Намерени са валидни надеждни ключове за шифроване за всички получатели. \n"
+#~ "Шифроване на това съобщение?"
+
+#~ msgid ""
+#~ "Examination of the recipient's encryption preferences yielded that you be "
+#~ "asked whether or not to encrypt this message.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Проучването на предпочитанията за криптиране на получателя доведе до "
+#~ "това, че ще бъдете попитани дали да шифровате това съобщение или не. \n"
+#~ "Шифроване на това съобщение?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Encrypt Message?"
+#~ msgstr "Шифроване на писмото?"
+
+#~ msgid "Sign && &Encrypt"
+#~ msgstr "Подписване и &криптиране"
+
+#~ msgid "&Encrypt"
+#~ msgstr "&Шифроване"
+
+#~ msgid "&Sign Only"
+#~ msgstr "&Подписване само на"
+
+#~ msgid "&Send As-Is"
+#~ msgstr "&Изпращане както е"
+
+#~ msgid ""
+#~ "There are conflicting encryption preferences for these recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Има противоречиви предпочитания за криптиране за тези получатели. \n"
+#~ "Шифроване на това съобщение?"
+
+#~ msgid "Encrypt Message?"
+#~ msgstr "Шифроване на писмото?"
+
+#~ msgctxt "@action:button"
+#~ msgid "&Encrypt"
+#~ msgstr "&Шифроване"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Encrypt"
+#~ msgstr "Без &шифриране"
+
+#~ msgid ""
+#~ "You have requested to encrypt this message, and to encrypt a copy to "
+#~ "yourself, but no valid trusted encryption keys have been configured for "
+#~ "this identity."
+#~ msgstr ""
+#~ "Поискахте да шифровате това съобщение и да шифровате копие до себе си, но "
+#~ "за тази самоличност не са конфигурирани валидни надеждни ключове за "
+#~ "криптиране."
+
+#~ msgid "Send Unencrypted?"
+#~ msgstr "Изпращане нешифровано?"
+
+#~ msgid ""
+#~ "Some parts of this message will not be encrypted.\n"
+#~ "Sending only partially encrypted messages might violate site policy and/"
+#~ "or leak sensitive information.\n"
+#~ "Encrypt all parts instead?"
+#~ msgstr ""
+#~ "Някои части от това съобщение няма да бъдат криптирани. \n"
+#~ "Изпращането само на частично шифровани съобщения може да наруши "
+#~ "политиката на сайта и/или да изтече чувствителна информация. \n"
+#~ "Вместо това да шифровате всички части?"
+
+#~ msgid ""
+#~ "This message will not be encrypted.\n"
+#~ "Sending unencrypted messages might violate site policy and/or leak "
+#~ "sensitive information.\n"
+#~ "Encrypt messages instead?"
+#~ msgstr ""
+#~ "Това съобщение няма да бъде криптирано. \n"
+#~ "Изпращането на нешифровани съобщения може да наруши политиката на сайта и/"
+#~ "или да изведе чувствителна информация. \n"
+#~ "Вместо това да шифрова съобщения?"
+
+#~ msgid "&Encrypt All Parts"
+#~ msgstr "&Шифроване на всички части"
+
+#~ msgid "Unencrypted Message Warning"
+#~ msgstr "Предупреждение за нешифровано съобщение"

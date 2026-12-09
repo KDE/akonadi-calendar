@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"POT-Creation-Date: 2026-12-09 01:07+0000\n"
 "PO-Revision-Date: 2026-08-08 12:28+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -697,7 +697,7 @@ msgid "Do Not Send"
 msgstr "Nie wysyłaj"
 
 #: itiphandler_p.cpp:61 itiphandler_p.cpp:63 itiphandler_p.cpp:118
-#: itiphandlerhelper_p.cpp:507
+#: itiphandlerhelper_p.cpp:498
 #, kde-format
 msgid "Error: %1"
 msgstr "Błąd: %1"
@@ -771,12 +771,12 @@ msgctxt "@title:window"
 msgid "Group Scheduling Email"
 msgstr "Adres pocztowy harmonogramu grupowego"
 
-#: itiphandlerhelper_p.cpp:145
+#: itiphandlerhelper_p.cpp:136
 #, kde-kuit-format
 msgid "<placeholder>No summary given</placeholder>"
 msgstr "<placeholder>Brak podsumowania</placeholder>"
 
-#: itiphandlerhelper_p.cpp:246
+#: itiphandlerhelper_p.cpp:237
 #, kde-format
 msgid ""
 "The event \"%1\" includes other people.\n"
@@ -785,7 +785,7 @@ msgstr ""
 "Wydarzenie \"%1\" dotyczy również innych ludzi. \n"
 "Czy chcesz wysłać do uczestników wiadomość z zaproszeniem?"
 
-#: itiphandlerhelper_p.cpp:251
+#: itiphandlerhelper_p.cpp:242
 #, kde-format
 msgid ""
 "The todo \"%1\" includes other people.\n"
@@ -794,7 +794,7 @@ msgstr ""
 "Zadanie \"%1\" dotyczy również innych ludzi. \n"
 "Czy chcesz wysłać do uczestników wiadomość z zaproszeniem?"
 
-#: itiphandlerhelper_p.cpp:256
+#: itiphandlerhelper_p.cpp:247
 #, kde-format
 msgid ""
 "This incidence includes other people. Should an email be sent to the "
@@ -803,7 +803,7 @@ msgstr ""
 "Wydarzenie dotyczy również innych ludzi. Czy ma być wysłana wiadomość do "
 "uczestników?"
 
-#: itiphandlerhelper_p.cpp:280
+#: itiphandlerhelper_p.cpp:271
 #, kde-format
 msgid ""
 "You are not the organizer of this event. Editing it will bring your calendar "
@@ -813,7 +813,7 @@ msgstr ""
 "desynchronizację twojego kalendarza z kalendarzem organizatora. Czy "
 "rzeczywiście chcesz go edytować?"
 
-#: itiphandlerhelper_p.cpp:311
+#: itiphandlerhelper_p.cpp:302
 #, kde-format
 msgid ""
 "You changed the invitation \"%1\".\n"
@@ -822,19 +822,19 @@ msgstr ""
 "Zmieniono zaproszenie \"%1\".\n"
 "Czy chcesz wysłać wiadomość do uczestników z uaktualnieniem?"
 
-#: itiphandlerhelper_p.cpp:319 itiphandlerhelper_p.cpp:335
-#: itiphandlerhelper_p.cpp:347
+#: itiphandlerhelper_p.cpp:310 itiphandlerhelper_p.cpp:326
+#: itiphandlerhelper_p.cpp:338
 #, kde-format
 msgctxt "@action:button"
 msgid "Send Update"
 msgstr "Wyślij uaktualnienie"
 
-#: itiphandlerhelper_p.cpp:329 itiphandlerhelper_p.cpp:407
+#: itiphandlerhelper_p.cpp:320 itiphandlerhelper_p.cpp:398
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this task?"
 msgstr "Czy chcesz wysłać uaktualnienie stanu do organizatora tego zadania?"
 
-#: itiphandlerhelper_p.cpp:340
+#: itiphandlerhelper_p.cpp:331
 #, kde-format
 msgid ""
 "Your status as an attendee of this event changed. Do you want to send a "
@@ -843,7 +843,7 @@ msgstr ""
 "Twój status jako uczestnika tego wydarzenia zmienił się. Czy chcesz wysłać "
 "uaktualnienie stanu do organizatora wydarzenia?"
 
-#: itiphandlerhelper_p.cpp:383
+#: itiphandlerhelper_p.cpp:374
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -853,7 +853,7 @@ msgstr ""
 "Czy chcesz wysłać wiadomości do uczestników z informacją o porzuceniu "
 "wydarzenia?"
 
-#: itiphandlerhelper_p.cpp:388
+#: itiphandlerhelper_p.cpp:379
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -862,7 +862,7 @@ msgstr ""
 "Usunięto zaproszenie \"%1\".\n"
 "Czy chcesz wysłać wiadomość do uczestników z informacją o porzuceniu zadania?"
 
-#: itiphandlerhelper_p.cpp:393
+#: itiphandlerhelper_p.cpp:384
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -872,18 +872,18 @@ msgstr ""
 "Czy chcesz wysłać wiadomość do uczestników z informacją o porzuceniu "
 "dziennika?"
 
-#: itiphandlerhelper_p.cpp:410
+#: itiphandlerhelper_p.cpp:401
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this journal?"
 msgstr "Czy chcesz wysłać uaktualnienie stanu do organizatora tego dziennika?"
 
-#: itiphandlerhelper_p.cpp:415 itiphandlerhelper_p.cpp:436
+#: itiphandlerhelper_p.cpp:406 itiphandlerhelper_p.cpp:427
 #, kde-format
 msgctxt "@action:button dialog positive answer"
 msgid "Send Update"
 msgstr "Wyślij uaktualnienie"
 
-#: itiphandlerhelper_p.cpp:430
+#: itiphandlerhelper_p.cpp:421
 #, kde-format
 msgid ""
 "You had previously accepted an invitation to this event. Do you want to send "
@@ -892,17 +892,17 @@ msgstr ""
 "Wcześniej już zaakceptowałeś(łaś) zaproszenie do tego wydarzenia. Czy chcesz "
 "wysłać uaktualnioną odpowiedź do jego organizatora odrzucającą zaproszenie?"
 
-#: itiphandlerhelper_p.cpp:475 mailscheduler_p.cpp:126
+#: itiphandlerhelper_p.cpp:466 mailscheduler_p.cpp:126
 #, kde-format
 msgid "Counter proposal: %1"
 msgstr "Kontrpropozycja: %1"
 
-#: itiphandlerhelper_p.cpp:492
+#: itiphandlerhelper_p.cpp:483
 #, kde-format
 msgid "Sending group scheduling email failed."
 msgstr "Nie udało się wysłać wiadomości harmonogramu grupowego."
 
-#: itiphandlerhelper_p.cpp:500
+#: itiphandlerhelper_p.cpp:491
 #, kde-format
 msgctxt "@action:button dialog positive answer to abort question"
 msgid "Abort Update"
@@ -1075,269 +1075,94 @@ msgid ""
 "%1\n"
 msgstr ""
 
-#: mailclient_p.cpp:380 mailclient_p.cpp:418
+#: mailclient_p.cpp:133 mailclient_p.cpp:171
 #, kde-format
 msgid "There are no attendees to e-mail"
 msgstr "Brak uczestników do odbierania wiadomości"
 
-#: mailclient_p.cpp:426
+#: mailclient_p.cpp:179
 #, kde-format
 msgid "Free Busy Object"
 msgstr "Obiekt wolny/zajęty"
 
-#: mailclient_p.cpp:460 mailclient_p.cpp:491
+#: mailclient_p.cpp:213 mailclient_p.cpp:244
 #, kde-format
 msgid "Free Busy Message"
 msgstr "Wiadomość wolny/zajęty"
 
-#: mailclient_p.cpp:625
+#: mailclient_p.cpp:260
 #, kde-format
 msgid "Error while creating transport"
 msgstr "Błąd przy tworzeniu przekazywania"
 
-#: mailclient_p.cpp:643
+#: mailclient_p.cpp:278
 #, kde-format
 msgid "Error fetching transport. Unable to send invitations"
 msgstr "Błąd pobierania przekazywania. Nie można wysłać zaproszeń."
 
-#: mailclient_p.cpp:666
+#: mailclient_p.cpp:290
 #, kde-format
-msgid "Error queuing message in outbox: %1"
-msgstr "Błąd kolejkowania wiadomości w skrzynce wyjściowej: %1"
-
-#: mailclient_p.cpp:698
-#, kde-format
-msgid ""
-"Examination of the recipient's signing preferences yielded that you be asked "
-"whether or not to sign this message.\n"
-"Sign this message?"
+msgid "This invitation will not be signed."
 msgstr ""
-"Przeglądnięcie preferencji podpisywania wiadomości do odbiorców wykazało, że "
-"program powinien zapytać czy chcesz podpisać tą wiadomość.\n"
-"Czy podpisać tą wiadomość?"
 
-#: mailclient_p.cpp:703 mailclient_p.cpp:729
-#, kde-format
-msgid "Sign Message?"
-msgstr "Czy podpisać wiadomość?"
-
-#: mailclient_p.cpp:704 mailclient_p.cpp:730
-#, kde-format
-msgctxt "to sign"
-msgid "&Sign"
-msgstr "Podpi&sz"
-
-#: mailclient_p.cpp:705 mailclient_p.cpp:731
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Sign"
-msgstr "&Nie podpisuj"
-
-#: mailclient_p.cpp:725
-#, kde-format
-msgid ""
-"There are conflicting signing preferences for these recipients.\n"
-"Sign this message?"
-msgstr ""
-"Istnieją sprzeczne preferencje dotyczące podpisywania dla tych odbiorców.\n"
-"Czy podpisać wiadomość?"
-
-#: mailclient_p.cpp:750
-#, kde-format
-msgid ""
-"You have requested to sign this message, but no valid signing keys have been "
-"configured for this identity."
-msgstr ""
-"Zażądano podpisania tej wiadomości, ale nie ustawiono żadnych prawidłowych "
-"kluczy dla tej tożsamości."
-
-#: mailclient_p.cpp:753
-#, kde-format
+#: mailclient_p.cpp:291
+#, fuzzy, kde-format
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Send Unsigned?"
-msgstr "Czy wysłać niepodpisaną?"
+msgid "Unsigned Invitation"
+msgstr "Odrzucone zaproszenia"
 
-#: mailclient_p.cpp:753
+#: mailclient_p.cpp:292
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "Wyślij &niepodpisaną"
 
-#: mailclient_p.cpp:767
+#: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
-msgid ""
-"Some parts of this message will not be signed.\n"
-"Sending only partially signed messages might violate site policy.\n"
-"Sign all parts instead?"
+msgid "Sending the invitation was canceled."
 msgstr ""
-"Pewne części tej wiadomości nie zostaną podpisane.\n"
-"Wysyłanie tylko częściowo podpisanych wiadomości może naruszyć politykę "
-"strony.\n"
-"Czy wobec tego podpisać wszystkie części?"
 
-#: mailclient_p.cpp:771
+#: mailclient_p.cpp:299
 #, kde-format
-msgid ""
-"This message will not be signed.\n"
-"Sending unsigned message might violate site policy.\n"
-"Sign message instead?"
+msgid "This invitation will not be encrypted."
 msgstr ""
-"Ta wiadomość nie zostanie podpisana.\n"
-"Wysyłanie tylko częściowo podpisanych wiadomości może naruszyć politykę "
-"strony.\n"
-"Czy wobec tego podpisać wszystkie części?"
 
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign All Parts"
-msgstr "Podpi&sz wszystkie części"
-
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign"
-msgstr "Podpi&sz"
-
-#: mailclient_p.cpp:776
-#, kde-format
+#: mailclient_p.cpp:300
+#, fuzzy, kde-format
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Unsigned-Message Warning"
-msgstr "Ostrzeżenie o niepodpisanej wiadomości"
+msgid "Unencrypted Invitation"
+msgstr "Odrzucone zaproszenia"
 
-#: mailclient_p.cpp:778
-#, kde-format
-msgctxt "@action:button"
-msgid "Send &As Is"
-msgstr "Wyślij &bez zmian"
-
-#: mailclient_p.cpp:831
-#, kde-format
-msgid ""
-"Valid trusted encryption keys were found for all recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"Zostały znalezione potwierdzone i zaufane klusze szyfrowania dla wszystkich "
-"odbiorców.\n"
-"Czy zaszyfrować tą wiadomość?"
-
-#: mailclient_p.cpp:834
-#, kde-format
-msgid ""
-"Examination of the recipient's encryption preferences yielded that you be "
-"asked whether or not to encrypt this message.\n"
-"Encrypt this message?"
-msgstr ""
-"Przeglądnięcie preferencji podpisywania wiadomości do odbiorców wykazało, że "
-"program powinien zapytać czy chcesz zaszyfrować tą wiadomość.\n"
-"Czy zaszyfrować tą wiadomość?"
-
-#: mailclient_p.cpp:839
-#, kde-format
-msgctxt "@title:window"
-msgid "Encrypt Message?"
-msgstr "Czy zaszyfrować wiadomość?"
-
-#: mailclient_p.cpp:840
-#, kde-format
-msgid "Sign && &Encrypt"
-msgstr "Podpisz i zaszyfruj"
-
-#: mailclient_p.cpp:840 mailclient_p.cpp:913
-#, kde-format
-msgid "&Encrypt"
-msgstr "Za&szyfruj"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Sign Only"
-msgstr "Tylko podpi&sz"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Send As-Is"
-msgstr "Wyślij &bez zmian"
-
-#: mailclient_p.cpp:861
-#, kde-format
-msgid ""
-"There are conflicting encryption preferences for these recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"Istnieją sprzeczne preferencje dotyczące szyfrowania dla tych odbiorców.\n"
-"Czy zaszyfrować wiadomość?"
-
-#: mailclient_p.cpp:865
-#, kde-format
-msgid "Encrypt Message?"
-msgstr "Czy zaszyfrować wiadomość?"
-
-#: mailclient_p.cpp:866
-#, kde-format
-msgctxt "@action:button"
-msgid "&Encrypt"
-msgstr "Za&szyfruj"
-
-#: mailclient_p.cpp:867
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Encrypt"
-msgstr "&Nie szyfruj"
-
-#: mailclient_p.cpp:886
-#, kde-format
-msgid ""
-"You have requested to encrypt this message, and to encrypt a copy to "
-"yourself, but no valid trusted encryption keys have been configured for this "
-"identity."
-msgstr ""
-"Zażądano zaszyfrowania tej wiadomości i zaszyfrowania kopii dla siebie, ale "
-"nie ustawiono żadnych prawidłowych zaufanych kluczy dla tej tożsamości."
-
-#: mailclient_p.cpp:890
-#, kde-format
-msgid "Send Unencrypted?"
-msgstr "Czy wysłać niezaszyfrowaną?"
-
-#: mailclient_p.cpp:890
+#: mailclient_p.cpp:301
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "&Wyślij niezaszyfrowaną"
 
-#: mailclient_p.cpp:904
+#: mailclient_p.cpp:483
 #, kde-format
-msgid ""
-"Some parts of this message will not be encrypted.\n"
-"Sending only partially encrypted messages might violate site policy and/or "
-"leak sensitive information.\n"
-"Encrypt all parts instead?"
+msgid "Could not resolve cryptographic keys for the invitation."
 msgstr ""
-"Pewne części tej wiadomości nie zostaną zaszyfrowane.\n"
-"Wysyłanie tylko częściowo zaszyfrowanych wiadomości może naruszyć politykę "
-"strony.\n"
-"Czy wobec tego zaszyfrować wszystkie części?"
 
-#: mailclient_p.cpp:909
+#: mailclient_p.cpp:491
 #, kde-format
-msgid ""
-"This message will not be encrypted.\n"
-"Sending unencrypted messages might violate site policy and/or leak sensitive "
-"information.\n"
-"Encrypt messages instead?"
+msgid "No supported cryptographic protocol was selected."
 msgstr ""
-"Ta wiadomości nie zostanie zaszyfrowana.\n"
-"Wysyłanie tylko częściowo zaszyfrowanych wiadomości może naruszyć politykę "
-"strony.\n"
-"Czy wobec tego zaszyfrować wszystkie części?"
 
-#: mailclient_p.cpp:913
+#: mailclient_p.cpp:506
 #, kde-format
-msgid "&Encrypt All Parts"
-msgstr "Zaszyfruj wszystki&e części"
+msgctxt "@title:window"
+msgid "Key Expiry Warning"
+msgstr ""
 
-#: mailclient_p.cpp:915
+#: mailclient_p.cpp:622
 #, kde-format
-msgid "Unencrypted Message Warning"
-msgstr "Ostrzeżenie o niezaszyfrowanej wiadomości"
+msgid "Error queuing message in outbox: %1"
+msgstr "Błąd kolejkowania wiadomości w skrzynce wyjściowej: %1"
 
 #: mailscheduler_p.cpp:199
 #, kde-format
@@ -2257,6 +2082,170 @@ msgstr "Opis"
 #, kde-format
 msgid "Purging completed to-dos"
 msgstr "Czyszczenie ukończonych zadań"
+
+#~ msgid ""
+#~ "Examination of the recipient's signing preferences yielded that you be "
+#~ "asked whether or not to sign this message.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "Przeglądnięcie preferencji podpisywania wiadomości do odbiorców wykazało, "
+#~ "że program powinien zapytać czy chcesz podpisać tą wiadomość.\n"
+#~ "Czy podpisać tą wiadomość?"
+
+#~ msgid "Sign Message?"
+#~ msgstr "Czy podpisać wiadomość?"
+
+#~ msgctxt "to sign"
+#~ msgid "&Sign"
+#~ msgstr "Podpi&sz"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Sign"
+#~ msgstr "&Nie podpisuj"
+
+#~ msgid ""
+#~ "There are conflicting signing preferences for these recipients.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "Istnieją sprzeczne preferencje dotyczące podpisywania dla tych "
+#~ "odbiorców.\n"
+#~ "Czy podpisać wiadomość?"
+
+#~ msgid ""
+#~ "You have requested to sign this message, but no valid signing keys have "
+#~ "been configured for this identity."
+#~ msgstr ""
+#~ "Zażądano podpisania tej wiadomości, ale nie ustawiono żadnych "
+#~ "prawidłowych kluczy dla tej tożsamości."
+
+#~ msgctxt "@title:window"
+#~ msgid "Send Unsigned?"
+#~ msgstr "Czy wysłać niepodpisaną?"
+
+#~ msgid ""
+#~ "Some parts of this message will not be signed.\n"
+#~ "Sending only partially signed messages might violate site policy.\n"
+#~ "Sign all parts instead?"
+#~ msgstr ""
+#~ "Pewne części tej wiadomości nie zostaną podpisane.\n"
+#~ "Wysyłanie tylko częściowo podpisanych wiadomości może naruszyć politykę "
+#~ "strony.\n"
+#~ "Czy wobec tego podpisać wszystkie części?"
+
+#~ msgid ""
+#~ "This message will not be signed.\n"
+#~ "Sending unsigned message might violate site policy.\n"
+#~ "Sign message instead?"
+#~ msgstr ""
+#~ "Ta wiadomość nie zostanie podpisana.\n"
+#~ "Wysyłanie tylko częściowo podpisanych wiadomości może naruszyć politykę "
+#~ "strony.\n"
+#~ "Czy wobec tego podpisać wszystkie części?"
+
+#~ msgid "&Sign All Parts"
+#~ msgstr "Podpi&sz wszystkie części"
+
+#~ msgid "&Sign"
+#~ msgstr "Podpi&sz"
+
+#~ msgctxt "@title:window"
+#~ msgid "Unsigned-Message Warning"
+#~ msgstr "Ostrzeżenie o niepodpisanej wiadomości"
+
+#~ msgctxt "@action:button"
+#~ msgid "Send &As Is"
+#~ msgstr "Wyślij &bez zmian"
+
+#~ msgid ""
+#~ "Valid trusted encryption keys were found for all recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Zostały znalezione potwierdzone i zaufane klusze szyfrowania dla "
+#~ "wszystkich odbiorców.\n"
+#~ "Czy zaszyfrować tą wiadomość?"
+
+#~ msgid ""
+#~ "Examination of the recipient's encryption preferences yielded that you be "
+#~ "asked whether or not to encrypt this message.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Przeglądnięcie preferencji podpisywania wiadomości do odbiorców wykazało, "
+#~ "że program powinien zapytać czy chcesz zaszyfrować tą wiadomość.\n"
+#~ "Czy zaszyfrować tą wiadomość?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Encrypt Message?"
+#~ msgstr "Czy zaszyfrować wiadomość?"
+
+#~ msgid "Sign && &Encrypt"
+#~ msgstr "Podpisz i zaszyfruj"
+
+#~ msgid "&Encrypt"
+#~ msgstr "Za&szyfruj"
+
+#~ msgid "&Sign Only"
+#~ msgstr "Tylko podpi&sz"
+
+#~ msgid "&Send As-Is"
+#~ msgstr "Wyślij &bez zmian"
+
+#~ msgid ""
+#~ "There are conflicting encryption preferences for these recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Istnieją sprzeczne preferencje dotyczące szyfrowania dla tych odbiorców.\n"
+#~ "Czy zaszyfrować wiadomość?"
+
+#~ msgid "Encrypt Message?"
+#~ msgstr "Czy zaszyfrować wiadomość?"
+
+#~ msgctxt "@action:button"
+#~ msgid "&Encrypt"
+#~ msgstr "Za&szyfruj"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Encrypt"
+#~ msgstr "&Nie szyfruj"
+
+#~ msgid ""
+#~ "You have requested to encrypt this message, and to encrypt a copy to "
+#~ "yourself, but no valid trusted encryption keys have been configured for "
+#~ "this identity."
+#~ msgstr ""
+#~ "Zażądano zaszyfrowania tej wiadomości i zaszyfrowania kopii dla siebie, "
+#~ "ale nie ustawiono żadnych prawidłowych zaufanych kluczy dla tej "
+#~ "tożsamości."
+
+#~ msgid "Send Unencrypted?"
+#~ msgstr "Czy wysłać niezaszyfrowaną?"
+
+#~ msgid ""
+#~ "Some parts of this message will not be encrypted.\n"
+#~ "Sending only partially encrypted messages might violate site policy and/"
+#~ "or leak sensitive information.\n"
+#~ "Encrypt all parts instead?"
+#~ msgstr ""
+#~ "Pewne części tej wiadomości nie zostaną zaszyfrowane.\n"
+#~ "Wysyłanie tylko częściowo zaszyfrowanych wiadomości może naruszyć "
+#~ "politykę strony.\n"
+#~ "Czy wobec tego zaszyfrować wszystkie części?"
+
+#~ msgid ""
+#~ "This message will not be encrypted.\n"
+#~ "Sending unencrypted messages might violate site policy and/or leak "
+#~ "sensitive information.\n"
+#~ "Encrypt messages instead?"
+#~ msgstr ""
+#~ "Ta wiadomości nie zostanie zaszyfrowana.\n"
+#~ "Wysyłanie tylko częściowo zaszyfrowanych wiadomości może naruszyć "
+#~ "politykę strony.\n"
+#~ "Czy wobec tego zaszyfrować wszystkie części?"
+
+#~ msgid "&Encrypt All Parts"
+#~ msgstr "Zaszyfruj wszystki&e części"
+
+#~ msgid "Unencrypted Message Warning"
+#~ msgstr "Ostrzeżenie o niezaszyfrowanej wiadomości"
 
 #~ msgid "Error message: %1"
 #~ msgstr "Opis błędu: %1"

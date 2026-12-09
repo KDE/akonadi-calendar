@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"POT-Creation-Date: 2026-12-09 01:07+0000\n"
 "PO-Revision-Date: 2026-08-17 16:40+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -678,7 +678,7 @@ msgid "Do Not Send"
 msgstr "அனுப்பாதே"
 
 #: itiphandler_p.cpp:61 itiphandler_p.cpp:63 itiphandler_p.cpp:118
-#: itiphandlerhelper_p.cpp:507
+#: itiphandlerhelper_p.cpp:498
 #, kde-format
 msgid "Error: %1"
 msgstr "சிக்கல்: %1"
@@ -750,12 +750,12 @@ msgctxt "@title:window"
 msgid "Group Scheduling Email"
 msgstr "பலருக்கான மின்னஞ்சலை அனுப்புவது"
 
-#: itiphandlerhelper_p.cpp:145
+#: itiphandlerhelper_p.cpp:136
 #, kde-kuit-format
 msgid "<placeholder>No summary given</placeholder>"
 msgstr "<placeholder>விவரணம் குறிப்பிடப்படவில்லை</placeholder>"
 
-#: itiphandlerhelper_p.cpp:246
+#: itiphandlerhelper_p.cpp:237
 #, kde-format
 msgid ""
 "The event \"%1\" includes other people.\n"
@@ -764,7 +764,7 @@ msgstr ""
 "\"%1\" எனும் நிகழ்வில் பிறர் பங்கேற்கின்றனர்.\n"
 "பங்கேற்போர் அனைவருக்கும் மின்னஞ்சலாக அழைப்பிதழை அனுப்ப வேண்டுமா?"
 
-#: itiphandlerhelper_p.cpp:251
+#: itiphandlerhelper_p.cpp:242
 #, kde-format
 msgid ""
 "The todo \"%1\" includes other people.\n"
@@ -773,7 +773,7 @@ msgstr ""
 "\"%1\" எனும் செய்யவேண்டியதில் பிறர் பங்கேற்கின்றனர்.\n"
 "பங்கேற்போர் அனைவருக்கும் மின்னஞ்சலாக அழைப்பிதழை அனுப்ப வேண்டுமா?"
 
-#: itiphandlerhelper_p.cpp:256
+#: itiphandlerhelper_p.cpp:247
 #, kde-format
 msgid ""
 "This incidence includes other people. Should an email be sent to the "
@@ -782,7 +782,7 @@ msgstr ""
 "இதில் பிறர் பங்கேற்கின்றனர்.\n"
 "பங்கேற்போர் அனைவருக்கும் மின்னஞ்சல் அனுப்ப வேண்டுமா?"
 
-#: itiphandlerhelper_p.cpp:280
+#: itiphandlerhelper_p.cpp:271
 #, kde-format
 msgid ""
 "You are not the organizer of this event. Editing it will bring your calendar "
@@ -791,7 +791,7 @@ msgstr ""
 "இந்நிகழ்வை ஏற்பாடு செய்பவர் வேறொருவர். இதைத் திருத்துவது, உங்கள் நாள்காட்டிக்கும் "
 "ஏற்பாட்டாளரின் நாள்காட்டிக்கும் உள்ள ஒத்திசைவை உடைக்கும். உறுதியாக இதைத் திருத்த வேண்டுமா?"
 
-#: itiphandlerhelper_p.cpp:311
+#: itiphandlerhelper_p.cpp:302
 #, kde-format
 msgid ""
 "You changed the invitation \"%1\".\n"
@@ -800,75 +800,75 @@ msgstr ""
 "\"%1\" எனும் அழைப்பிதழ் மாற்றப்பட்டுள்ளது.\n"
 "மாற்றங்களைப் பற்றி பங்கேற்போருக்கு மின்னஞ்சல் மூலம் தெரிவிக்க வேண்டுமா?"
 
-#: itiphandlerhelper_p.cpp:319 itiphandlerhelper_p.cpp:335
-#: itiphandlerhelper_p.cpp:347
+#: itiphandlerhelper_p.cpp:310 itiphandlerhelper_p.cpp:326
+#: itiphandlerhelper_p.cpp:338
 #, kde-format
 msgctxt "@action:button"
 msgid "Send Update"
 msgstr "மாற்றப் பற்றி தெரிவி"
 
-#: itiphandlerhelper_p.cpp:329 itiphandlerhelper_p.cpp:407
+#: itiphandlerhelper_p.cpp:320 itiphandlerhelper_p.cpp:398
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this task?"
 msgstr "நிலை மாறியதன் அறிக்கையை இந்நிகழ்வின் ஏற்பாட்டாளருக்கு அனுப்ப வேண்டுமா?"
 
-#: itiphandlerhelper_p.cpp:340
+#: itiphandlerhelper_p.cpp:331
 #, kde-format
 msgid ""
 "Your status as an attendee of this event changed. Do you want to send a "
 "status update to the event organizer?"
 msgstr ""
 
-#: itiphandlerhelper_p.cpp:383
+#: itiphandlerhelper_p.cpp:374
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
 "Do you want to email the attendees that the event is canceled?"
 msgstr ""
 
-#: itiphandlerhelper_p.cpp:388
+#: itiphandlerhelper_p.cpp:379
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
 "Do you want to email the attendees that the todo is canceled?"
 msgstr ""
 
-#: itiphandlerhelper_p.cpp:393
+#: itiphandlerhelper_p.cpp:384
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
 "Do you want to email the attendees that the journal is canceled?"
 msgstr ""
 
-#: itiphandlerhelper_p.cpp:410
+#: itiphandlerhelper_p.cpp:401
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this journal?"
 msgstr ""
 
-#: itiphandlerhelper_p.cpp:415 itiphandlerhelper_p.cpp:436
+#: itiphandlerhelper_p.cpp:406 itiphandlerhelper_p.cpp:427
 #, kde-format
 msgctxt "@action:button dialog positive answer"
 msgid "Send Update"
 msgstr "மாற்றத்தை அனுப்பு"
 
-#: itiphandlerhelper_p.cpp:430
+#: itiphandlerhelper_p.cpp:421
 #, kde-format
 msgid ""
 "You had previously accepted an invitation to this event. Do you want to send "
 "an updated response to the organizer declining the invitation?"
 msgstr ""
 
-#: itiphandlerhelper_p.cpp:475 mailscheduler_p.cpp:126
+#: itiphandlerhelper_p.cpp:466 mailscheduler_p.cpp:126
 #, kde-format
 msgid "Counter proposal: %1"
 msgstr ""
 
-#: itiphandlerhelper_p.cpp:492
+#: itiphandlerhelper_p.cpp:483
 #, kde-format
 msgid "Sending group scheduling email failed."
 msgstr ""
 
-#: itiphandlerhelper_p.cpp:500
+#: itiphandlerhelper_p.cpp:491
 #, kde-format
 msgctxt "@action:button dialog positive answer to abort question"
 msgid "Abort Update"
@@ -1039,269 +1039,94 @@ msgid ""
 "%1\n"
 msgstr ""
 
-#: mailclient_p.cpp:380 mailclient_p.cpp:418
+#: mailclient_p.cpp:133 mailclient_p.cpp:171
 #, kde-format
 msgid "There are no attendees to e-mail"
 msgstr "பங்கேற்போர் யாருமில்லை"
 
-#: mailclient_p.cpp:426
+#: mailclient_p.cpp:179
 #, kde-format
 msgid "Free Busy Object"
 msgstr ""
 
-#: mailclient_p.cpp:460 mailclient_p.cpp:491
+#: mailclient_p.cpp:213 mailclient_p.cpp:244
 #, kde-format
 msgid "Free Busy Message"
 msgstr ""
 
-#: mailclient_p.cpp:625
+#: mailclient_p.cpp:260
 #, kde-format
 msgid "Error while creating transport"
 msgstr ""
 
-#: mailclient_p.cpp:643
+#: mailclient_p.cpp:278
 #, kde-format
 msgid "Error fetching transport. Unable to send invitations"
 msgstr ""
 
-#: mailclient_p.cpp:666
+#: mailclient_p.cpp:290
 #, kde-format
-msgid "Error queuing message in outbox: %1"
+msgid "This invitation will not be signed."
 msgstr ""
 
-#: mailclient_p.cpp:698
-#, kde-format
-msgid ""
-"Examination of the recipient's signing preferences yielded that you be asked "
-"whether or not to sign this message.\n"
-"Sign this message?"
-msgstr ""
-"இப்பெறுநருக்கு அஞ்சலனுப்பும்போது, கையொப்பமிட வேண்டுமா என்பதை ஒவ்வொரு முறையும் "
-"கேட்குமாறு அமைத்துள்ளீர்கள்.\n"
-"இவ்வஞ்சலுக்கு கையொப்பமிட வேண்டுமா?"
-
-#: mailclient_p.cpp:703 mailclient_p.cpp:729
-#, kde-format
-msgid "Sign Message?"
-msgstr "அஞ்சலுக்கு கையொப்பமிட வேண்டுமா?"
-
-#: mailclient_p.cpp:704 mailclient_p.cpp:730
-#, kde-format
-msgctxt "to sign"
-msgid "&Sign"
-msgstr "&கையொப்பமிடு"
-
-#: mailclient_p.cpp:705 mailclient_p.cpp:731
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Sign"
-msgstr "கை&யொப்பமிடாதே"
-
-#: mailclient_p.cpp:725
-#, kde-format
-msgid ""
-"There are conflicting signing preferences for these recipients.\n"
-"Sign this message?"
-msgstr ""
-"இப்பெறுநருக்கான கையொப்ப அமைப்புகளில் முரண்பாடு உள்ளது.\n"
-"இவ்வஞ்சலுக்கு கையொப்பமிட வேண்டுமா?"
-
-#: mailclient_p.cpp:750
-#, kde-format
-msgid ""
-"You have requested to sign this message, but no valid signing keys have been "
-"configured for this identity."
-msgstr ""
-"இவ்வஞ்சலை கையொப்பமிட சொல்லியுள்ளீர்கள், ஆனால் இவ்வடையாளத்திற்கு எந்த கையொப்ப சாவியும் "
-"அமைக்கப்படவில்லை."
-
-#: mailclient_p.cpp:753
+#: mailclient_p.cpp:291
 #, fuzzy, kde-format
-#| msgid "Send Unsigned?"
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Send Unsigned?"
-msgstr "கையொப்பமிடாமல் அனுப்பலாமா?"
+msgid "Unsigned Invitation"
+msgstr "நிராகரித்த அழைப்பிதழ்கள்"
 
-#: mailclient_p.cpp:753
+#: mailclient_p.cpp:292
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "&கையொப்பமிடாமல் அனுப்பு"
 
-#: mailclient_p.cpp:767
+#: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
-msgid ""
-"Some parts of this message will not be signed.\n"
-"Sending only partially signed messages might violate site policy.\n"
-"Sign all parts instead?"
+msgid "Sending the invitation was canceled."
 msgstr ""
-"இவ்வஞ்சலின் சில பகுதிகள், மறைகுறியீட்டு கையொப்பம் இடப்படாமல் அனுப்பப்படும்.\n"
-"கையொப்பமிடாத பகுதிகளையுடைய அஞ்சல்களை அனுப்புவது, தள கொள்கைகளை மீறலாம்.\n"
-"பதிலாக அனைத்து பகுதிகளுக்கும் கையொப்பமிட வேண்டுமா?"
 
-#: mailclient_p.cpp:771
+#: mailclient_p.cpp:299
 #, kde-format
-msgid ""
-"This message will not be signed.\n"
-"Sending unsigned message might violate site policy.\n"
-"Sign message instead?"
+msgid "This invitation will not be encrypted."
 msgstr ""
-"இவ்வஞ்சல், மறைகுறியீட்டு கையொப்பம் இடப்படாமல் அனுப்பப்படும்.\n"
-"கையொப்பமிடாத அஞ்சல்களை அனுப்புவது, தள கொள்கைகளை மீறலாம்.\n"
-"பதிலாக அஞ்சலுக்கு கையொப்பமிட வேண்டுமா?"
 
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign All Parts"
-msgstr "அனைத்து பகுதிகளுக்கும் &கையொப்பமிடு"
-
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign"
-msgstr "&கையொப்பமிடு"
-
-#: mailclient_p.cpp:776
+#: mailclient_p.cpp:300
 #, fuzzy, kde-format
-#| msgid "Unsigned-Message Warning"
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Unsigned-Message Warning"
-msgstr "கையொப்பமிடாத அஞ்சலை பற்றிய எச்சரிக்கை"
+msgid "Unencrypted Invitation"
+msgstr "நிராகரித்த அழைப்பிதழ்கள்"
 
-#: mailclient_p.cpp:778
-#, kde-format
-msgctxt "@action:button"
-msgid "Send &As Is"
-msgstr "&அப்படியே அனுப்பு"
-
-#: mailclient_p.cpp:831
-#, kde-format
-msgid ""
-"Valid trusted encryption keys were found for all recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"அனைத்து பெறுநர்களுக்குமான நம்பகமான மறையாக்க சாவிகள் உங்களிடம் உள்ளன.\n"
-"அஞ்சலை மறையாக்கம் செய்யலாமா?"
-
-#: mailclient_p.cpp:834
-#, kde-format
-msgid ""
-"Examination of the recipient's encryption preferences yielded that you be "
-"asked whether or not to encrypt this message.\n"
-"Encrypt this message?"
-msgstr ""
-"இப்பெறுநருக்கு அஞ்சலனுப்பும்போது, மறையாக்கம் செய்யவேண்டுமா என்பதை ஒவ்வொரு முறையும் "
-"கேட்குமாறு அமைத்துள்ளீர்கள்.\n"
-"இவ்வஞ்சலை மறையாக்கம் செய்ய வேண்டுமா?"
-
-#: mailclient_p.cpp:839
-#, fuzzy, kde-format
-#| msgid "Encrypt Message?"
-msgctxt "@title:window"
-msgid "Encrypt Message?"
-msgstr "அஞ்சலை மறையாக்கலாமா?"
-
-#: mailclient_p.cpp:840
-#, kde-format
-msgid "Sign && &Encrypt"
-msgstr "&மறையாக்கி கையொப்பமிடு"
-
-#: mailclient_p.cpp:840 mailclient_p.cpp:913
-#, kde-format
-msgid "&Encrypt"
-msgstr "&மறையாக்கு"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Sign Only"
-msgstr "&கையொப்பம் மட்டும் இடு"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Send As-Is"
-msgstr "&அப்படியே அனுப்பு"
-
-#: mailclient_p.cpp:861
-#, kde-format
-msgid ""
-"There are conflicting encryption preferences for these recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"இப்பெறுநர்களுக்கான மறையாக்க அமைப்புகள் முரண்படுகின்றன.\n"
-"இவ்வஞ்சலை மறையாக்கம் செய்யலாமா?"
-
-#: mailclient_p.cpp:865
-#, kde-format
-msgid "Encrypt Message?"
-msgstr "அஞ்சலை மறையாக்கலாமா?"
-
-#: mailclient_p.cpp:866
-#, kde-format
-msgctxt "@action:button"
-msgid "&Encrypt"
-msgstr "&மறையாக்கு"
-
-#: mailclient_p.cpp:867
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Encrypt"
-msgstr "மறையாக்கா&தே"
-
-#: mailclient_p.cpp:886
-#, kde-format
-msgid ""
-"You have requested to encrypt this message, and to encrypt a copy to "
-"yourself, but no valid trusted encryption keys have been configured for this "
-"identity."
-msgstr ""
-"இவ்வஞ்சலை மறையாக்கம் செய்யும்படியும், மறையாக்கிய நகலை உங்களுக்கும் அனுப்புமாறும் "
-"கூறியுள்ளீர்கள், ஆனால் நம்பகமான மறையாக்க சாவிகள் எதுவும் இவ்வடையாளத்திற்கு அமைக்கப்படவில்லை."
-
-#: mailclient_p.cpp:890
-#, kde-format
-msgid "Send Unencrypted?"
-msgstr "மறையாக்காமல் அனுப்பலாமா?"
-
-#: mailclient_p.cpp:890
+#: mailclient_p.cpp:301
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "&மறையாக்காமல் அனுப்பு"
 
-#: mailclient_p.cpp:904
+#: mailclient_p.cpp:483
 #, kde-format
-msgid ""
-"Some parts of this message will not be encrypted.\n"
-"Sending only partially encrypted messages might violate site policy and/or "
-"leak sensitive information.\n"
-"Encrypt all parts instead?"
+msgid "Could not resolve cryptographic keys for the invitation."
 msgstr ""
-"இவ்வஞ்சலின் சில பகுதிகள், மறையாக்கம் செய்யப்படாமல் அனுப்பப்படவிருக்கின்றன.\n"
-"மறையாக்கப்படாத பகுதிகளைக் கொண்ட அஞ்சல்களை அனுப்புவது, தள அமைப்புகளை மீறலாம், மேலும் "
-"முக்கியமான தகவல்களை மூன்றாம் தரப்பினர் தெரிந்துகொள்வதற்கு உதவலாம்.\n"
-"பதிலாக அனைத்து பகுதிகளையும் மறையாக்கலாமா?"
 
-#: mailclient_p.cpp:909
+#: mailclient_p.cpp:491
 #, kde-format
-msgid ""
-"This message will not be encrypted.\n"
-"Sending unencrypted messages might violate site policy and/or leak sensitive "
-"information.\n"
-"Encrypt messages instead?"
+msgid "No supported cryptographic protocol was selected."
 msgstr ""
-"இவ்வஞ்சலின், மறையாக்கம் செய்யப்படாமல் அனுப்பப்படவிருக்கிறது.\n"
-"மறையாக்கப்படாத அஞ்சல்களை அனுப்புவது, தள அமைப்புகளை மீறலாம், மேலும் முக்கியமான தகவல்களை "
-"மூன்றாம் தரப்பினர் தெரிந்துகொள்வதற்கு உதவலாம்.\n"
-"பதிலாக இவ்வஞ்சலை மறையாக்கலாமா?"
 
-#: mailclient_p.cpp:913
+#: mailclient_p.cpp:506
 #, kde-format
-msgid "&Encrypt All Parts"
-msgstr "&அனைத்து பகுதிகளையும் மறையாக்கு"
+msgctxt "@title:window"
+msgid "Key Expiry Warning"
+msgstr ""
 
-#: mailclient_p.cpp:915
+#: mailclient_p.cpp:622
 #, kde-format
-msgid "Unencrypted Message Warning"
-msgstr "மறையாக்கப்படாத அஞ்சலை குறித்த எச்சரிக்கை"
+msgid "Error queuing message in outbox: %1"
+msgstr ""
 
 #: mailscheduler_p.cpp:199
 #, kde-format
@@ -2168,6 +1993,172 @@ msgstr "விவரணம்"
 #, kde-format
 msgid "Purging completed to-dos"
 msgstr "முடிந்துள்ள செய்யவேண்டியவை நீக்கப்படுகின்றன"
+
+#~ msgid ""
+#~ "Examination of the recipient's signing preferences yielded that you be "
+#~ "asked whether or not to sign this message.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "இப்பெறுநருக்கு அஞ்சலனுப்பும்போது, கையொப்பமிட வேண்டுமா என்பதை ஒவ்வொரு முறையும் "
+#~ "கேட்குமாறு அமைத்துள்ளீர்கள்.\n"
+#~ "இவ்வஞ்சலுக்கு கையொப்பமிட வேண்டுமா?"
+
+#~ msgid "Sign Message?"
+#~ msgstr "அஞ்சலுக்கு கையொப்பமிட வேண்டுமா?"
+
+#~ msgctxt "to sign"
+#~ msgid "&Sign"
+#~ msgstr "&கையொப்பமிடு"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Sign"
+#~ msgstr "கை&யொப்பமிடாதே"
+
+#~ msgid ""
+#~ "There are conflicting signing preferences for these recipients.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "இப்பெறுநருக்கான கையொப்ப அமைப்புகளில் முரண்பாடு உள்ளது.\n"
+#~ "இவ்வஞ்சலுக்கு கையொப்பமிட வேண்டுமா?"
+
+#~ msgid ""
+#~ "You have requested to sign this message, but no valid signing keys have "
+#~ "been configured for this identity."
+#~ msgstr ""
+#~ "இவ்வஞ்சலை கையொப்பமிட சொல்லியுள்ளீர்கள், ஆனால் இவ்வடையாளத்திற்கு எந்த கையொப்ப சாவியும் "
+#~ "அமைக்கப்படவில்லை."
+
+#, fuzzy
+#~| msgid "Send Unsigned?"
+#~ msgctxt "@title:window"
+#~ msgid "Send Unsigned?"
+#~ msgstr "கையொப்பமிடாமல் அனுப்பலாமா?"
+
+#~ msgid ""
+#~ "Some parts of this message will not be signed.\n"
+#~ "Sending only partially signed messages might violate site policy.\n"
+#~ "Sign all parts instead?"
+#~ msgstr ""
+#~ "இவ்வஞ்சலின் சில பகுதிகள், மறைகுறியீட்டு கையொப்பம் இடப்படாமல் அனுப்பப்படும்.\n"
+#~ "கையொப்பமிடாத பகுதிகளையுடைய அஞ்சல்களை அனுப்புவது, தள கொள்கைகளை மீறலாம்.\n"
+#~ "பதிலாக அனைத்து பகுதிகளுக்கும் கையொப்பமிட வேண்டுமா?"
+
+#~ msgid ""
+#~ "This message will not be signed.\n"
+#~ "Sending unsigned message might violate site policy.\n"
+#~ "Sign message instead?"
+#~ msgstr ""
+#~ "இவ்வஞ்சல், மறைகுறியீட்டு கையொப்பம் இடப்படாமல் அனுப்பப்படும்.\n"
+#~ "கையொப்பமிடாத அஞ்சல்களை அனுப்புவது, தள கொள்கைகளை மீறலாம்.\n"
+#~ "பதிலாக அஞ்சலுக்கு கையொப்பமிட வேண்டுமா?"
+
+#~ msgid "&Sign All Parts"
+#~ msgstr "அனைத்து பகுதிகளுக்கும் &கையொப்பமிடு"
+
+#~ msgid "&Sign"
+#~ msgstr "&கையொப்பமிடு"
+
+#, fuzzy
+#~| msgid "Unsigned-Message Warning"
+#~ msgctxt "@title:window"
+#~ msgid "Unsigned-Message Warning"
+#~ msgstr "கையொப்பமிடாத அஞ்சலை பற்றிய எச்சரிக்கை"
+
+#~ msgctxt "@action:button"
+#~ msgid "Send &As Is"
+#~ msgstr "&அப்படியே அனுப்பு"
+
+#~ msgid ""
+#~ "Valid trusted encryption keys were found for all recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "அனைத்து பெறுநர்களுக்குமான நம்பகமான மறையாக்க சாவிகள் உங்களிடம் உள்ளன.\n"
+#~ "அஞ்சலை மறையாக்கம் செய்யலாமா?"
+
+#~ msgid ""
+#~ "Examination of the recipient's encryption preferences yielded that you be "
+#~ "asked whether or not to encrypt this message.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "இப்பெறுநருக்கு அஞ்சலனுப்பும்போது, மறையாக்கம் செய்யவேண்டுமா என்பதை ஒவ்வொரு முறையும் "
+#~ "கேட்குமாறு அமைத்துள்ளீர்கள்.\n"
+#~ "இவ்வஞ்சலை மறையாக்கம் செய்ய வேண்டுமா?"
+
+#, fuzzy
+#~| msgid "Encrypt Message?"
+#~ msgctxt "@title:window"
+#~ msgid "Encrypt Message?"
+#~ msgstr "அஞ்சலை மறையாக்கலாமா?"
+
+#~ msgid "Sign && &Encrypt"
+#~ msgstr "&மறையாக்கி கையொப்பமிடு"
+
+#~ msgid "&Encrypt"
+#~ msgstr "&மறையாக்கு"
+
+#~ msgid "&Sign Only"
+#~ msgstr "&கையொப்பம் மட்டும் இடு"
+
+#~ msgid "&Send As-Is"
+#~ msgstr "&அப்படியே அனுப்பு"
+
+#~ msgid ""
+#~ "There are conflicting encryption preferences for these recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "இப்பெறுநர்களுக்கான மறையாக்க அமைப்புகள் முரண்படுகின்றன.\n"
+#~ "இவ்வஞ்சலை மறையாக்கம் செய்யலாமா?"
+
+#~ msgid "Encrypt Message?"
+#~ msgstr "அஞ்சலை மறையாக்கலாமா?"
+
+#~ msgctxt "@action:button"
+#~ msgid "&Encrypt"
+#~ msgstr "&மறையாக்கு"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Encrypt"
+#~ msgstr "மறையாக்கா&தே"
+
+#~ msgid ""
+#~ "You have requested to encrypt this message, and to encrypt a copy to "
+#~ "yourself, but no valid trusted encryption keys have been configured for "
+#~ "this identity."
+#~ msgstr ""
+#~ "இவ்வஞ்சலை மறையாக்கம் செய்யும்படியும், மறையாக்கிய நகலை உங்களுக்கும் அனுப்புமாறும் "
+#~ "கூறியுள்ளீர்கள், ஆனால் நம்பகமான மறையாக்க சாவிகள் எதுவும் இவ்வடையாளத்திற்கு "
+#~ "அமைக்கப்படவில்லை."
+
+#~ msgid "Send Unencrypted?"
+#~ msgstr "மறையாக்காமல் அனுப்பலாமா?"
+
+#~ msgid ""
+#~ "Some parts of this message will not be encrypted.\n"
+#~ "Sending only partially encrypted messages might violate site policy and/"
+#~ "or leak sensitive information.\n"
+#~ "Encrypt all parts instead?"
+#~ msgstr ""
+#~ "இவ்வஞ்சலின் சில பகுதிகள், மறையாக்கம் செய்யப்படாமல் அனுப்பப்படவிருக்கின்றன.\n"
+#~ "மறையாக்கப்படாத பகுதிகளைக் கொண்ட அஞ்சல்களை அனுப்புவது, தள அமைப்புகளை மீறலாம், மேலும் "
+#~ "முக்கியமான தகவல்களை மூன்றாம் தரப்பினர் தெரிந்துகொள்வதற்கு உதவலாம்.\n"
+#~ "பதிலாக அனைத்து பகுதிகளையும் மறையாக்கலாமா?"
+
+#~ msgid ""
+#~ "This message will not be encrypted.\n"
+#~ "Sending unencrypted messages might violate site policy and/or leak "
+#~ "sensitive information.\n"
+#~ "Encrypt messages instead?"
+#~ msgstr ""
+#~ "இவ்வஞ்சலின், மறையாக்கம் செய்யப்படாமல் அனுப்பப்படவிருக்கிறது.\n"
+#~ "மறையாக்கப்படாத அஞ்சல்களை அனுப்புவது, தள அமைப்புகளை மீறலாம், மேலும் முக்கியமான "
+#~ "தகவல்களை மூன்றாம் தரப்பினர் தெரிந்துகொள்வதற்கு உதவலாம்.\n"
+#~ "பதிலாக இவ்வஞ்சலை மறையாக்கலாமா?"
+
+#~ msgid "&Encrypt All Parts"
+#~ msgstr "&அனைத்து பகுதிகளையும் மறையாக்கு"
+
+#~ msgid "Unencrypted Message Warning"
+#~ msgstr "மறையாக்கப்படாத அஞ்சலை குறித்த எச்சரிக்கை"
 
 #~ msgid "Error message: %1"
 #~ msgstr "சிக்கல் குறித்த செய்தி: %1"

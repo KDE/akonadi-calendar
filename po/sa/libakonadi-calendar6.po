@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"POT-Creation-Date: 2026-12-09 01:07+0000\n"
 "PO-Revision-Date: 2024-12-20 22:01+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -724,7 +724,7 @@ msgid "Do Not Send"
 msgstr "मा प्रेषयतु"
 
 #: itiphandler_p.cpp:61 itiphandler_p.cpp:63 itiphandler_p.cpp:118
-#: itiphandlerhelper_p.cpp:507
+#: itiphandlerhelper_p.cpp:498
 #, kde-format
 msgid "Error: %1"
 msgstr "त्रुटिः %1"
@@ -798,12 +798,12 @@ msgctxt "@title:window"
 msgid "Group Scheduling Email"
 msgstr "समूह समयनिर्धारण ईमेल"
 
-#: itiphandlerhelper_p.cpp:145
+#: itiphandlerhelper_p.cpp:136
 #, kde-kuit-format
 msgid "<placeholder>No summary given</placeholder>"
 msgstr "<placeholder>न सारांशः दत्तः</placeholder>"
 
-#: itiphandlerhelper_p.cpp:246
+#: itiphandlerhelper_p.cpp:237
 #, kde-format
 msgid ""
 "The event \"%1\" includes other people.\n"
@@ -812,7 +812,7 @@ msgstr ""
 "\"%1\" इति घटनायां अन्ये जनाः समाविष्टाः सन्ति ।\n"
 "किं भवान् उपस्थितानां कृते आमन्त्रणं ईमेलद्वारा प्रेषयितुम् इच्छति?"
 
-#: itiphandlerhelper_p.cpp:251
+#: itiphandlerhelper_p.cpp:242
 #, kde-format
 msgid ""
 "The todo \"%1\" includes other people.\n"
@@ -821,14 +821,14 @@ msgstr ""
 "todo \"%1\" इत्यत्र अन्ये जनाः समाविष्टाः सन्ति ।\n"
 "किं भवान् उपस्थितानां कृते आमन्त्रणं ईमेलद्वारा प्रेषयितुम् इच्छति?"
 
-#: itiphandlerhelper_p.cpp:256
+#: itiphandlerhelper_p.cpp:247
 #, kde-format
 msgid ""
 "This incidence includes other people. Should an email be sent to the "
 "attendees?"
 msgstr "अस्मिन् प्रसङ्गे अन्ये जनाः अपि अन्तर्भवन्ति । उपस्थितानां कृते ईमेल प्रेषणीयम् वा ?"
 
-#: itiphandlerhelper_p.cpp:280
+#: itiphandlerhelper_p.cpp:271
 #, kde-format
 msgid ""
 "You are not the organizer of this event. Editing it will bring your calendar "
@@ -837,7 +837,7 @@ msgstr ""
 "भवान् अस्य आयोजनस्य आयोजकः नास्ति। तस्य सम्पादनेन भवतः पञ्चाङ्गं आयोजकस्य पञ्चाङ्गेन सह "
 "समन्वयात् बहिः आनयिष्यति । किं भवन्तः तस्य सम्पादनं कर्तुम् इच्छन्ति ?"
 
-#: itiphandlerhelper_p.cpp:311
+#: itiphandlerhelper_p.cpp:302
 #, kde-format
 msgid ""
 "You changed the invitation \"%1\".\n"
@@ -846,19 +846,19 @@ msgstr ""
 "भवता \"%1\" इति आमन्त्रणं परिवर्तितम् ।\n"
 "किं भवान् उपस्थितानां कृते अद्यतनसन्देशं ईमेलद्वारा प्रेषयितुम् इच्छति?"
 
-#: itiphandlerhelper_p.cpp:319 itiphandlerhelper_p.cpp:335
-#: itiphandlerhelper_p.cpp:347
+#: itiphandlerhelper_p.cpp:310 itiphandlerhelper_p.cpp:326
+#: itiphandlerhelper_p.cpp:338
 #, kde-format
 msgctxt "@action:button"
 msgid "Send Update"
 msgstr "Update प्रेषयतु"
 
-#: itiphandlerhelper_p.cpp:329 itiphandlerhelper_p.cpp:407
+#: itiphandlerhelper_p.cpp:320 itiphandlerhelper_p.cpp:398
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this task?"
 msgstr "अस्य कार्यस्य आयोजकं प्रति स्थिति-अद्यतनं प्रेषयितुम् इच्छति वा?"
 
-#: itiphandlerhelper_p.cpp:340
+#: itiphandlerhelper_p.cpp:331
 #, kde-format
 msgid ""
 "Your status as an attendee of this event changed. Do you want to send a "
@@ -867,7 +867,7 @@ msgstr ""
 "अस्य आयोजनस्य उपस्थितत्वेन भवतः स्थितिः परिवर्तिता । किं भवान् इवेण्ट् आयोजकं प्रति स्थिति-"
 "अद्यतनं प्रेषयितुम् इच्छति?"
 
-#: itiphandlerhelper_p.cpp:383
+#: itiphandlerhelper_p.cpp:374
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -876,7 +876,7 @@ msgstr ""
 "भवान् \"%1\" इति आमन्त्रणं निष्कासितवान् ।\n"
 "किं भवान् उपस्थितानां कृते ईमेलद्वारा प्रेषयितुम् इच्छति यत् आयोजनं रद्दं कृतम्?"
 
-#: itiphandlerhelper_p.cpp:388
+#: itiphandlerhelper_p.cpp:379
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -885,7 +885,7 @@ msgstr ""
 "भवान् \"%1\" इति आमन्त्रणं निष्कासितवान् ।\n"
 "किं भवान् उपस्थितानां कृते ईमेलद्वारा प्रेषयितुम् इच्छति यत् todo रद्दः अस्ति?"
 
-#: itiphandlerhelper_p.cpp:393
+#: itiphandlerhelper_p.cpp:384
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -894,18 +894,18 @@ msgstr ""
 "भवान् \"%1\" इति आमन्त्रणं निष्कासितवान् ।\n"
 "किं भवान् उपस्थितानां कृते ईमेलद्वारा प्रेषयितुम् इच्छति यत् पत्रिका रद्दीकृता अस्ति?"
 
-#: itiphandlerhelper_p.cpp:410
+#: itiphandlerhelper_p.cpp:401
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this journal?"
 msgstr "अस्य पत्रिकायाः आयोजकं प्रति स्थिति-अद्यतनं प्रेषयितुम् इच्छति वा?"
 
-#: itiphandlerhelper_p.cpp:415 itiphandlerhelper_p.cpp:436
+#: itiphandlerhelper_p.cpp:406 itiphandlerhelper_p.cpp:427
 #, kde-format
 msgctxt "@action:button dialog positive answer"
 msgid "Send Update"
 msgstr "Update प्रेषयतु"
 
-#: itiphandlerhelper_p.cpp:430
+#: itiphandlerhelper_p.cpp:421
 #, kde-format
 msgid ""
 "You had previously accepted an invitation to this event. Do you want to send "
@@ -914,17 +914,17 @@ msgstr ""
 "भवता पूर्वं अस्य आयोजनस्य निमन्त्रणं स्वीकृतम् आसीत् । आमन्त्रणं अङ्गीकृत्य आयोजकं प्रति अद्यतनं "
 "प्रतिक्रियां प्रेषयितुम् इच्छति वा?"
 
-#: itiphandlerhelper_p.cpp:475 mailscheduler_p.cpp:126
+#: itiphandlerhelper_p.cpp:466 mailscheduler_p.cpp:126
 #, kde-format
 msgid "Counter proposal: %1"
 msgstr "प्रतिप्रस्तावः %1"
 
-#: itiphandlerhelper_p.cpp:492
+#: itiphandlerhelper_p.cpp:483
 #, kde-format
 msgid "Sending group scheduling email failed."
 msgstr "समूहनिर्धारण ईमेल प्रेषणं विफलम्।"
 
-#: itiphandlerhelper_p.cpp:500
+#: itiphandlerhelper_p.cpp:491
 #, kde-format
 msgctxt "@action:button dialog positive answer to abort question"
 msgid "Abort Update"
@@ -1096,266 +1096,94 @@ msgid ""
 "%1\n"
 msgstr ""
 
-#: mailclient_p.cpp:380 mailclient_p.cpp:418
+#: mailclient_p.cpp:133 mailclient_p.cpp:171
 #, kde-format
 msgid "There are no attendees to e-mail"
 msgstr "ई-मेलं कर्तुं उपस्थिताः न सन्ति"
 
-#: mailclient_p.cpp:426
+#: mailclient_p.cpp:179
 #, kde-format
 msgid "Free Busy Object"
 msgstr "निःशुल्क व्यस्त वस्तु"
 
-#: mailclient_p.cpp:460 mailclient_p.cpp:491
+#: mailclient_p.cpp:213 mailclient_p.cpp:244
 #, kde-format
 msgid "Free Busy Message"
 msgstr "निःशुल्क व्यस्त सन्देश"
 
-#: mailclient_p.cpp:625
+#: mailclient_p.cpp:260
 #, kde-format
 msgid "Error while creating transport"
 msgstr "परिवहनस्य निर्माणकाले त्रुटिः"
 
-#: mailclient_p.cpp:643
+#: mailclient_p.cpp:278
 #, kde-format
 msgid "Error fetching transport. Unable to send invitations"
 msgstr "परिवहनं आनयन् त्रुटिः। आमन्त्रणपत्राणि प्रेषयितुं असमर्थः"
 
-#: mailclient_p.cpp:666
+#: mailclient_p.cpp:290
 #, kde-format
-msgid "Error queuing message in outbox: %1"
-msgstr "बहिःपेटिकायां सन्देशस्य पङ्क्तिकरणं त्रुटिः: %1"
-
-#: mailclient_p.cpp:698
-#, kde-format
-msgid ""
-"Examination of the recipient's signing preferences yielded that you be asked "
-"whether or not to sign this message.\n"
-"Sign this message?"
+msgid "This invitation will not be signed."
 msgstr ""
-"प्राप्तकस्य हस्ताक्षरप्राथमिकतानां परीक्षणेन भवन्तः पृष्टाः यत् अस्मिन् सन्देशे हस्ताक्षरं कर्तव्यं "
-"वा न वा इति ।\n"
-"अस्मिन् सन्देशे हस्ताक्षरं कुर्वन्तु?"
 
-#: mailclient_p.cpp:703 mailclient_p.cpp:729
-#, kde-format
-msgid "Sign Message?"
-msgstr "हस्ताक्षरं सन्देशः?"
-
-#: mailclient_p.cpp:704 mailclient_p.cpp:730
-#, kde-format
-msgctxt "to sign"
-msgid "&Sign"
-msgstr "&चिह्नम्‌"
-
-#: mailclient_p.cpp:705 mailclient_p.cpp:731
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Sign"
-msgstr "हस्ताक्षरं कुर्वन्तु &न कुर्वन्तु"
-
-#: mailclient_p.cpp:725
-#, kde-format
-msgid ""
-"There are conflicting signing preferences for these recipients.\n"
-"Sign this message?"
-msgstr ""
-"एतेषां प्राप्तकर्तानां कृते परस्परविरोधिनः हस्ताक्षरप्राथमिकताः सन्ति ।\n"
-"अस्मिन् सन्देशे हस्ताक्षरं कुर्वन्तु?"
-
-#: mailclient_p.cpp:750
-#, kde-format
-msgid ""
-"You have requested to sign this message, but no valid signing keys have been "
-"configured for this identity."
-msgstr ""
-"भवता एतत् सन्देशं हस्ताक्षरं कर्तुं अनुरोधः कृतः, परन्तु अस्य परिचयस्य कृते वैधहस्ताक्षरकुंजी "
-"विन्यस्ताः न सन्ति ।"
-
-#: mailclient_p.cpp:753
-#, kde-format
+#: mailclient_p.cpp:291
+#, fuzzy, kde-format
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Send Unsigned?"
-msgstr "अहस्ताक्षरितं प्रेषयतु?"
+msgid "Unsigned Invitation"
+msgstr "अङ्गीकृतानि आमन्त्रणानि"
 
-#: mailclient_p.cpp:753
+#: mailclient_p.cpp:292
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "प्रेषयतु &अनहस्ताक्षरितम्"
 
-#: mailclient_p.cpp:767
+#: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
-msgid ""
-"Some parts of this message will not be signed.\n"
-"Sending only partially signed messages might violate site policy.\n"
-"Sign all parts instead?"
+msgid "Sending the invitation was canceled."
 msgstr ""
-"अस्य सन्देशस्य केचन भागाः हस्ताक्षरिताः न भविष्यन्ति ।\n"
-"केवलं आंशिकरूपेण हस्ताक्षरितसन्देशान् प्रेषयित्वा साइट् नीतिस्य उल्लङ्घनं भवितुम् अर्हति ।\n"
-"तस्य स्थाने सर्वेषु भागेषु हस्ताक्षरं कुर्वन्तु?"
 
-#: mailclient_p.cpp:771
+#: mailclient_p.cpp:299
 #, kde-format
-msgid ""
-"This message will not be signed.\n"
-"Sending unsigned message might violate site policy.\n"
-"Sign message instead?"
+msgid "This invitation will not be encrypted."
 msgstr ""
-"अयं सन्देशः हस्ताक्षरितः न भविष्यति।\n"
-"अहस्ताक्षरितं सन्देशं प्रेषयित्वा साइट् नीतेः उल्लङ्घनं भवितुम् अर्हति ।\n"
-"तस्य स्थाने सन्देशे हस्ताक्षरं कुर्वन्तु?"
 
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign All Parts"
-msgstr "&सभी भागों पर हस्ताक्षर करें"
-
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign"
-msgstr "&चिह्नम्‌"
-
-#: mailclient_p.cpp:776
-#, kde-format
+#: mailclient_p.cpp:300
+#, fuzzy, kde-format
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Unsigned-Message Warning"
-msgstr "अहस्ताक्षरित-सन्देश चेतावनी"
+msgid "Unencrypted Invitation"
+msgstr "अङ्गीकृतानि आमन्त्रणानि"
 
-#: mailclient_p.cpp:778
-#, kde-format
-msgctxt "@action:button"
-msgid "Send &As Is"
-msgstr "प्रेषयतु &यथा अस्ति"
-
-#: mailclient_p.cpp:831
-#, kde-format
-msgid ""
-"Valid trusted encryption keys were found for all recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"सर्वेषां प्राप्तकर्तानां कृते वैधविश्वसनीयगुप्तीकरणकुंजीः प्राप्ताः ।\n"
-"एतत् सन्देशं एन्क्रिप्ट् कुर्वन्तु?"
-
-#: mailclient_p.cpp:834
-#, kde-format
-msgid ""
-"Examination of the recipient's encryption preferences yielded that you be "
-"asked whether or not to encrypt this message.\n"
-"Encrypt this message?"
-msgstr ""
-"प्राप्तकस्य गोपनप्राथमिकतानां परीक्षणेन भवन्तः पृष्टाः यत् एतत् सन्देशं गोपनं कर्तव्यं वा न वा "
-"इति ।\n"
-"एतत् सन्देशं एन्क्रिप्ट् कुर्वन्तु?"
-
-#: mailclient_p.cpp:839
-#, kde-format
-msgctxt "@title:window"
-msgid "Encrypt Message?"
-msgstr "सन्देशं एन्क्रिप्ट् कुर्वन्तु?"
-
-#: mailclient_p.cpp:840
-#, kde-format
-msgid "Sign && &Encrypt"
-msgstr "हस्ताक्षरं && &Encrypt"
-
-#: mailclient_p.cpp:840 mailclient_p.cpp:913
-#, kde-format
-msgid "&Encrypt"
-msgstr "&गुप्तीकरण"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Sign Only"
-msgstr "&केवलं हस्ताक्षरं कुर्वन्तु"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Send As-Is"
-msgstr "&यथावत् प्रेषयतु"
-
-#: mailclient_p.cpp:861
-#, kde-format
-msgid ""
-"There are conflicting encryption preferences for these recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"एतेषां ग्राहकानाम् कृते परस्परविरोधिनः एन्क्रिप्शन-प्राथमिकताः सन्ति ।\n"
-"एतत् सन्देशं एन्क्रिप्ट् कुर्वन्तु?"
-
-#: mailclient_p.cpp:865
-#, kde-format
-msgid "Encrypt Message?"
-msgstr "सन्देशं एन्क्रिप्ट् कुर्वन्तु?"
-
-#: mailclient_p.cpp:866
-#, kde-format
-msgctxt "@action:button"
-msgid "&Encrypt"
-msgstr "&गुप्तीकरण"
-
-#: mailclient_p.cpp:867
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Encrypt"
-msgstr "एन्क्रिप्ट् कुर्वन्तु &न कुर्वन्तु"
-
-#: mailclient_p.cpp:886
-#, kde-format
-msgid ""
-"You have requested to encrypt this message, and to encrypt a copy to "
-"yourself, but no valid trusted encryption keys have been configured for this "
-"identity."
-msgstr ""
-"भवता एतत् सन्देशं गोपनीयं कर्तुं, प्रतिलिपिं च स्वस्य कृते गोपनं कर्तुं प्रार्थितं, परन्तु अस्य "
-"परिचयस्य कृते वैधविश्वसनीयगुप्तीकरणकुंजी विन्यस्तं नास्ति ।"
-
-#: mailclient_p.cpp:890
-#, kde-format
-msgid "Send Unencrypted?"
-msgstr "अगुप्तं प्रेषयतु?"
-
-#: mailclient_p.cpp:890
+#: mailclient_p.cpp:301
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "प्रेषयतु &अगुप्तम्"
 
-#: mailclient_p.cpp:904
+#: mailclient_p.cpp:483
 #, kde-format
-msgid ""
-"Some parts of this message will not be encrypted.\n"
-"Sending only partially encrypted messages might violate site policy and/or "
-"leak sensitive information.\n"
-"Encrypt all parts instead?"
+msgid "Could not resolve cryptographic keys for the invitation."
 msgstr ""
-"अस्य सन्देशस्य केचन भागाः गुप्तीकरणं न भविष्यन्ति ।\n"
-"केवलं आंशिकरूपेण एन्क्रिप्टेड् सन्देशान् प्रेषयित्वा साइट् नीतेः उल्लङ्घनं भवितुम् अर्हति तथा/वा "
-"संवेदनशीलसूचनाः लीकं कर्तुं शक्नुवन्ति ।\n"
-"तस्य स्थाने सर्वान् भागान् एन्क्रिप्ट् कुर्वन्तु?"
 
-#: mailclient_p.cpp:909
+#: mailclient_p.cpp:491
 #, kde-format
-msgid ""
-"This message will not be encrypted.\n"
-"Sending unencrypted messages might violate site policy and/or leak sensitive "
-"information.\n"
-"Encrypt messages instead?"
+msgid "No supported cryptographic protocol was selected."
 msgstr ""
-"एषः सन्देशः गुप्तीकरणं न भविष्यति ।\n"
-"अगुप्तसन्देशप्रेषणेन साइटनीतेः उल्लङ्घनं भवितुम् अर्हति तथा/वा संवेदनशीलसूचनाः लीकं भवितुम् "
-"अर्हन्ति ।\n"
-"तस्य स्थाने सन्देशान् एन्क्रिप्ट् कुर्वन्तु?"
 
-#: mailclient_p.cpp:913
+#: mailclient_p.cpp:506
 #, kde-format
-msgid "&Encrypt All Parts"
-msgstr "&सर्वभागाः एन्क्रिप्ट् कुर्वन्तु"
+msgctxt "@title:window"
+msgid "Key Expiry Warning"
+msgstr ""
 
-#: mailclient_p.cpp:915
+#: mailclient_p.cpp:622
 #, kde-format
-msgid "Unencrypted Message Warning"
-msgstr "अगुप्तसन्देश चेतावनी"
+msgid "Error queuing message in outbox: %1"
+msgstr "बहिःपेटिकायां सन्देशस्य पङ्क्तिकरणं त्रुटिः: %1"
 
 #: mailscheduler_p.cpp:199
 #, kde-format
@@ -2255,6 +2083,165 @@ msgstr "वर्णनम्‌"
 #, kde-format
 msgid "Purging completed to-dos"
 msgstr "शुद्धिकरणं सम्पन्नं टू-डोस्"
+
+#~ msgid ""
+#~ "Examination of the recipient's signing preferences yielded that you be "
+#~ "asked whether or not to sign this message.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "प्राप्तकस्य हस्ताक्षरप्राथमिकतानां परीक्षणेन भवन्तः पृष्टाः यत् अस्मिन् सन्देशे हस्ताक्षरं "
+#~ "कर्तव्यं वा न वा इति ।\n"
+#~ "अस्मिन् सन्देशे हस्ताक्षरं कुर्वन्तु?"
+
+#~ msgid "Sign Message?"
+#~ msgstr "हस्ताक्षरं सन्देशः?"
+
+#~ msgctxt "to sign"
+#~ msgid "&Sign"
+#~ msgstr "&चिह्नम्‌"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Sign"
+#~ msgstr "हस्ताक्षरं कुर्वन्तु &न कुर्वन्तु"
+
+#~ msgid ""
+#~ "There are conflicting signing preferences for these recipients.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "एतेषां प्राप्तकर्तानां कृते परस्परविरोधिनः हस्ताक्षरप्राथमिकताः सन्ति ।\n"
+#~ "अस्मिन् सन्देशे हस्ताक्षरं कुर्वन्तु?"
+
+#~ msgid ""
+#~ "You have requested to sign this message, but no valid signing keys have "
+#~ "been configured for this identity."
+#~ msgstr ""
+#~ "भवता एतत् सन्देशं हस्ताक्षरं कर्तुं अनुरोधः कृतः, परन्तु अस्य परिचयस्य कृते वैधहस्ताक्षरकुंजी "
+#~ "विन्यस्ताः न सन्ति ।"
+
+#~ msgctxt "@title:window"
+#~ msgid "Send Unsigned?"
+#~ msgstr "अहस्ताक्षरितं प्रेषयतु?"
+
+#~ msgid ""
+#~ "Some parts of this message will not be signed.\n"
+#~ "Sending only partially signed messages might violate site policy.\n"
+#~ "Sign all parts instead?"
+#~ msgstr ""
+#~ "अस्य सन्देशस्य केचन भागाः हस्ताक्षरिताः न भविष्यन्ति ।\n"
+#~ "केवलं आंशिकरूपेण हस्ताक्षरितसन्देशान् प्रेषयित्वा साइट् नीतिस्य उल्लङ्घनं भवितुम् अर्हति ।\n"
+#~ "तस्य स्थाने सर्वेषु भागेषु हस्ताक्षरं कुर्वन्तु?"
+
+#~ msgid ""
+#~ "This message will not be signed.\n"
+#~ "Sending unsigned message might violate site policy.\n"
+#~ "Sign message instead?"
+#~ msgstr ""
+#~ "अयं सन्देशः हस्ताक्षरितः न भविष्यति।\n"
+#~ "अहस्ताक्षरितं सन्देशं प्रेषयित्वा साइट् नीतेः उल्लङ्घनं भवितुम् अर्हति ।\n"
+#~ "तस्य स्थाने सन्देशे हस्ताक्षरं कुर्वन्तु?"
+
+#~ msgid "&Sign All Parts"
+#~ msgstr "&सभी भागों पर हस्ताक्षर करें"
+
+#~ msgid "&Sign"
+#~ msgstr "&चिह्नम्‌"
+
+#~ msgctxt "@title:window"
+#~ msgid "Unsigned-Message Warning"
+#~ msgstr "अहस्ताक्षरित-सन्देश चेतावनी"
+
+#~ msgctxt "@action:button"
+#~ msgid "Send &As Is"
+#~ msgstr "प्रेषयतु &यथा अस्ति"
+
+#~ msgid ""
+#~ "Valid trusted encryption keys were found for all recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "सर्वेषां प्राप्तकर्तानां कृते वैधविश्वसनीयगुप्तीकरणकुंजीः प्राप्ताः ।\n"
+#~ "एतत् सन्देशं एन्क्रिप्ट् कुर्वन्तु?"
+
+#~ msgid ""
+#~ "Examination of the recipient's encryption preferences yielded that you be "
+#~ "asked whether or not to encrypt this message.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "प्राप्तकस्य गोपनप्राथमिकतानां परीक्षणेन भवन्तः पृष्टाः यत् एतत् सन्देशं गोपनं कर्तव्यं वा न "
+#~ "वा इति ।\n"
+#~ "एतत् सन्देशं एन्क्रिप्ट् कुर्वन्तु?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Encrypt Message?"
+#~ msgstr "सन्देशं एन्क्रिप्ट् कुर्वन्तु?"
+
+#~ msgid "Sign && &Encrypt"
+#~ msgstr "हस्ताक्षरं && &Encrypt"
+
+#~ msgid "&Encrypt"
+#~ msgstr "&गुप्तीकरण"
+
+#~ msgid "&Sign Only"
+#~ msgstr "&केवलं हस्ताक्षरं कुर्वन्तु"
+
+#~ msgid "&Send As-Is"
+#~ msgstr "&यथावत् प्रेषयतु"
+
+#~ msgid ""
+#~ "There are conflicting encryption preferences for these recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "एतेषां ग्राहकानाम् कृते परस्परविरोधिनः एन्क्रिप्शन-प्राथमिकताः सन्ति ।\n"
+#~ "एतत् सन्देशं एन्क्रिप्ट् कुर्वन्तु?"
+
+#~ msgid "Encrypt Message?"
+#~ msgstr "सन्देशं एन्क्रिप्ट् कुर्वन्तु?"
+
+#~ msgctxt "@action:button"
+#~ msgid "&Encrypt"
+#~ msgstr "&गुप्तीकरण"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Encrypt"
+#~ msgstr "एन्क्रिप्ट् कुर्वन्तु &न कुर्वन्तु"
+
+#~ msgid ""
+#~ "You have requested to encrypt this message, and to encrypt a copy to "
+#~ "yourself, but no valid trusted encryption keys have been configured for "
+#~ "this identity."
+#~ msgstr ""
+#~ "भवता एतत् सन्देशं गोपनीयं कर्तुं, प्रतिलिपिं च स्वस्य कृते गोपनं कर्तुं प्रार्थितं, परन्तु अस्य "
+#~ "परिचयस्य कृते वैधविश्वसनीयगुप्तीकरणकुंजी विन्यस्तं नास्ति ।"
+
+#~ msgid "Send Unencrypted?"
+#~ msgstr "अगुप्तं प्रेषयतु?"
+
+#~ msgid ""
+#~ "Some parts of this message will not be encrypted.\n"
+#~ "Sending only partially encrypted messages might violate site policy and/"
+#~ "or leak sensitive information.\n"
+#~ "Encrypt all parts instead?"
+#~ msgstr ""
+#~ "अस्य सन्देशस्य केचन भागाः गुप्तीकरणं न भविष्यन्ति ।\n"
+#~ "केवलं आंशिकरूपेण एन्क्रिप्टेड् सन्देशान् प्रेषयित्वा साइट् नीतेः उल्लङ्घनं भवितुम् अर्हति तथा/वा "
+#~ "संवेदनशीलसूचनाः लीकं कर्तुं शक्नुवन्ति ।\n"
+#~ "तस्य स्थाने सर्वान् भागान् एन्क्रिप्ट् कुर्वन्तु?"
+
+#~ msgid ""
+#~ "This message will not be encrypted.\n"
+#~ "Sending unencrypted messages might violate site policy and/or leak "
+#~ "sensitive information.\n"
+#~ "Encrypt messages instead?"
+#~ msgstr ""
+#~ "एषः सन्देशः गुप्तीकरणं न भविष्यति ।\n"
+#~ "अगुप्तसन्देशप्रेषणेन साइटनीतेः उल्लङ्घनं भवितुम् अर्हति तथा/वा संवेदनशीलसूचनाः लीकं भवितुम् "
+#~ "अर्हन्ति ।\n"
+#~ "तस्य स्थाने सन्देशान् एन्क्रिप्ट् कुर्वन्तु?"
+
+#~ msgid "&Encrypt All Parts"
+#~ msgstr "&सर्वभागाः एन्क्रिप्ट् कुर्वन्तु"
+
+#~ msgid "Unencrypted Message Warning"
+#~ msgstr "अगुप्तसन्देश चेतावनी"
 
 #~ msgid "Error message: %1"
 #~ msgstr "त्रुटिसन्देशः %1"

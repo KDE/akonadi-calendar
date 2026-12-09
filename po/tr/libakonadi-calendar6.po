@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"POT-Creation-Date: 2026-12-09 01:07+0000\n"
 "PO-Revision-Date: 2026-12-07 17:33+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -701,7 +701,7 @@ msgid "Do Not Send"
 msgstr "Gönderme"
 
 #: itiphandler_p.cpp:61 itiphandler_p.cpp:63 itiphandler_p.cpp:118
-#: itiphandlerhelper_p.cpp:507
+#: itiphandlerhelper_p.cpp:498
 #, kde-format
 msgid "Error: %1"
 msgstr "Hata: %1"
@@ -775,12 +775,12 @@ msgctxt "@title:window"
 msgid "Group Scheduling Email"
 msgstr "Grup Programı E-postası"
 
-#: itiphandlerhelper_p.cpp:145
+#: itiphandlerhelper_p.cpp:136
 #, kde-kuit-format
 msgid "<placeholder>No summary given</placeholder>"
 msgstr "<placeholder>Verilen özet yok</placeholder>"
 
-#: itiphandlerhelper_p.cpp:246
+#: itiphandlerhelper_p.cpp:237
 #, kde-format
 msgid ""
 "The event \"%1\" includes other people.\n"
@@ -789,7 +789,7 @@ msgstr ""
 "“%1” olayı diğer insanları içerir.\n"
 "Bu katılımcılara da e-posta göndermek istiyor musunuz?"
 
-#: itiphandlerhelper_p.cpp:251
+#: itiphandlerhelper_p.cpp:242
 #, kde-format
 msgid ""
 "The todo \"%1\" includes other people.\n"
@@ -798,7 +798,7 @@ msgstr ""
 "“%1” yapılacakları diğer kişileri de içeriyor.\n"
 "Bu katılımcılara da davet e-postası göndermek istiyor musunuz?"
 
-#: itiphandlerhelper_p.cpp:256
+#: itiphandlerhelper_p.cpp:247
 #, kde-format
 msgid ""
 "This incidence includes other people. Should an email be sent to the "
@@ -806,7 +806,7 @@ msgid ""
 msgstr ""
 "Bu toplantı başka kişileri de içeriyor. Katılımcılara e-posta gönderilsin mi?"
 
-#: itiphandlerhelper_p.cpp:280
+#: itiphandlerhelper_p.cpp:271
 #, kde-format
 msgid ""
 "You are not the organizer of this event. Editing it will bring your calendar "
@@ -816,7 +816,7 @@ msgstr ""
 "organizatörün takvimiyle eşzamanlamasını bozacaktır. Düzenlemeyi gerçekten "
 "istiyor musunuz?"
 
-#: itiphandlerhelper_p.cpp:311
+#: itiphandlerhelper_p.cpp:302
 #, kde-format
 msgid ""
 "You changed the invitation \"%1\".\n"
@@ -825,20 +825,20 @@ msgstr ""
 "“%1” davetini değiştirdiniz.\n"
 "Katılımcılara bir güncelleme iletisi göndermek istiyor musunuz?"
 
-#: itiphandlerhelper_p.cpp:319 itiphandlerhelper_p.cpp:335
-#: itiphandlerhelper_p.cpp:347
+#: itiphandlerhelper_p.cpp:310 itiphandlerhelper_p.cpp:326
+#: itiphandlerhelper_p.cpp:338
 #, kde-format
 msgctxt "@action:button"
 msgid "Send Update"
 msgstr "Güncelleme Gönder"
 
-#: itiphandlerhelper_p.cpp:329 itiphandlerhelper_p.cpp:407
+#: itiphandlerhelper_p.cpp:320 itiphandlerhelper_p.cpp:398
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this task?"
 msgstr ""
 "Bu görevin organizatörüne durum güncellemesi göndermek istiyor musunuz?"
 
-#: itiphandlerhelper_p.cpp:340
+#: itiphandlerhelper_p.cpp:331
 #, kde-format
 msgid ""
 "Your status as an attendee of this event changed. Do you want to send a "
@@ -847,7 +847,7 @@ msgstr ""
 "Bu olayın bir katılımcısı olarak durumunuz değişti. Bu olayın organizatörüne "
 "durum güncellemesi göndermek istiyor musunuz?"
 
-#: itiphandlerhelper_p.cpp:383
+#: itiphandlerhelper_p.cpp:374
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -857,7 +857,7 @@ msgstr ""
 "Bu etkinliğin iptal edildiğini katılımcılara e-posta ile bildirmek istiyor "
 "musunuz?"
 
-#: itiphandlerhelper_p.cpp:388
+#: itiphandlerhelper_p.cpp:379
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -867,7 +867,7 @@ msgstr ""
 "Yapılacak ögesinin iptal edildiğini katılımcılara e-posta ile bildirmek "
 "istiyor musunuz?"
 
-#: itiphandlerhelper_p.cpp:393
+#: itiphandlerhelper_p.cpp:384
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -877,19 +877,19 @@ msgstr ""
 "Güncenin iptal edildiğini katılımcılara e-posta ile bildirmek istiyor "
 "musunuz?"
 
-#: itiphandlerhelper_p.cpp:410
+#: itiphandlerhelper_p.cpp:401
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this journal?"
 msgstr ""
 "Bu güncenin organizatörüne bir durum güncellemesi göndermek istiyor musunuz?"
 
-#: itiphandlerhelper_p.cpp:415 itiphandlerhelper_p.cpp:436
+#: itiphandlerhelper_p.cpp:406 itiphandlerhelper_p.cpp:427
 #, kde-format
 msgctxt "@action:button dialog positive answer"
 msgid "Send Update"
 msgstr "Güncelleme Gönder"
 
-#: itiphandlerhelper_p.cpp:430
+#: itiphandlerhelper_p.cpp:421
 #, kde-format
 msgid ""
 "You had previously accepted an invitation to this event. Do you want to send "
@@ -898,17 +898,17 @@ msgstr ""
 "Bu olayın bir davetini daha önceden kabul ettiniz. Düzenleyene davetini "
 "reddeden güncellenmiş bir yanıt göndermek ister misiniz?"
 
-#: itiphandlerhelper_p.cpp:475 mailscheduler_p.cpp:126
+#: itiphandlerhelper_p.cpp:466 mailscheduler_p.cpp:126
 #, kde-format
 msgid "Counter proposal: %1"
 msgstr "Karşı öneri: %1"
 
-#: itiphandlerhelper_p.cpp:492
+#: itiphandlerhelper_p.cpp:483
 #, kde-format
 msgid "Sending group scheduling email failed."
 msgstr "Grup programına e-posta gönderimi başarısız oldu."
 
-#: itiphandlerhelper_p.cpp:500
+#: itiphandlerhelper_p.cpp:491
 #, kde-format
 msgctxt "@action:button dialog positive answer to abort question"
 msgid "Abort Update"
@@ -1079,268 +1079,94 @@ msgstr ""
 "Günce metni:\n"
 "%1\n"
 
-#: mailclient_p.cpp:380 mailclient_p.cpp:418
+#: mailclient_p.cpp:133 mailclient_p.cpp:171
 #, kde-format
 msgid "There are no attendees to e-mail"
 msgstr "Bu e-postayı alacak katılımcı yok"
 
-#: mailclient_p.cpp:426
+#: mailclient_p.cpp:179
 #, kde-format
 msgid "Free Busy Object"
 msgstr "Uygun/Meşgûl Nesnesi"
 
-#: mailclient_p.cpp:460 mailclient_p.cpp:491
+#: mailclient_p.cpp:213 mailclient_p.cpp:244
 #, kde-format
 msgid "Free Busy Message"
 msgstr "Uygun/Meşgûl İletisi"
 
-#: mailclient_p.cpp:625
+#: mailclient_p.cpp:260
 #, kde-format
 msgid "Error while creating transport"
 msgstr "Taşıma oluşturulurken hata"
 
-#: mailclient_p.cpp:643
+#: mailclient_p.cpp:278
 #, kde-format
 msgid "Error fetching transport. Unable to send invitations"
 msgstr "Taşımayı getirirken hata oluştu. Davetler gönderilemiyor"
 
-#: mailclient_p.cpp:666
+#: mailclient_p.cpp:290
 #, kde-format
-msgid "Error queuing message in outbox: %1"
-msgstr "Giden kutusunda iletiyi kuyruğa koyarken hata: %1"
-
-#: mailclient_p.cpp:698
-#, kde-format
-msgid ""
-"Examination of the recipient's signing preferences yielded that you be asked "
-"whether or not to sign this message.\n"
-"Sign this message?"
+msgid "This invitation will not be signed."
 msgstr ""
-"Alıcının imzalama tercihlerinin bir incelemesi, size bu iletinin imzalanıp "
-"imzalanmaması gerektiğinin sorulmasını gerektiriyor.\n"
-"Bu ileti imzalansın mı?"
 
-#: mailclient_p.cpp:703 mailclient_p.cpp:729
-#, kde-format
-msgid "Sign Message?"
-msgstr "İleti İmzalansın mı?"
-
-#: mailclient_p.cpp:704 mailclient_p.cpp:730
-#, kde-format
-msgctxt "to sign"
-msgid "&Sign"
-msgstr "İ&mzala"
-
-#: mailclient_p.cpp:705 mailclient_p.cpp:731
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Sign"
-msgstr "İm&zalama"
-
-#: mailclient_p.cpp:725
-#, kde-format
-msgid ""
-"There are conflicting signing preferences for these recipients.\n"
-"Sign this message?"
-msgstr ""
-"Bu alıcılar için çakışan imzalama tercihleri var.\n"
-"Bu ileti imzalansın mı?"
-
-#: mailclient_p.cpp:750
-#, kde-format
-msgid ""
-"You have requested to sign this message, but no valid signing keys have been "
-"configured for this identity."
-msgstr ""
-"Bu iletinin imzalanmasını istediniz; ancak bu kimlik için geçerli bir "
-"imzalama anahtarı yapılandırılmamış."
-
-#: mailclient_p.cpp:753
-#, kde-format
+#: mailclient_p.cpp:291
+#, fuzzy, kde-format
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Send Unsigned?"
-msgstr "İmzalanmamış Olarak Gönder?"
+msgid "Unsigned Invitation"
+msgstr "Reddedilen Davetler"
 
-#: mailclient_p.cpp:753
+#: mailclient_p.cpp:292
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "İm&zalanmamış Olarak Gönder"
 
-#: mailclient_p.cpp:767
+#: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
-msgid ""
-"Some parts of this message will not be signed.\n"
-"Sending only partially signed messages might violate site policy.\n"
-"Sign all parts instead?"
+msgid "Sending the invitation was canceled."
 msgstr ""
-"Bu iletinin bazı kısımları imzalanmayacak.\n"
-"Yalnızca bir kısmı imzalanmış iletileri göndermek site politikasına karşı "
-"olabilir.\n"
-"Bunun yerine tüm kısımlar imzalansın mı?"
 
-#: mailclient_p.cpp:771
+#: mailclient_p.cpp:299
 #, kde-format
-msgid ""
-"This message will not be signed.\n"
-"Sending unsigned message might violate site policy.\n"
-"Sign message instead?"
+msgid "This invitation will not be encrypted."
 msgstr ""
-"Bu ileti imzalanmayacak.\n"
-"İmzalanmamış iletiler göndermek site politikasına karşı olabilir.\n"
-"Bunun yerine ileti imzalansın mı?"
 
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign All Parts"
-msgstr "&Tüm Kısımları İmzala"
-
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign"
-msgstr "İ&mzala"
-
-#: mailclient_p.cpp:776
-#, kde-format
+#: mailclient_p.cpp:300
+#, fuzzy, kde-format
+#| msgctxt "A collection of all declined invidations."
+#| msgid "Declined Invitations"
 msgctxt "@title:window"
-msgid "Unsigned-Message Warning"
-msgstr "İmzalanmamış İleti Uyarısı"
+msgid "Unencrypted Invitation"
+msgstr "Reddedilen Davetler"
 
-#: mailclient_p.cpp:778
-#, kde-format
-msgctxt "@action:button"
-msgid "Send &As Is"
-msgstr "Olduğu &Gibi Gönder"
-
-#: mailclient_p.cpp:831
-#, kde-format
-msgid ""
-"Valid trusted encryption keys were found for all recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"Tüm alıcılar için geçerli şifreleme anahtarları bulundu.\n"
-"Bu ileti şifrelensin mi?"
-
-#: mailclient_p.cpp:834
-#, kde-format
-msgid ""
-"Examination of the recipient's encryption preferences yielded that you be "
-"asked whether or not to encrypt this message.\n"
-"Encrypt this message?"
-msgstr ""
-"Alıcının şifreleme tercihlerinin bir incelemesi, size bu iletinin şifrelenip "
-"şifrelenmemesi gerektiğinin sorulmasını gerektiriyor.\n"
-"Bu ileti şifrelensin mı?"
-
-#: mailclient_p.cpp:839
-#, kde-format
-msgctxt "@title:window"
-msgid "Encrypt Message?"
-msgstr "İletiyi Şifrele?"
-
-#: mailclient_p.cpp:840
-#, kde-format
-msgid "Sign && &Encrypt"
-msgstr "İmzala ve Ş&ifrele"
-
-#: mailclient_p.cpp:840 mailclient_p.cpp:913
-#, kde-format
-msgid "&Encrypt"
-msgstr "Ş&ifrele"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Sign Only"
-msgstr "Yalnızca İ&mzala"
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Send As-Is"
-msgstr "Olduğu &Gibi Gönder"
-
-#: mailclient_p.cpp:861
-#, kde-format
-msgid ""
-"There are conflicting encryption preferences for these recipients.\n"
-"Encrypt this message?"
-msgstr ""
-"Bu alıcılar için çakışan şifreleme tercihleri var.\n"
-"Bu ileti şifrelensin mı?"
-
-#: mailclient_p.cpp:865
-#, kde-format
-msgid "Encrypt Message?"
-msgstr "İleti Şifrelensin mi?"
-
-#: mailclient_p.cpp:866
-#, kde-format
-msgctxt "@action:button"
-msgid "&Encrypt"
-msgstr "Ş&ifrele"
-
-#: mailclient_p.cpp:867
-#, kde-format
-msgctxt "@action:button"
-msgid "Do &Not Encrypt"
-msgstr "Ş&ifreleme"
-
-#: mailclient_p.cpp:886
-#, kde-format
-msgid ""
-"You have requested to encrypt this message, and to encrypt a copy to "
-"yourself, but no valid trusted encryption keys have been configured for this "
-"identity."
-msgstr ""
-"Bu iletinin şifrelenmesini ve kendinize şifreli bir kopyanın bırakılmasını "
-"istediniz; ancak bu kimlik için geçerli güvenilir bir şifreleme anahtarı "
-"yapılandırılmamış."
-
-#: mailclient_p.cpp:890
-#, kde-format
-msgid "Send Unencrypted?"
-msgstr "Şifrelenmemiş Olarak Gönderilsin mi?"
-
-#: mailclient_p.cpp:890
+#: mailclient_p.cpp:301
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "Şi&frelenmemiş Olarak Gönder"
 
-#: mailclient_p.cpp:904
+#: mailclient_p.cpp:483
 #, kde-format
-msgid ""
-"Some parts of this message will not be encrypted.\n"
-"Sending only partially encrypted messages might violate site policy and/or "
-"leak sensitive information.\n"
-"Encrypt all parts instead?"
+msgid "Could not resolve cryptographic keys for the invitation."
 msgstr ""
-"Bu iletinin bazı kısımları şifrelenmeyecek.\n"
-"Yalnızca bir kısmı şifrelenmiş iletileri göndermek site politikasına karşı "
-"olabilir ve/veya hassas bilgiler sızdırabilir.\n"
-"Bunun yerine tüm kısımlar şifrelensin mı?"
 
-#: mailclient_p.cpp:909
+#: mailclient_p.cpp:491
 #, kde-format
-msgid ""
-"This message will not be encrypted.\n"
-"Sending unencrypted messages might violate site policy and/or leak sensitive "
-"information.\n"
-"Encrypt messages instead?"
+msgid "No supported cryptographic protocol was selected."
 msgstr ""
-"Bu ileti şifrelenmeyecek.\n"
-"Şifrelenmemiş iletiler göndermek site politikasına karşı olabilir ve/veya "
-"hassas bilgiler sızdırabilir.\n"
-"Bunun yerine ileti şifrelensin mı?"
 
-#: mailclient_p.cpp:913
+#: mailclient_p.cpp:506
 #, kde-format
-msgid "&Encrypt All Parts"
-msgstr "Tüm Kısımları Ş&ifrele"
+msgctxt "@title:window"
+msgid "Key Expiry Warning"
+msgstr ""
 
-#: mailclient_p.cpp:915
+#: mailclient_p.cpp:622
 #, kde-format
-msgid "Unencrypted Message Warning"
-msgstr "Şifrelenmemiş İleti Uyarısı"
+msgid "Error queuing message in outbox: %1"
+msgstr "Giden kutusunda iletiyi kuyruğa koyarken hata: %1"
 
 #: mailscheduler_p.cpp:199
 #, kde-format
@@ -2235,6 +2061,167 @@ msgstr "Açıklama"
 #, kde-format
 msgid "Purging completed to-dos"
 msgstr "Tamamlanmış yapılacak ögelerini temizleme işlemi bitti"
+
+#~ msgid ""
+#~ "Examination of the recipient's signing preferences yielded that you be "
+#~ "asked whether or not to sign this message.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "Alıcının imzalama tercihlerinin bir incelemesi, size bu iletinin "
+#~ "imzalanıp imzalanmaması gerektiğinin sorulmasını gerektiriyor.\n"
+#~ "Bu ileti imzalansın mı?"
+
+#~ msgid "Sign Message?"
+#~ msgstr "İleti İmzalansın mı?"
+
+#~ msgctxt "to sign"
+#~ msgid "&Sign"
+#~ msgstr "İ&mzala"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Sign"
+#~ msgstr "İm&zalama"
+
+#~ msgid ""
+#~ "There are conflicting signing preferences for these recipients.\n"
+#~ "Sign this message?"
+#~ msgstr ""
+#~ "Bu alıcılar için çakışan imzalama tercihleri var.\n"
+#~ "Bu ileti imzalansın mı?"
+
+#~ msgid ""
+#~ "You have requested to sign this message, but no valid signing keys have "
+#~ "been configured for this identity."
+#~ msgstr ""
+#~ "Bu iletinin imzalanmasını istediniz; ancak bu kimlik için geçerli bir "
+#~ "imzalama anahtarı yapılandırılmamış."
+
+#~ msgctxt "@title:window"
+#~ msgid "Send Unsigned?"
+#~ msgstr "İmzalanmamış Olarak Gönder?"
+
+#~ msgid ""
+#~ "Some parts of this message will not be signed.\n"
+#~ "Sending only partially signed messages might violate site policy.\n"
+#~ "Sign all parts instead?"
+#~ msgstr ""
+#~ "Bu iletinin bazı kısımları imzalanmayacak.\n"
+#~ "Yalnızca bir kısmı imzalanmış iletileri göndermek site politikasına karşı "
+#~ "olabilir.\n"
+#~ "Bunun yerine tüm kısımlar imzalansın mı?"
+
+#~ msgid ""
+#~ "This message will not be signed.\n"
+#~ "Sending unsigned message might violate site policy.\n"
+#~ "Sign message instead?"
+#~ msgstr ""
+#~ "Bu ileti imzalanmayacak.\n"
+#~ "İmzalanmamış iletiler göndermek site politikasına karşı olabilir.\n"
+#~ "Bunun yerine ileti imzalansın mı?"
+
+#~ msgid "&Sign All Parts"
+#~ msgstr "&Tüm Kısımları İmzala"
+
+#~ msgid "&Sign"
+#~ msgstr "İ&mzala"
+
+#~ msgctxt "@title:window"
+#~ msgid "Unsigned-Message Warning"
+#~ msgstr "İmzalanmamış İleti Uyarısı"
+
+#~ msgctxt "@action:button"
+#~ msgid "Send &As Is"
+#~ msgstr "Olduğu &Gibi Gönder"
+
+#~ msgid ""
+#~ "Valid trusted encryption keys were found for all recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Tüm alıcılar için geçerli şifreleme anahtarları bulundu.\n"
+#~ "Bu ileti şifrelensin mi?"
+
+#~ msgid ""
+#~ "Examination of the recipient's encryption preferences yielded that you be "
+#~ "asked whether or not to encrypt this message.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Alıcının şifreleme tercihlerinin bir incelemesi, size bu iletinin "
+#~ "şifrelenip şifrelenmemesi gerektiğinin sorulmasını gerektiriyor.\n"
+#~ "Bu ileti şifrelensin mı?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Encrypt Message?"
+#~ msgstr "İletiyi Şifrele?"
+
+#~ msgid "Sign && &Encrypt"
+#~ msgstr "İmzala ve Ş&ifrele"
+
+#~ msgid "&Encrypt"
+#~ msgstr "Ş&ifrele"
+
+#~ msgid "&Sign Only"
+#~ msgstr "Yalnızca İ&mzala"
+
+#~ msgid "&Send As-Is"
+#~ msgstr "Olduğu &Gibi Gönder"
+
+#~ msgid ""
+#~ "There are conflicting encryption preferences for these recipients.\n"
+#~ "Encrypt this message?"
+#~ msgstr ""
+#~ "Bu alıcılar için çakışan şifreleme tercihleri var.\n"
+#~ "Bu ileti şifrelensin mı?"
+
+#~ msgid "Encrypt Message?"
+#~ msgstr "İleti Şifrelensin mi?"
+
+#~ msgctxt "@action:button"
+#~ msgid "&Encrypt"
+#~ msgstr "Ş&ifrele"
+
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Encrypt"
+#~ msgstr "Ş&ifreleme"
+
+#~ msgid ""
+#~ "You have requested to encrypt this message, and to encrypt a copy to "
+#~ "yourself, but no valid trusted encryption keys have been configured for "
+#~ "this identity."
+#~ msgstr ""
+#~ "Bu iletinin şifrelenmesini ve kendinize şifreli bir kopyanın "
+#~ "bırakılmasını istediniz; ancak bu kimlik için geçerli güvenilir bir "
+#~ "şifreleme anahtarı yapılandırılmamış."
+
+#~ msgid "Send Unencrypted?"
+#~ msgstr "Şifrelenmemiş Olarak Gönderilsin mi?"
+
+#~ msgid ""
+#~ "Some parts of this message will not be encrypted.\n"
+#~ "Sending only partially encrypted messages might violate site policy and/"
+#~ "or leak sensitive information.\n"
+#~ "Encrypt all parts instead?"
+#~ msgstr ""
+#~ "Bu iletinin bazı kısımları şifrelenmeyecek.\n"
+#~ "Yalnızca bir kısmı şifrelenmiş iletileri göndermek site politikasına "
+#~ "karşı olabilir ve/veya hassas bilgiler sızdırabilir.\n"
+#~ "Bunun yerine tüm kısımlar şifrelensin mı?"
+
+#~ msgid ""
+#~ "This message will not be encrypted.\n"
+#~ "Sending unencrypted messages might violate site policy and/or leak "
+#~ "sensitive information.\n"
+#~ "Encrypt messages instead?"
+#~ msgstr ""
+#~ "Bu ileti şifrelenmeyecek.\n"
+#~ "Şifrelenmemiş iletiler göndermek site politikasına karşı olabilir ve/veya "
+#~ "hassas bilgiler sızdırabilir.\n"
+#~ "Bunun yerine ileti şifrelensin mı?"
+
+#~ msgid "&Encrypt All Parts"
+#~ msgstr "Tüm Kısımları Ş&ifrele"
+
+#~ msgid "Unencrypted Message Warning"
+#~ msgstr "Şifrelenmemiş İleti Uyarısı"
 
 #~ msgid "Error message: %1"
 #~ msgstr "Hata iletisi: %1"

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libakonadi-calendar5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"POT-Creation-Date: 2026-12-09 01:07+0000\n"
 "PO-Revision-Date: 2017-12-17 18:01+0100\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -749,7 +749,7 @@ msgid "Do Not Send"
 msgstr "Ne šalji"
 
 #: itiphandler_p.cpp:61 itiphandler_p.cpp:63 itiphandler_p.cpp:118
-#: itiphandlerhelper_p.cpp:507
+#: itiphandlerhelper_p.cpp:498
 #, kde-format
 msgid "Error: %1"
 msgstr "Greška: %1"
@@ -832,12 +832,12 @@ msgctxt "@title:window"
 msgid "Group Scheduling Email"
 msgstr "Poruka za grupno zakazivanje"
 
-#: itiphandlerhelper_p.cpp:145
+#: itiphandlerhelper_p.cpp:136
 #, kde-kuit-format
 msgid "<placeholder>No summary given</placeholder>"
 msgstr "<placeholder>Nema sažetka</placeholder>"
 
-#: itiphandlerhelper_p.cpp:246
+#: itiphandlerhelper_p.cpp:237
 #, kde-format
 msgid ""
 "The event \"%1\" includes other people.\n"
@@ -846,7 +846,7 @@ msgstr ""
 "Događaj „%1“ uključuje druge ljude.\n"
 "Želite li da prisutnima pošaljete pozivnicu e‑poštom?"
 
-#: itiphandlerhelper_p.cpp:251
+#: itiphandlerhelper_p.cpp:242
 #, kde-format
 msgid ""
 "The todo \"%1\" includes other people.\n"
@@ -856,14 +856,14 @@ msgstr ""
 "Želite li da prisutnima pošaljete pozivnicu e‑poštom?"
 
 # rewrite-msgid: /email/message/
-#: itiphandlerhelper_p.cpp:256
+#: itiphandlerhelper_p.cpp:247
 #, kde-format
 msgid ""
 "This incidence includes other people. Should an email be sent to the "
 "attendees?"
 msgstr "Ovaj slučaj uključuje druge ljude. Treba li prisutnima poslati poruku?"
 
-#: itiphandlerhelper_p.cpp:280
+#: itiphandlerhelper_p.cpp:271
 #, kde-format
 msgid ""
 "You are not the organizer of this event. Editing it will bring your calendar "
@@ -872,7 +872,7 @@ msgstr ""
 "Vi niste organizator ovog događaja. Ako ga uredite, vaš kalendar će se "
 "razići sa organizatorovim. Želite li zaista da ga uredite?"
 
-#: itiphandlerhelper_p.cpp:311
+#: itiphandlerhelper_p.cpp:302
 #, kde-format
 msgid ""
 "You changed the invitation \"%1\".\n"
@@ -881,20 +881,20 @@ msgstr ""
 "Izmenili ste pozivnicu „%1“.\n"
 "Želite li da prisutnima pošaljete dopunu e‑poštom?"
 
-#: itiphandlerhelper_p.cpp:319 itiphandlerhelper_p.cpp:335
-#: itiphandlerhelper_p.cpp:347
+#: itiphandlerhelper_p.cpp:310 itiphandlerhelper_p.cpp:326
+#: itiphandlerhelper_p.cpp:338
 #, fuzzy, kde-format
 #| msgid "Send Update"
 msgctxt "@action:button"
 msgid "Send Update"
 msgstr "Pošalji dopunu"
 
-#: itiphandlerhelper_p.cpp:329 itiphandlerhelper_p.cpp:407
+#: itiphandlerhelper_p.cpp:320 itiphandlerhelper_p.cpp:398
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this task?"
 msgstr "Želite li da pošaljete dopunu statusa organizatoru ovog zadatka?"
 
-#: itiphandlerhelper_p.cpp:340
+#: itiphandlerhelper_p.cpp:331
 #, kde-format
 msgid ""
 "Your status as an attendee of this event changed. Do you want to send a "
@@ -903,7 +903,7 @@ msgstr ""
 "Izmenjen je vaš status kao prisutnog u ovom događaju. Želite li da pošaljete "
 "dopunu statusa organizatoru događaja?"
 
-#: itiphandlerhelper_p.cpp:383
+#: itiphandlerhelper_p.cpp:374
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -912,7 +912,7 @@ msgstr ""
 "Uklonili ste pozivnicu „%1“.\n"
 "Želite li da prisutne obavestite e‑poštom da je događaj otkazan?"
 
-#: itiphandlerhelper_p.cpp:388
+#: itiphandlerhelper_p.cpp:379
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -921,7 +921,7 @@ msgstr ""
 "Uklonili ste pozivnicu „%1“.\n"
 "Želite li da prisutne obavestite e‑poštom da je obaveza otkazana?"
 
-#: itiphandlerhelper_p.cpp:393
+#: itiphandlerhelper_p.cpp:384
 #, kde-format
 msgid ""
 "You removed the invitation \"%1\".\n"
@@ -930,18 +930,18 @@ msgstr ""
 "Uklonili ste pozivnicu „%1“.\n"
 "Želite li da prisutne obavestite e‑poštom da je dnevnik otkazan?"
 
-#: itiphandlerhelper_p.cpp:410
+#: itiphandlerhelper_p.cpp:401
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this journal?"
 msgstr "Želite li da pošaljete dopunu statusa organizatoru ovog dnevnika?"
 
-#: itiphandlerhelper_p.cpp:415 itiphandlerhelper_p.cpp:436
+#: itiphandlerhelper_p.cpp:406 itiphandlerhelper_p.cpp:427
 #, kde-format
 msgctxt "@action:button dialog positive answer"
 msgid "Send Update"
 msgstr "Pošalji dopunu"
 
-#: itiphandlerhelper_p.cpp:430
+#: itiphandlerhelper_p.cpp:421
 #, kde-format
 msgid ""
 "You had previously accepted an invitation to this event. Do you want to send "
@@ -950,18 +950,18 @@ msgstr ""
 "Ranije ste prihvatili pozivnicu za ovaj događaj. Želite li da pošaljete "
 "dopunski odgovor organizatoru kojim odbijate pozivnicu?"
 
-#: itiphandlerhelper_p.cpp:475 mailscheduler_p.cpp:126
+#: itiphandlerhelper_p.cpp:466 mailscheduler_p.cpp:126
 #, kde-format
 msgid "Counter proposal: %1"
 msgstr "Protivpredlog: %1"
 
 # rewrite-msgid: /email/message/
-#: itiphandlerhelper_p.cpp:492
+#: itiphandlerhelper_p.cpp:483
 #, kde-format
 msgid "Sending group scheduling email failed."
 msgstr "Slanje poruke za grupno zakazivanje nije prošlo."
 
-#: itiphandlerhelper_p.cpp:500
+#: itiphandlerhelper_p.cpp:491
 #, kde-format
 msgctxt "@action:button dialog positive answer to abort question"
 msgid "Abort Update"
@@ -1137,255 +1137,92 @@ msgid ""
 "%1\n"
 msgstr ""
 
-#: mailclient_p.cpp:380 mailclient_p.cpp:418
+#: mailclient_p.cpp:133 mailclient_p.cpp:171
 #, kde-format
 msgid "There are no attendees to e-mail"
 msgstr "Nema prisutnih kojim treba pisati."
 
-#: mailclient_p.cpp:426
+#: mailclient_p.cpp:179
 #, kde-format
 msgid "Free Busy Object"
 msgstr "Objekat slobodno-zauzeto"
 
-#: mailclient_p.cpp:460 mailclient_p.cpp:491
+#: mailclient_p.cpp:213 mailclient_p.cpp:244
 #, kde-format
 msgid "Free Busy Message"
 msgstr "Poruka slobodno-zauzeto"
 
-#: mailclient_p.cpp:625
+#: mailclient_p.cpp:260
 #, kde-format
 msgid "Error while creating transport"
 msgstr "Greška pri stvaranju transporta."
 
-#: mailclient_p.cpp:643
+#: mailclient_p.cpp:278
 #, kde-format
 msgid "Error fetching transport. Unable to send invitations"
 msgstr "Greška pri dobavljanju transporta. Ne mogu da šaljem pozivnice."
 
-#: mailclient_p.cpp:666
+#: mailclient_p.cpp:290
 #, kde-format
-msgid "Error queuing message in outbox: %1"
-msgstr "Greška pri stavljanju poruke u red odlaznog: %1"
-
-#: mailclient_p.cpp:698
-#, kde-format
-msgid ""
-"Examination of the recipient's signing preferences yielded that you be asked "
-"whether or not to sign this message.\n"
-"Sign this message?"
+msgid "This invitation will not be signed."
 msgstr ""
 
-# >! @action:button
-#: mailclient_p.cpp:703 mailclient_p.cpp:729
-#, fuzzy, kde-format
-#| msgctxt "@option"
-#| msgid "Send Messages"
-msgid "Sign Message?"
-msgstr "Pošalji poruke"
-
-#: mailclient_p.cpp:704 mailclient_p.cpp:730
+#: mailclient_p.cpp:291
 #, kde-format
-msgctxt "to sign"
-msgid "&Sign"
-msgstr ""
-
-#: mailclient_p.cpp:705 mailclient_p.cpp:731
-#, fuzzy, kde-format
-#| msgctxt "@action:button dialog negative answer"
-#| msgid "Do Not Send"
-msgctxt "@action:button"
-msgid "Do &Not Sign"
-msgstr "Ne šalji"
-
-#: mailclient_p.cpp:725
-#, kde-format
-msgid ""
-"There are conflicting signing preferences for these recipients.\n"
-"Sign this message?"
-msgstr ""
-
-#: mailclient_p.cpp:750
-#, kde-format
-msgid ""
-"You have requested to sign this message, but no valid signing keys have been "
-"configured for this identity."
-msgstr ""
-
-#: mailclient_p.cpp:753
-#, fuzzy, kde-format
-#| msgid "Send Update"
 msgctxt "@title:window"
-msgid "Send Unsigned?"
-msgstr "Pošalji dopunu"
+msgid "Unsigned Invitation"
+msgstr ""
 
-#: mailclient_p.cpp:753
+#: mailclient_p.cpp:292
 #, fuzzy, kde-format
 #| msgid "Send Update"
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "Pošalji dopunu"
 
-#: mailclient_p.cpp:767
+#: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
-msgid ""
-"Some parts of this message will not be signed.\n"
-"Sending only partially signed messages might violate site policy.\n"
-"Sign all parts instead?"
+msgid "Sending the invitation was canceled."
 msgstr ""
 
-#: mailclient_p.cpp:771
+#: mailclient_p.cpp:299
 #, kde-format
-msgid ""
-"This message will not be signed.\n"
-"Sending unsigned message might violate site policy.\n"
-"Sign message instead?"
+msgid "This invitation will not be encrypted."
 msgstr ""
 
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign All Parts"
-msgstr ""
-
-#: mailclient_p.cpp:774
-#, kde-format
-msgid "&Sign"
-msgstr ""
-
-#: mailclient_p.cpp:776
+#: mailclient_p.cpp:300
 #, kde-format
 msgctxt "@title:window"
-msgid "Unsigned-Message Warning"
+msgid "Unencrypted Invitation"
 msgstr ""
 
-#: mailclient_p.cpp:778
-#, kde-format
-msgctxt "@action:button"
-msgid "Send &As Is"
-msgstr ""
-
-#: mailclient_p.cpp:831
-#, kde-format
-msgid ""
-"Valid trusted encryption keys were found for all recipients.\n"
-"Encrypt this message?"
-msgstr ""
-
-#: mailclient_p.cpp:834
-#, kde-format
-msgid ""
-"Examination of the recipient's encryption preferences yielded that you be "
-"asked whether or not to encrypt this message.\n"
-"Encrypt this message?"
-msgstr ""
-
-# >! @action:button
-#: mailclient_p.cpp:839
-#, fuzzy, kde-format
-#| msgctxt "@option"
-#| msgid "Send Messages"
-msgctxt "@title:window"
-msgid "Encrypt Message?"
-msgstr "Pošalji poruke"
-
-#: mailclient_p.cpp:840
-#, kde-format
-msgid "Sign && &Encrypt"
-msgstr ""
-
-#: mailclient_p.cpp:840 mailclient_p.cpp:913
-#, kde-format
-msgid "&Encrypt"
-msgstr ""
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Sign Only"
-msgstr ""
-
-#: mailclient_p.cpp:841 mailclient_p.cpp:917
-#, kde-format
-msgid "&Send As-Is"
-msgstr ""
-
-#: mailclient_p.cpp:861
-#, kde-format
-msgid ""
-"There are conflicting encryption preferences for these recipients.\n"
-"Encrypt this message?"
-msgstr ""
-
-# >! @action:button
-#: mailclient_p.cpp:865
-#, fuzzy, kde-format
-#| msgctxt "@option"
-#| msgid "Send Messages"
-msgid "Encrypt Message?"
-msgstr "Pošalji poruke"
-
-#: mailclient_p.cpp:866
-#, fuzzy, kde-format
-#| msgctxt "@action:button dialog negative answer"
-#| msgid "Do Not Send"
-msgctxt "@action:button"
-msgid "&Encrypt"
-msgstr "Ne šalji"
-
-#: mailclient_p.cpp:867
-#, fuzzy, kde-format
-#| msgctxt "@action:button dialog negative answer"
-#| msgid "Do Not Send"
-msgctxt "@action:button"
-msgid "Do &Not Encrypt"
-msgstr "Ne šalji"
-
-#: mailclient_p.cpp:886
-#, kde-format
-msgid ""
-"You have requested to encrypt this message, and to encrypt a copy to "
-"yourself, but no valid trusted encryption keys have been configured for this "
-"identity."
-msgstr ""
-
-#: mailclient_p.cpp:890
-#, fuzzy, kde-format
-#| msgid "Send Update"
-msgid "Send Unencrypted?"
-msgstr "Pošalji dopunu"
-
-#: mailclient_p.cpp:890
+#: mailclient_p.cpp:301
 #, fuzzy, kde-format
 #| msgid "Send Update"
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "Pošalji dopunu"
 
-#: mailclient_p.cpp:904
+#: mailclient_p.cpp:483
 #, kde-format
-msgid ""
-"Some parts of this message will not be encrypted.\n"
-"Sending only partially encrypted messages might violate site policy and/or "
-"leak sensitive information.\n"
-"Encrypt all parts instead?"
+msgid "Could not resolve cryptographic keys for the invitation."
 msgstr ""
 
-#: mailclient_p.cpp:909
+#: mailclient_p.cpp:491
 #, kde-format
-msgid ""
-"This message will not be encrypted.\n"
-"Sending unencrypted messages might violate site policy and/or leak sensitive "
-"information.\n"
-"Encrypt messages instead?"
+msgid "No supported cryptographic protocol was selected."
 msgstr ""
 
-#: mailclient_p.cpp:913
+#: mailclient_p.cpp:506
 #, kde-format
-msgid "&Encrypt All Parts"
+msgctxt "@title:window"
+msgid "Key Expiry Warning"
 msgstr ""
 
-#: mailclient_p.cpp:915
+#: mailclient_p.cpp:622
 #, kde-format
-msgid "Unencrypted Message Warning"
-msgstr ""
+msgid "Error queuing message in outbox: %1"
+msgstr "Greška pri stavljanju poruke u red odlaznog: %1"
 
 #: mailscheduler_p.cpp:199
 #, kde-format
@@ -2399,6 +2236,60 @@ msgstr ""
 #, kde-format
 msgid "Purging completed to-dos"
 msgstr "Pročišćavam dovršene obaveze"
+
+# >! @action:button
+#, fuzzy
+#~| msgctxt "@option"
+#~| msgid "Send Messages"
+#~ msgid "Sign Message?"
+#~ msgstr "Pošalji poruke"
+
+#, fuzzy
+#~| msgctxt "@action:button dialog negative answer"
+#~| msgid "Do Not Send"
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Sign"
+#~ msgstr "Ne šalji"
+
+#, fuzzy
+#~| msgid "Send Update"
+#~ msgctxt "@title:window"
+#~ msgid "Send Unsigned?"
+#~ msgstr "Pošalji dopunu"
+
+# >! @action:button
+#, fuzzy
+#~| msgctxt "@option"
+#~| msgid "Send Messages"
+#~ msgctxt "@title:window"
+#~ msgid "Encrypt Message?"
+#~ msgstr "Pošalji poruke"
+
+# >! @action:button
+#, fuzzy
+#~| msgctxt "@option"
+#~| msgid "Send Messages"
+#~ msgid "Encrypt Message?"
+#~ msgstr "Pošalji poruke"
+
+#, fuzzy
+#~| msgctxt "@action:button dialog negative answer"
+#~| msgid "Do Not Send"
+#~ msgctxt "@action:button"
+#~ msgid "&Encrypt"
+#~ msgstr "Ne šalji"
+
+#, fuzzy
+#~| msgctxt "@action:button dialog negative answer"
+#~| msgid "Do Not Send"
+#~ msgctxt "@action:button"
+#~ msgid "Do &Not Encrypt"
+#~ msgstr "Ne šalji"
+
+#, fuzzy
+#~| msgid "Send Update"
+#~ msgid "Send Unencrypted?"
+#~ msgstr "Pošalji dopunu"
 
 #~ msgid "Error message: %1"
 #~ msgstr "Poruka greške: %1"
