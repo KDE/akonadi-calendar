@@ -144,7 +144,6 @@ target_link_libraries(
     PRIVATE
         KF6::Codecs
         KF6::KIOCore
-        KF6::JobWidgets
         KF6::XmlGui
         KPim6::AkonadiContactCore
         KPim6::AkonadiContactWidgets

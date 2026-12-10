@@ -46,7 +46,6 @@ if(AKONADI_ICAL_RESOURCE)
     target_link_libraries(
         mailclienttest
         PRIVATE
-            Qt::DBus
             Qt::Test
             KPim6::AkonadiCalendar
             KF6::Mime
