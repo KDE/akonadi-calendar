@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: akonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 01:07+0000\n"
-"PO-Revision-Date: 2026-08-13 10:13+0200\n"
+"PO-Revision-Date: 2026-12-09 16:05+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: calendarbase.cpp:310
 #, kde-format
@@ -1108,15 +1108,13 @@ msgstr "Грешка при извличането на транспорта. Н
 #: mailclient_p.cpp:290
 #, kde-format
 msgid "This invitation will not be signed."
-msgstr ""
+msgstr "Тази покана няма да бъде подписана."
 
 #: mailclient_p.cpp:291
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unsigned Invitation"
-msgstr "Отхвърлени покани"
+msgstr "Неподписана покана"
 
 #: mailclient_p.cpp:292
 #, kde-format
@@ -1127,20 +1125,18 @@ msgstr "Изпращане &неподписано"
 #: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
 msgid "Sending the invitation was canceled."
-msgstr ""
+msgstr "Изпращането на поканата беше отменено."
 
 #: mailclient_p.cpp:299
 #, kde-format
 msgid "This invitation will not be encrypted."
-msgstr ""
+msgstr "Тази покана няма да бъде шифрирана."
 
 #: mailclient_p.cpp:300
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Invitation"
-msgstr "Отхвърлени покани"
+msgstr "Нешифрирана покана"
 
 #: mailclient_p.cpp:301
 #, kde-format
@@ -1151,18 +1147,18 @@ msgstr "Изпращане &нешифровано"
 #: mailclient_p.cpp:483
 #, kde-format
 msgid "Could not resolve cryptographic keys for the invitation."
-msgstr ""
+msgstr "Не можаха да бъдат намерени криптографски ключове за поканата."
 
 #: mailclient_p.cpp:491
 #, kde-format
 msgid "No supported cryptographic protocol was selected."
-msgstr ""
+msgstr "Не е избран поддържан протокол за шифриране"
 
 #: mailclient_p.cpp:506
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Expiry Warning"
-msgstr ""
+msgstr "Предупреждение за изтичане на валидност на ключ"
 
 #: mailclient_p.cpp:622
 #, kde-format

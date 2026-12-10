@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: akonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 01:07+0000\n"
-"PO-Revision-Date: 2026-08-09 04:54+0200\n"
+"PO-Revision-Date: 2026-12-09 06:08+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: calendarbase.cpp:310
 #, kde-format
@@ -1097,15 +1097,13 @@ msgstr "ტრანსპორტის გამოთხოვის შე�
 #: mailclient_p.cpp:290
 #, kde-format
 msgid "This invitation will not be signed."
-msgstr ""
+msgstr "ეს მოსაწვევი ხელმოწერილი არ იქნება."
 
 #: mailclient_p.cpp:291
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unsigned Invitation"
-msgstr "უარყოფილი მოსაწვევები"
+msgstr "ხელმოუწერელი მოსაწვევი"
 
 #: mailclient_p.cpp:292
 #, kde-format
@@ -1116,20 +1114,18 @@ msgstr "&ხელმოწერის გარეშე გაგზავნ
 #: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
 msgid "Sending the invitation was canceled."
-msgstr ""
+msgstr "მოწვევის გაგზავნა გაუქმდა."
 
 #: mailclient_p.cpp:299
 #, kde-format
 msgid "This invitation will not be encrypted."
-msgstr ""
+msgstr "ეს მოსაწვევი დაშიფრული არ იქნება."
 
 #: mailclient_p.cpp:300
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Invitation"
-msgstr "უარყოფილი მოსაწვევები"
+msgstr "დაუშიფრავი მოსაწვევი"
 
 #: mailclient_p.cpp:301
 #, kde-format
@@ -1140,18 +1136,18 @@ msgstr "&დაუშიფრავად გაგზავნა"
 #: mailclient_p.cpp:483
 #, kde-format
 msgid "Could not resolve cryptographic keys for the invitation."
-msgstr ""
+msgstr "მოსაწვევისთვის კრიპტოგრაფიული გასაღებების ამოხსნა შეუძლებელია."
 
 #: mailclient_p.cpp:491
 #, kde-format
 msgid "No supported cryptographic protocol was selected."
-msgstr ""
+msgstr "არჩეული კრიპტოგრაფიის პროტოკოლი მხარდაჭერილი არაა."
 
 #: mailclient_p.cpp:506
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Expiry Warning"
-msgstr ""
+msgstr "გასაღების ვადის გასვლის გაფრთხილება"
 
 #: mailclient_p.cpp:622
 #, kde-format

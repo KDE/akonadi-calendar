@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 01:07+0000\n"
-"PO-Revision-Date: 2026-09-23 09:33+0200\n"
+"PO-Revision-Date: 2026-12-09 07:45+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -1114,15 +1114,13 @@ msgstr "Ошибка получения метода отправки. Отпр�
 #: mailclient_p.cpp:290
 #, kde-format
 msgid "This invitation will not be signed."
-msgstr ""
+msgstr "Это приглашение не будет подписано."
 
 #: mailclient_p.cpp:291
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unsigned Invitation"
-msgstr "Отклонённые приглашения"
+msgstr "Неподписанное приглашение"
 
 #: mailclient_p.cpp:292
 #, kde-format
@@ -1133,20 +1131,18 @@ msgstr "Отправить &неподписанным"
 #: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
 msgid "Sending the invitation was canceled."
-msgstr ""
+msgstr "Отправка приглашения отменена."
 
 #: mailclient_p.cpp:299
 #, kde-format
 msgid "This invitation will not be encrypted."
-msgstr ""
+msgstr "Это приглашение не будет зашифровано."
 
 #: mailclient_p.cpp:300
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Invitation"
-msgstr "Отклонённые приглашения"
+msgstr "Незашифрованное приглашение"
 
 #: mailclient_p.cpp:301
 #, kde-format
@@ -1157,18 +1153,18 @@ msgstr "Отправить &незашифрованным"
 #: mailclient_p.cpp:483
 #, kde-format
 msgid "Could not resolve cryptographic keys for the invitation."
-msgstr ""
+msgstr "Не удалось подобрать ключи шифрования для приглашения."
 
 #: mailclient_p.cpp:491
 #, kde-format
 msgid "No supported cryptographic protocol was selected."
-msgstr ""
+msgstr "Не выбран поддерживаемый криптографический протокол."
 
 #: mailclient_p.cpp:506
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Expiry Warning"
-msgstr ""
+msgstr "Предупреждение об истечении срока действия ключа"
 
 #: mailclient_p.cpp:622
 #, kde-format
