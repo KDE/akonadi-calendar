@@ -1,14 +1,14 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 # Safa Alfulaij <safa1996alfulaij@gmail.com>, 2014, 2018.
-# SPDX-FileCopyrightText: 2021, 2022, 2023, 2024, 2025, 2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+# SPDX-FileCopyrightText: 2021-2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 01:07+0000\n"
-"PO-Revision-Date: 2026-08-10 15:19+0400\n"
+"PO-Revision-Date: 2026-12-10 09:44+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #: calendarbase.cpp:310
 #, kde-format
@@ -1078,15 +1078,13 @@ msgstr "خطأ أثناء النّقل. تعذّر إرسال الدّعوات"
 #: mailclient_p.cpp:290
 #, kde-format
 msgid "This invitation will not be signed."
-msgstr ""
+msgstr "لن تُوقَّع هذه الدعوة."
 
 #: mailclient_p.cpp:291
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unsigned Invitation"
-msgstr "الدعوات المرفوضة"
+msgstr "دعوة غير موقَّعة"
 
 #: mailclient_p.cpp:292
 #, kde-format
@@ -1097,20 +1095,18 @@ msgstr "أرسلها &غير موقعة"
 #: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
 msgid "Sending the invitation was canceled."
-msgstr ""
+msgstr "أُلغي إرسال الدعوة."
 
 #: mailclient_p.cpp:299
 #, kde-format
 msgid "This invitation will not be encrypted."
-msgstr ""
+msgstr "لن تُعمَّى هذه الدعوة."
 
 #: mailclient_p.cpp:300
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Invitation"
-msgstr "الدعوات المرفوضة"
+msgstr "دعوة غير معمّاة"
 
 #: mailclient_p.cpp:301
 #, kde-format
@@ -1121,18 +1117,18 @@ msgstr "أرسلها &دون تعمية"
 #: mailclient_p.cpp:483
 #, kde-format
 msgid "Could not resolve cryptographic keys for the invitation."
-msgstr ""
+msgstr "تعذّر إيجاد مفاتيح التعمية للدعوة."
 
 #: mailclient_p.cpp:491
 #, kde-format
 msgid "No supported cryptographic protocol was selected."
-msgstr ""
+msgstr "لم يُحدَّد أي بروتوكول تعمية مدعوم."
 
 #: mailclient_p.cpp:506
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Expiry Warning"
-msgstr ""
+msgstr "تحذير انتهاء صلاحية المفتاح"
 
 #: mailclient_p.cpp:622
 #, kde-format

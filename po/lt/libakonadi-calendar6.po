@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: libakonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 01:07+0000\n"
-"PO-Revision-Date: 2026-11-04 15:25+0200\n"
+"PO-Revision-Date: 2026-12-11 01:04+0200\n"
 "Last-Translator: Liudas Ališauskas <liudas@akmc.lt>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -1105,15 +1105,13 @@ msgstr "Klaida gaunant perdavimą. Nepavyksta siųsti pakvietimus"
 #: mailclient_p.cpp:290
 #, kde-format
 msgid "This invitation will not be signed."
-msgstr ""
+msgstr "Šis pakvietimas nebus pasirašytas."
 
 #: mailclient_p.cpp:291
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unsigned Invitation"
-msgstr "Atmesti pakvietimai"
+msgstr "Nepasirašytas pakvietimas"
 
 #: mailclient_p.cpp:292
 #, kde-format
@@ -1124,20 +1122,18 @@ msgstr "Siųsti n&epasirašytą"
 #: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
 msgid "Sending the invitation was canceled."
-msgstr ""
+msgstr "Pakvietimo išsiuntimo buvo atsisakyta."
 
 #: mailclient_p.cpp:299
 #, kde-format
 msgid "This invitation will not be encrypted."
-msgstr ""
+msgstr "Šis pakvietimas nebus šifruotas."
 
 #: mailclient_p.cpp:300
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Invitation"
-msgstr "Atmesti pakvietimai"
+msgstr "Nešifruotas pakvietimas"
 
 #: mailclient_p.cpp:301
 #, kde-format
@@ -1148,18 +1144,18 @@ msgstr "Siųsti &nešifruotą"
 #: mailclient_p.cpp:483
 #, kde-format
 msgid "Could not resolve cryptographic keys for the invitation."
-msgstr ""
+msgstr "Nepavyko nustatyti pakvietimui skirtus šifravimo raktus."
 
 #: mailclient_p.cpp:491
 #, kde-format
 msgid "No supported cryptographic protocol was selected."
-msgstr ""
+msgstr "Nebuvo pasirinktas joks palaikomas šifravimo protokolas."
 
 #: mailclient_p.cpp:506
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Expiry Warning"
-msgstr ""
+msgstr "Įspėjimas apie rakto galiojimo pabaigą"
 
 #: mailclient_p.cpp:622
 #, kde-format
