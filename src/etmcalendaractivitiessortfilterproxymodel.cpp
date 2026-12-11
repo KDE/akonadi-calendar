@@ -40,12 +40,8 @@ void ETMCalendarActivitiesSortFilterProxyModel::setAccountActivities(Akonadi::Ac
 
 void ETMCalendarActivitiesSortFilterProxyModel::slotInvalidateFilter()
 {
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
     beginFilterChange();
     endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-    invalidateFilter();
-#endif
 }
 
 bool ETMCalendarActivitiesSortFilterProxyModel::filterAcceptsRow(int source_row, const QModelIndex &source_parent) const
