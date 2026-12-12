@@ -25,7 +25,7 @@ using namespace KCalendarCore;
 
 namespace
 {
-const char mySuspensedGroupName[] = "Suspended";
+constexpr auto mySuspensedGroupName = "Suspended"_L1;
 }
 
 KalendarAlarmClient::KalendarAlarmClient(QObject *parent)
@@ -125,7 +125,7 @@ void KalendarAlarmClient::deferredInit()
 void KalendarAlarmClient::restoreSuspendedFromConfig()
 {
     qCDebug(REMINDER_DAEMON_LOG) << "Restore suspended alarms from config";
-    const KConfigGroup suspendedGroup(m_config, QLatin1StringView(mySuspensedGroupName));
+    const KConfigGroup suspendedGroup(m_config, mySuspensedGroupName);
     const auto suspendedAlarms = suspendedGroup.groupList();
 
     for (const auto &s : suspendedAlarms) {
@@ -222,7 +222,7 @@ void KalendarAlarmClient::storeNotification(AlarmNotification *notification)
     const auto notificationUidUtf8 = notification->uid().toUtf8();
     const auto notificationUidData = notificationUidUtf8.constData();
 
-    KConfigGroup suspendedGroup(m_config, QLatin1StringView(mySuspensedGroupName));
+    KConfigGroup suspendedGroup(m_config, mySuspensedGroupName);
     KConfigGroup notificationGroup(&suspendedGroup, QLatin1StringView(notificationUidData));
     notificationGroup.writeEntry("UID", notificationUidData);
     notificationGroup.writeEntry("Text", notification->text());
@@ -245,7 +245,7 @@ void KalendarAlarmClient::removeNotification(AlarmNotification *notification)
     const auto notificationUidUtf8 = notification->uid().toUtf8();
     const auto notificationUidData = notificationUidUtf8.constData();
 
-    KConfigGroup suspendedGroup(m_config, QLatin1StringView(mySuspensedGroupName));
+    KConfigGroup suspendedGroup(m_config, mySuspensedGroupName);
     KConfigGroup notificationGroup(&suspendedGroup, QLatin1StringView(notificationUidData));
     notificationGroup.deleteGroup();
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
