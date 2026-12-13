@@ -1068,15 +1068,13 @@ msgstr "获取传输时出错。无法发送邀请。"
 #: mailclient_p.cpp:290
 #, kde-format
 msgid "This invitation will not be signed."
-msgstr ""
+msgstr "此邀请将不会签名。"
 
 #: mailclient_p.cpp:291
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unsigned Invitation"
-msgstr "已拒绝的邀请"
+msgstr "未签名邀请"
 
 #: mailclient_p.cpp:292
 #, kde-format
@@ -1087,20 +1085,18 @@ msgstr "不签名发送(&U)"
 #: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
 msgid "Sending the invitation was canceled."
-msgstr ""
+msgstr "发送邀请已取消。"
 
 #: mailclient_p.cpp:299
 #, kde-format
 msgid "This invitation will not be encrypted."
-msgstr ""
+msgstr "此邀请将不会被加密。"
 
 #: mailclient_p.cpp:300
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Invitation"
-msgstr "已拒绝的邀请"
+msgstr "未加密邀请"
 
 #: mailclient_p.cpp:301
 #, kde-format
@@ -1111,18 +1107,18 @@ msgstr "不加密发送(&U)"
 #: mailclient_p.cpp:483
 #, kde-format
 msgid "Could not resolve cryptographic keys for the invitation."
-msgstr ""
+msgstr "无法解析邀请的加密密钥。"
 
 #: mailclient_p.cpp:491
 #, kde-format
 msgid "No supported cryptographic protocol was selected."
-msgstr ""
+msgstr "没有选择支持的加密协议。"
 
 #: mailclient_p.cpp:506
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Expiry Warning"
-msgstr ""
+msgstr "密钥过期警告"
 
 #: mailclient_p.cpp:622
 #, kde-format
@@ -1979,156 +1975,3 @@ msgstr "描述"
 #, kde-format
 msgid "Purging completed to-dos"
 msgstr "正在删除已完成待办事项"
-
-#~ msgid ""
-#~ "Examination of the recipient's signing preferences yielded that you be "
-#~ "asked whether or not to sign this message.\n"
-#~ "Sign this message?"
-#~ msgstr ""
-#~ "根据收件人签名首选项的检查，要询问您是否签名此信件。\n"
-#~ "您要签名此信件吗？"
-
-#~ msgid "Sign Message?"
-#~ msgstr "签名信件吗？"
-
-#~ msgctxt "to sign"
-#~ msgid "&Sign"
-#~ msgstr "签名(&S)"
-
-#~ msgctxt "@action:button"
-#~ msgid "Do &Not Sign"
-#~ msgstr "不签名(&N)"
-
-#~ msgid ""
-#~ "There are conflicting signing preferences for these recipients.\n"
-#~ "Sign this message?"
-#~ msgstr ""
-#~ "这些收件人的签名首选项设置存在冲突。\n"
-#~ "要签名此信件吗？"
-
-#~ msgid ""
-#~ "You have requested to sign this message, but no valid signing keys have "
-#~ "been configured for this identity."
-#~ msgstr "此信件要求您签名，但是没有为此身份配置有效的签名密钥。"
-
-#~ msgctxt "@title:window"
-#~ msgid "Send Unsigned?"
-#~ msgstr "不签名发送？"
-
-#~ msgid ""
-#~ "Some parts of this message will not be signed.\n"
-#~ "Sending only partially signed messages might violate site policy.\n"
-#~ "Sign all parts instead?"
-#~ msgstr ""
-#~ "此信件的部分内容将不被签名。\n"
-#~ "发送仅部分签名的信件可能违反站点规定。\n"
-#~ "要改为签名全部内容吗？"
-
-#~ msgid ""
-#~ "This message will not be signed.\n"
-#~ "Sending unsigned message might violate site policy.\n"
-#~ "Sign message instead?"
-#~ msgstr ""
-#~ "此信件将不被签名。\n"
-#~ "发送未签名的信件可能违反站点规定。\n"
-#~ "要改为签名信件吗？"
-
-#~ msgid "&Sign All Parts"
-#~ msgstr "签名所有部分(&S)"
-
-#~ msgid "&Sign"
-#~ msgstr "签名(&S)"
-
-#~ msgctxt "@title:window"
-#~ msgid "Unsigned-Message Warning"
-#~ msgstr "未签名信件警告"
-
-#~ msgctxt "@action:button"
-#~ msgid "Send &As Is"
-#~ msgstr "原样发送(&A)"
-
-#~ msgid ""
-#~ "Valid trusted encryption keys were found for all recipients.\n"
-#~ "Encrypt this message?"
-#~ msgstr ""
-#~ "找到了所有收件人的有效已信任加密密钥。\n"
-#~ "要加密此信件吗？"
-
-#~ msgid ""
-#~ "Examination of the recipient's encryption preferences yielded that you be "
-#~ "asked whether or not to encrypt this message.\n"
-#~ "Encrypt this message?"
-#~ msgstr ""
-#~ "根据收件人签名首选项的检查，要询问您是否加密此信件。\n"
-#~ "您要加密此信件吗？"
-
-#~ msgctxt "@title:window"
-#~ msgid "Encrypt Message?"
-#~ msgstr "加密信件吗？"
-
-#~ msgid "Sign && &Encrypt"
-#~ msgstr "签名并加密(&E)"
-
-#~ msgid "&Encrypt"
-#~ msgstr "加密(&E)"
-
-#~ msgid "&Sign Only"
-#~ msgstr "仅签名(&S)"
-
-#~ msgid "&Send As-Is"
-#~ msgstr "原样发送(&S)"
-
-#~ msgid ""
-#~ "There are conflicting encryption preferences for these recipients.\n"
-#~ "Encrypt this message?"
-#~ msgstr ""
-#~ "这些收件人的加密首选项设置存在冲突。\n"
-#~ "要加密此信件吗？"
-
-#~ msgid "Encrypt Message?"
-#~ msgstr "加密信件吗？"
-
-#~ msgctxt "@action:button"
-#~ msgid "&Encrypt"
-#~ msgstr "加密(&E)"
-
-#~ msgctxt "@action:button"
-#~ msgid "Do &Not Encrypt"
-#~ msgstr "不加密(&N)"
-
-#~ msgid ""
-#~ "You have requested to encrypt this message, and to encrypt a copy to "
-#~ "yourself, but no valid trusted encryption keys have been configured for "
-#~ "this identity."
-#~ msgstr ""
-#~ "此信件要求您加密，并且发送一份加密后的副本给您自己，但是没有为此身份配置有"
-#~ "效的已信任加密密钥。"
-
-#~ msgid "Send Unencrypted?"
-#~ msgstr "不加密发送吗？"
-
-#~ msgid ""
-#~ "Some parts of this message will not be encrypted.\n"
-#~ "Sending only partially encrypted messages might violate site policy and/"
-#~ "or leak sensitive information.\n"
-#~ "Encrypt all parts instead?"
-#~ msgstr ""
-#~ "此信件的部分内容将不被加密。\n"
-#~ "发送仅部分加密的信件可能违反站点规定和泄露敏感信息。\n"
-#~ "要改为加密全部内容吗？"
-
-#~ msgid ""
-#~ "This message will not be encrypted.\n"
-#~ "Sending unencrypted messages might violate site policy and/or leak "
-#~ "sensitive information.\n"
-#~ "Encrypt messages instead?"
-#~ msgstr ""
-#~ "此信件将不被加密。\n"
-#~ "发送不加密的信件可能违反站点规定和泄露敏感信息。\n"
-#~ "要改为加密信件吗？"
-
-#~ msgid "&Encrypt All Parts"
-#~ msgstr "加密所有部分(&E)"
-
-#~ msgid "Unencrypted Message Warning"
-#~ msgstr "未加密信件警告"

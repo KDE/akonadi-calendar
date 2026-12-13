@@ -1097,15 +1097,13 @@ msgstr "Chyba naťahovania prenosu. Nemôžem poslať pozvánky"
 #: mailclient_p.cpp:290
 #, kde-format
 msgid "This invitation will not be signed."
-msgstr ""
+msgstr "Táto pozvánka nebude podpísaná."
 
 #: mailclient_p.cpp:291
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unsigned Invitation"
-msgstr "Odmietnuté pozvánky"
+msgstr "Nepodpísaná pozvánka"
 
 #: mailclient_p.cpp:292
 #, kde-format
@@ -1116,20 +1114,18 @@ msgstr "Poslať nepodpísané"
 #: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
 #, kde-format
 msgid "Sending the invitation was canceled."
-msgstr ""
+msgstr "Odoslanie pozvánky bolo zrušené."
 
 #: mailclient_p.cpp:299
 #, kde-format
 msgid "This invitation will not be encrypted."
-msgstr ""
+msgstr "Táto pozvánka nebude zašifrovaná."
 
 #: mailclient_p.cpp:300
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Invitation"
-msgstr "Odmietnuté pozvánky"
+msgstr "Nezašifrovaná pozvánka"
 
 #: mailclient_p.cpp:301
 #, kde-format
@@ -1140,18 +1136,18 @@ msgstr "Poslať nezašifrované"
 #: mailclient_p.cpp:483
 #, kde-format
 msgid "Could not resolve cryptographic keys for the invitation."
-msgstr ""
+msgstr "Nepodarilo sa zistiť kryptografické kľúče pre pozvánku."
 
 #: mailclient_p.cpp:491
 #, kde-format
 msgid "No supported cryptographic protocol was selected."
-msgstr ""
+msgstr "Nebol vybraný žiadny podporovaný kryptografický protokol."
 
 #: mailclient_p.cpp:506
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Expiry Warning"
-msgstr ""
+msgstr "Upozornenie na vypršanie kľúča"
 
 #: mailclient_p.cpp:622
 #, kde-format

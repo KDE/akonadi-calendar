@@ -2087,23 +2087,3 @@ msgstr ""
 #, kde-format
 msgid "Purging completed to-dos"
 msgstr "Rydder bort fullførte gjøremål"
-
-#, fuzzy
-#~ msgctxt "@action:button"
-#~ msgid "Do &Not Sign"
-#~ msgstr "Ikke send"
-
-#, fuzzy
-#~ msgctxt "@title:window"
-#~ msgid "Send Unsigned?"
-#~ msgstr "Send oppdatering"
-
-#, fuzzy
-#~ msgctxt "@title:window"
-#~ msgid "Encrypt Message?"
-#~ msgstr "Send meldinger"
-
-#, fuzzy
-#~ msgctxt "@action:button"
-#~ msgid "Do &Not Encrypt"
-#~ msgstr "Ikke send"
