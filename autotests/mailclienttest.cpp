@@ -206,6 +206,15 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
         QTest::newRow("One attendee") << incidence << identity << bccMe << attachment << transport << expectedResult << expectedTransportId << expectedFrom
                                       << toList << toCcList << toBccList << CryptoState::Plain;
         //----------------------------------------------------------------------------------------------
+        // One valid attendee, no explicit transport, identity has a transport:
+        // the identity's transport is used, not the default transport.
+        {
+            auto identWithTransport = identity;
+            identWithTransport.setTransport(QStringLiteral("12345678"));
+            QTest::newRow("Identity transport") << incidence << identWithTransport << bccMe << attachment << transport << expectedResult << 12345678
+                                                 << expectedFrom << toList << toCcList << toBccList << CryptoState::Plain;
+        }
+        //----------------------------------------------------------------------------------------------
         // One valid attendee
         attendee = KCalendarCore::Attendee(QStringLiteral("name1"), QStringLiteral("test@foo.org"));
         incidence = KCalendarCore::Incidence::Ptr(new KCalendarCore::Event());

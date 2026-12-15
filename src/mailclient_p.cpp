@@ -272,7 +272,20 @@ void MailClient::send(const KCalendarCore::IncidenceBase::Ptr &incidence,
                                  << msg.body << "\nAttachment:\n"
                                  << msg.attachment << "\nmailTransport: " << mailTransport << "\nidentity:" << identity.identityName();
 
-    const auto *transport = MailTransport::TransportManager::self()->transportByName(mailTransport);
+    // With no explicit transport, use the transport configured for the
+    // sending identity instead of falling back to the default transport.
+    QString transportName = mailTransport;
+    if (transportName.isEmpty() && !identity.transport().isEmpty()) {
+        bool ok = false;
+        const int identityTransportId = identity.transport().toInt(&ok);
+        if (ok && identityTransportId > 0) {
+            if (const auto *identityTransport = MailTransport::TransportManager::self()->transportById(identityTransportId, false)) {
+                transportName = identityTransport->name();
+            }
+        }
+    }
+
+    const auto *transport = MailTransport::TransportManager::self()->transportByName(transportName);
     if (!transport) {
         qCritical() << "Error fetching transport; mailTransport" << mailTransport << MailTransport::TransportManager::self()->defaultTransportName();
         Q_EMIT finished(ResultErrorFetchingTransport, i18n("Error fetching transport. Unable to send invitations"));
