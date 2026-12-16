@@ -13,6 +13,7 @@ set(typesystem_file ${CMAKE_CURRENT_SOURCE_DIR}/typesystem_akonadi_calendar.xml)
 
 set(dependencies
     KPim6::AkonadiCalendar
+    KPim6::AkonadiCalendarCore
     KPim6::AkonadiCore
     KPim6::AkonadiWidgets
     KF6::CalendarCore
@@ -72,6 +73,7 @@ target_link_libraries(
     ${bindings_library}
     PRIVATE
         KPim6::AkonadiCalendar
+        KPim6::AkonadiCalendarCore
         KPim6::AkonadiCore
         KPim6::AkonadiWidgets
         KF6::CalendarCore

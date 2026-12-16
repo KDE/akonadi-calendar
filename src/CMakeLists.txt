@@ -134,14 +134,14 @@ target_include_directories(
 target_link_libraries(
     KPim6AkonadiCalendar
     PUBLIC
-        KPim6::AkonadiCalendarCore
         KF6::CalendarCore
         KF6::WidgetsAddons
         KF6::I18n
-        KPim6::IdentityManagementCore
         KF6::ConfigGui
         KPim6::AkonadiWidgets
     PRIVATE
+        KPim6::AkonadiCalendarCore
+        KPim6::IdentityManagementCore
         KF6::Codecs
         KF6::KIOCore
         KF6::XmlGui
