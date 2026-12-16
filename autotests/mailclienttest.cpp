@@ -212,7 +212,7 @@ private Q_SLOTS: // NOLINT(readability-redundant-access-specifiers)
             auto identWithTransport = identity;
             identWithTransport.setTransport(QStringLiteral("12345678"));
             QTest::newRow("Identity transport") << incidence << identWithTransport << bccMe << attachment << transport << expectedResult << 12345678
-                                                 << expectedFrom << toList << toCcList << toBccList << CryptoState::Plain;
+                                                << expectedFrom << toList << toCcList << toBccList << CryptoState::Plain;
         }
         //----------------------------------------------------------------------------------------------
         // One valid attendee
