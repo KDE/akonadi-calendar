@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libakonadi-calendar6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:07+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-12-12 18:15+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -1106,67 +1106,67 @@ msgstr "Mensaje de disponibilidad"
 msgid "Error while creating transport"
 msgstr "Error en la creación del transporte"
 
-#: mailclient_p.cpp:278
+#: mailclient_p.cpp:291
 #, kde-format
 msgid "Error fetching transport. Unable to send invitations"
 msgstr "Error al recuperar transporte. No es posible enviar invitaciones"
 
-#: mailclient_p.cpp:290
+#: mailclient_p.cpp:303
 #, kde-format
 msgid "This invitation will not be signed."
 msgstr "Esta invitación no se firmará."
 
-#: mailclient_p.cpp:291
+#: mailclient_p.cpp:304
 #, kde-format
 msgctxt "@title:window"
 msgid "Unsigned Invitation"
 msgstr "Invitación no firmada"
 
-#: mailclient_p.cpp:292
+#: mailclient_p.cpp:305
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "Enviar &sin firmar"
 
-#: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
+#: mailclient_p.cpp:307 mailclient_p.cpp:316 mailclient_p.cpp:539
 #, kde-format
 msgid "Sending the invitation was canceled."
 msgstr "El envío de la invitación se ha cancelado."
 
-#: mailclient_p.cpp:299
+#: mailclient_p.cpp:312
 #, kde-format
 msgid "This invitation will not be encrypted."
 msgstr "Esta invitación no se cifrará."
 
-#: mailclient_p.cpp:300
+#: mailclient_p.cpp:313
 #, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Invitation"
 msgstr "Invitación no cifrada"
 
-#: mailclient_p.cpp:301
+#: mailclient_p.cpp:314
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "Enviar &sin cifrar"
 
-#: mailclient_p.cpp:483
+#: mailclient_p.cpp:496
 #, kde-format
 msgid "Could not resolve cryptographic keys for the invitation."
 msgstr "No se han podido resolver las claves criptográficas de la invitación."
 
-#: mailclient_p.cpp:491
+#: mailclient_p.cpp:504
 #, kde-format
 msgid "No supported cryptographic protocol was selected."
 msgstr "No se ha seleccionado ningún protocolo criptográfico compatible."
 
-#: mailclient_p.cpp:506
+#: mailclient_p.cpp:519
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Expiry Warning"
 msgstr "Advertencia de caducidad de clave"
 
-#: mailclient_p.cpp:622
+#: mailclient_p.cpp:635
 #, kde-format
 msgid "Error queuing message in outbox: %1"
 msgstr "Error al encolar mensaje en la bandeja de salida: %1"

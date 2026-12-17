@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:07+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-12-15 21:07+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -1062,67 +1062,67 @@ msgstr "行程訊息"
 msgid "Error while creating transport"
 msgstr "建立傳輸時發生錯誤"
 
-#: mailclient_p.cpp:278
+#: mailclient_p.cpp:291
 #, kde-format
 msgid "Error fetching transport. Unable to send invitations"
 msgstr "取得傳輸時發生錯誤。無法送出邀請"
 
-#: mailclient_p.cpp:290
+#: mailclient_p.cpp:303
 #, kde-format
 msgid "This invitation will not be signed."
 msgstr "這個邀請將不會被簽署。"
 
-#: mailclient_p.cpp:291
+#: mailclient_p.cpp:304
 #, kde-format
 msgctxt "@title:window"
 msgid "Unsigned Invitation"
 msgstr "未簽署的邀請"
 
-#: mailclient_p.cpp:292
+#: mailclient_p.cpp:305
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "不簽署直接傳送(&U)"
 
-#: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
+#: mailclient_p.cpp:307 mailclient_p.cpp:316 mailclient_p.cpp:539
 #, kde-format
 msgid "Sending the invitation was canceled."
 msgstr "已取消傳送邀請。"
 
-#: mailclient_p.cpp:299
+#: mailclient_p.cpp:312
 #, kde-format
 msgid "This invitation will not be encrypted."
 msgstr "這個邀請將不會被加密。"
 
-#: mailclient_p.cpp:300
+#: mailclient_p.cpp:313
 #, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Invitation"
 msgstr "未加密的邀請"
 
-#: mailclient_p.cpp:301
+#: mailclient_p.cpp:314
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "不加密直接傳送(&U)"
 
-#: mailclient_p.cpp:483
+#: mailclient_p.cpp:496
 #, kde-format
 msgid "Could not resolve cryptographic keys for the invitation."
 msgstr "無法解析邀請的金鑰。"
 
-#: mailclient_p.cpp:491
+#: mailclient_p.cpp:504
 #, kde-format
 msgid "No supported cryptographic protocol was selected."
 msgstr "未選取支援的密碼學協定。"
 
-#: mailclient_p.cpp:506
+#: mailclient_p.cpp:519
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Expiry Warning"
 msgstr "金鑰過期警告"
 
-#: mailclient_p.cpp:622
+#: mailclient_p.cpp:635
 #, kde-format
 msgid "Error queuing message in outbox: %1"
 msgstr "將信件放入寄件匣時發生錯誤：%1"

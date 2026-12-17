@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:07+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-12-10 15:27+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -1093,67 +1093,67 @@ msgstr "Vrij/bezet-bericht"
 msgid "Error while creating transport"
 msgstr "Fout bij aanmaken van transport"
 
-#: mailclient_p.cpp:278
+#: mailclient_p.cpp:291
 #, kde-format
 msgid "Error fetching transport. Unable to send invitations"
 msgstr "Fout bij ophalen van transport. Kan geen uitnodigingen verzenden"
 
-#: mailclient_p.cpp:290
+#: mailclient_p.cpp:303
 #, kde-format
 msgid "This invitation will not be signed."
 msgstr "Deze uitnodiging zal niet worden ondertekend."
 
-#: mailclient_p.cpp:291
+#: mailclient_p.cpp:304
 #, kde-format
 msgctxt "@title:window"
 msgid "Unsigned Invitation"
 msgstr "Niet-ondertekende uitnodiging"
 
-#: mailclient_p.cpp:292
+#: mailclient_p.cpp:305
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "&Niet-ondertekend verzenden"
 
-#: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
+#: mailclient_p.cpp:307 mailclient_p.cpp:316 mailclient_p.cpp:539
 #, kde-format
 msgid "Sending the invitation was canceled."
 msgstr "Sturen van de uitnodiging was geannuleerd."
 
-#: mailclient_p.cpp:299
+#: mailclient_p.cpp:312
 #, kde-format
 msgid "This invitation will not be encrypted."
 msgstr "Deze uitnodiging zal niet worden versleuteld."
 
-#: mailclient_p.cpp:300
+#: mailclient_p.cpp:313
 #, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Invitation"
 msgstr "Niet-versleutelde uitnodiging"
 
-#: mailclient_p.cpp:301
+#: mailclient_p.cpp:314
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "&Onversleuteld verzenden"
 
-#: mailclient_p.cpp:483
+#: mailclient_p.cpp:496
 #, kde-format
 msgid "Could not resolve cryptographic keys for the invitation."
 msgstr "Kon de cryptografische sleutels voor de uitnodiging niet achterhalen."
 
-#: mailclient_p.cpp:491
+#: mailclient_p.cpp:504
 #, kde-format
 msgid "No supported cryptographic protocol was selected."
 msgstr "Er is geen ondersteund cryptografisch protocol geselecteerd."
 
-#: mailclient_p.cpp:506
+#: mailclient_p.cpp:519
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Expiry Warning"
 msgstr "Waarschuwing voor het verlopen van de sleutel"
 
-#: mailclient_p.cpp:622
+#: mailclient_p.cpp:635
 #, kde-format
 msgid "Error queuing message in outbox: %1"
 msgstr "Fout bij het bericht in de wachtrij van postvak uit zetten: %1"

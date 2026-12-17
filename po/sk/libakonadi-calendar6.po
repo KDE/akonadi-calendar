@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libakonadi-calendar5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:07+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2023-10-11 18:44+0200\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
 "Language-Team: Slovak <opensuse-translation@opensuse.org>\n"
@@ -1089,67 +1089,67 @@ msgstr "Správa voľný zaneprázdnený"
 msgid "Error while creating transport"
 msgstr "Chyba počas vytvárania prenosu"
 
-#: mailclient_p.cpp:278
+#: mailclient_p.cpp:291
 #, kde-format
 msgid "Error fetching transport. Unable to send invitations"
 msgstr "Chyba naťahovania prenosu. Nemôžem poslať pozvánky"
 
-#: mailclient_p.cpp:290
+#: mailclient_p.cpp:303
 #, kde-format
 msgid "This invitation will not be signed."
 msgstr "Táto pozvánka nebude podpísaná."
 
-#: mailclient_p.cpp:291
+#: mailclient_p.cpp:304
 #, kde-format
 msgctxt "@title:window"
 msgid "Unsigned Invitation"
 msgstr "Nepodpísaná pozvánka"
 
-#: mailclient_p.cpp:292
+#: mailclient_p.cpp:305
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "Poslať nepodpísané"
 
-#: mailclient_p.cpp:294 mailclient_p.cpp:303 mailclient_p.cpp:526
+#: mailclient_p.cpp:307 mailclient_p.cpp:316 mailclient_p.cpp:539
 #, kde-format
 msgid "Sending the invitation was canceled."
 msgstr "Odoslanie pozvánky bolo zrušené."
 
-#: mailclient_p.cpp:299
+#: mailclient_p.cpp:312
 #, kde-format
 msgid "This invitation will not be encrypted."
 msgstr "Táto pozvánka nebude zašifrovaná."
 
-#: mailclient_p.cpp:300
+#: mailclient_p.cpp:313
 #, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Invitation"
 msgstr "Nezašifrovaná pozvánka"
 
-#: mailclient_p.cpp:301
+#: mailclient_p.cpp:314
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "Poslať nezašifrované"
 
-#: mailclient_p.cpp:483
+#: mailclient_p.cpp:496
 #, kde-format
 msgid "Could not resolve cryptographic keys for the invitation."
 msgstr "Nepodarilo sa zistiť kryptografické kľúče pre pozvánku."
 
-#: mailclient_p.cpp:491
+#: mailclient_p.cpp:504
 #, kde-format
 msgid "No supported cryptographic protocol was selected."
 msgstr "Nebol vybraný žiadny podporovaný kryptografický protokol."
 
-#: mailclient_p.cpp:506
+#: mailclient_p.cpp:519
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Expiry Warning"
 msgstr "Upozornenie na vypršanie kľúča"
 
-#: mailclient_p.cpp:622
+#: mailclient_p.cpp:635
 #, kde-format
 msgid "Error queuing message in outbox: %1"
 msgstr "Chyba zaraďovania správy na poslanie: %1"
