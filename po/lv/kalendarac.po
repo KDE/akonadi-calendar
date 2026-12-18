@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the akonadi-calendar package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-18 00:49+0000\n"
-"PO-Revision-Date: 2026-10-15 13:08+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -55,9 +56,9 @@ msgstr "Uzdevuma termiņš ir %1"
 msgctxt "Event starts in 5 minutes"
 msgid "%2 starts in %1 minute"
 msgid_plural "%2 starts in %1 minutes"
-msgstr[0] "%2 sākies pēc %1 minūtes"
-msgstr[1] "%2 sākies pēc %1 minūtēm"
-msgstr[2] "%2 sākies pēc %1 minūtēm"
+msgstr[0] "%2 sāksies pēc %1 minūtes"
+msgstr[1] "%2 sāksies pēc %1 minūtēm"
+msgstr[2] "%2 sāksies pēc %1 minūtēm"
 
 #: alarmnotification.cpp:74
 #, kde-format
@@ -109,7 +110,7 @@ msgstr "Atgādināt vēlāk..."
 #, kde-format
 msgctxt "dismiss a reminder notification for an event"
 msgid "Dismiss"
-msgstr "Noraidīt"
+msgstr "Aizvērt"
 
 #: alarmnotification.cpp:212
 #, kde-format
@@ -130,12 +131,12 @@ msgstr "Atgādinājumi"
 #: kalendaracmain.cpp:28
 #, kde-format
 msgid "Calendar Reminder Service"
-msgstr "Kalendāra atgādinājumu serviss"
+msgstr "Kalendāra atgādinājumu pakalpojums"
 
 #: kalendaracmain.cpp:32
 #, kde-format
 msgid "(c) KDE Community 2021-2024"
-msgstr "(c) KDE kopiena 2021—2024"
+msgstr "(c) KDE kopiena 2021–2024"
 
 #: kalendaracmain.cpp:33
 #, kde-format
@@ -165,13 +166,13 @@ msgstr "Atgādināt vēlāk"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Suspend &duration:"
-msgstr "&Apturēšanas ilgums:"
+msgstr "Atlikšanas &ilgums:"
 
 #: suspenddialog.cpp:85
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Suspend the reminders by this amount of time"
-msgstr "Apturēt paziņojumus uz šādu laiku"
+msgstr "Atlikt atgādinājumus uz šādu laiku"
 
 #: suspenddialog.cpp:87
 #, kde-format
@@ -181,39 +182,39 @@ msgid ""
 "of time units. You can choose the time units (typically minutes) in the "
 "adjacent selector."
 msgstr ""
-"Katrs atgādinājums atlasītajiem ierakstiem tiks apturēts šādu laika vienību "
-"ilgi. Laika vienības varat izvēlēties (parasti minūtes) blakus esošajā "
+"Katrs atgādinājums atlasītajiem ierakstiem tiks atlikts uz šo laika vienību "
+"skaitu. Laika vienības varat izvēlēties (parasti minūtes) blakus esošajā "
 "izvēlnē."
 
 #: suspenddialog.cpp:95
 #, kde-format
 msgctxt "@item:inlistbox suspend in terms of minutes"
 msgid "minute(s)"
-msgstr "minūte(s)"
+msgstr "minūte(-es)"
 
 #: suspenddialog.cpp:96
 #, kde-format
 msgctxt "@item:inlistbox suspend in terms of hours"
 msgid "hour(s)"
-msgstr "stunda(s)"
+msgstr "stunda(-as)"
 
 #: suspenddialog.cpp:97
 #, kde-format
 msgctxt "@item:inlistbox suspend in terms of days"
 msgid "day(s)"
-msgstr "diena(as)"
+msgstr "diena(-as)"
 
 #: suspenddialog.cpp:98
 #, kde-format
 msgctxt "@item:inlistbox suspend in terms of weeks"
 msgid "week(s)"
-msgstr "nedēļa(as)"
+msgstr "nedēļa(-as)"
 
 #: suspenddialog.cpp:99
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Suspend the reminders using this time unit"
-msgstr "Apturēt atgādinājumus, izmantojot šo laika vienību"
+msgstr "Atlikt atgādinājumus, izmantojot šo laika vienību"
 
 #: suspenddialog.cpp:101
 #, kde-format
@@ -223,8 +224,8 @@ msgid ""
 "unit. You can set the number of time units in the adjacent number entry "
 "input."
 msgstr ""
-"Katrs atgādinājums atlasītajiem ierakstiem tiks apturēts uz šādu ilgumu. "
-"Laika vienības varat norādīt blakus ciparu ievadei."
+"Katrs atgādinājums atlasītajiem ierakstiem tiks atlikts, izmantojot šo laika "
+"vienību. Laika vienību skaitu varat norādīt blakus esošajā skaitļa laukā."
 
 #: suspenddialog.cpp:114
 #, kde-format

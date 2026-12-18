@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the akonadi-calendar package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-08-18 22:44+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -27,12 +28,12 @@ msgstr ""
 #: calendarclipboard.cpp:77
 #, kde-format
 msgid "Error performing deletion."
-msgstr "Kļūda dzēšot."
+msgstr "Kļūda, dzēšot."
 
 #: calendarclipboard.cpp:82
 #, kde-format
 msgid "Error performing copy."
-msgstr "Kļūda kopējot."
+msgstr "Kļūda, kopējot."
 
 #: calendarclipboard.cpp:106
 #, kde-format
@@ -83,8 +84,8 @@ msgid ""
 "The item \"%1\" has sub-to-dos. Do you want to copy just this item or copy "
 "the to-do with all its sub-to-dos?"
 msgstr ""
-"Vienumam „%1“ ir apakšuzdvumi. Vai vēlaties kopāt tikai šo vienumu vai kopēt "
-"visus darāmos uzdevumus kopā ar apakšuzdevumiem?"
+"Vienumam „%1“ ir apakšuzdevumi. Vai vēlaties kopēt tikai šo vienumu vai "
+"kopēt šo uzdevumu ar visiem tā apakšuzdevumiem?"
 
 #: calendarclipboard.cpp:231
 #, kde-format
@@ -126,7 +127,7 @@ msgstr "Tips"
 #, kde-format
 msgctxt "@title:column todo item due date and time"
 msgid "Due Date and Time"
-msgstr "Termiņš un laiks"
+msgstr "Termiņa datums un laiks"
 
 #: calendarmodel.cpp:203
 #, kde-format
@@ -237,7 +238,7 @@ msgstr "Parole aizņemtības informācijas izgūšanai"
 #: calendarsettings.kcfg:59
 #, kde-format
 msgid "Send copy to owner when mailing events"
-msgstr "Nosūtīt kopiju īpašniekam par pasta notikumiem"
+msgstr "Nosūtīt kopiju īpašniekam, sūtot notikumus pa e-pastu"
 
 #. i18n: ectx: whatsthis, entry, group (Group Scheduling)
 #: calendarsettings.kcfg:60
@@ -246,8 +247,8 @@ msgid ""
 "Check this box to get a copy of all e-mail messages that KOrganizer sends at "
 "your request to event attendees."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai iegūtu visu e-pasta ziņojumu kopijas, kad "
-"„KOrganizer“ pēc jūsu lūguma nosaka pieprasījumu notikuma apmeklētājiem."
+"Atzīmējiet šo lauciņu, lai saņemtu visu to e-pasta vēstuļu kopijas, ko "
+"„KOrganizer“ pēc jūsu pieprasījuma sūta notikuma dalībniekiem."
 
 #. i18n: ectx: label, entry (HideDeclinedInvitations), group (Group Scheduling)
 #: calendarsettings.kcfg:64
@@ -284,13 +285,14 @@ msgstr ""
 #: calendarsettings.kcfg:79
 #, kde-format
 msgid "Send Outlook-like pseudo counter proposals"
-msgstr "Nosūtīt „Outlook“ līdzīgus pseido pretpriekšlikumus."
+msgstr "Nosūtīt „Outlook“ līdzīgus pseido pretpriekšlikumus"
 
 #. i18n: ectx: label, entry (FreeBusyCheckHostname), group (Hidden Options)
 #: calendarsettings.kcfg:83
 #, kde-format
 msgid "Check whether hostname and retrieval email address match"
-msgstr "Pārbaudiet, vai atbilst datora nosaukums un izgūšanas e-pasta adrese"
+msgstr ""
+"Pārbaudīt, vai sakrīt resursdatora nosaukums un izgūšanas e-pasta adrese"
 
 #. i18n: ectx: whatsthis, entry (FreeBusyCheckHostname), group (Hidden Options)
 #: calendarsettings.kcfg:84
@@ -301,10 +303,10 @@ msgid ""
 "example, if this option is set, then looking for the free/busy data of "
 "joe@mydomain.com on the server www.yourdomain.com will fail."
 msgstr ""
-"Šis iestatījums ļauj konfigurēt, vai aizņemtības URL domēna daļa atbilst "
-"meklētā lietotāja ID domēna daļai. Piemēram, ja šī iespēja ir ieslēgta, "
-"meklējot aizņemtības datumu lietotājam „janis@mansdomens.lv“ serverī „www."
-"tavsdomens.lv“, rādīsies kļūda."
+"Šis iestatījums ļauj konfigurēt, vai aizņemtības URL domēna daļai ir "
+"jāatbilst meklētā lietotāja ID domēna daļai. Piemēram, ja šī iespēja ir "
+"ieslēgta, meklējot aizņemtības datus lietotājam „janis@mansdomens.lv“ "
+"serverī „www.tavsdomens.lv“, rādīsies kļūda."
 
 #: calendarutils.cpp:103 calendarutils.cpp:120 calendarutils.cpp:168
 #: todomodel.cpp:484
@@ -320,7 +322,7 @@ msgstr "Uzdevumi"
 #: calendarutils.cpp:113 calendarutils.cpp:120 calendarutils.cpp:172
 #, kde-format
 msgid "Journal"
-msgstr "Žurnāli"
+msgstr "Dienasgrāmata"
 
 #: calendarutils.cpp:118 calendarutils.cpp:120 calendarutils.cpp:174
 #, kde-format
@@ -427,7 +429,6 @@ msgstr ""
 "„<link>%1</link>“. Iespējams, ka pastāv kāda problēma ar piekļuves tiesībām, "
 "vai arī norādījāt nepareizu URL adresi. Sistēma atbildēja: <nl/><emphasis>"
 "%2</emphasis>.<nl/>Pārbaudiet URL vai sazinieties ar sistēmas administratoru."
-"</p></qt>"
 
 #: freebusymanager.cpp:621
 #, kde-format
@@ -456,8 +457,8 @@ msgid ""
 "your system administrator for the exact URL and the account details."
 msgstr ""
 "Aizņemtības sarakstam nav konfigurēta URL adrese. Iestatiet to „KOrganizer“ "
-"aizņemtības lapas konfigurācijas lodziņā.<nl/>Sazinieties ar savas sistēmas "
-"administratoru, lai iegūtu precīzu URL adresi un konta informāciju."
+"konfigurācijas dialoglodziņa lapā „Aizņemtība“.<nl/>Sazinieties ar savas "
+"sistēmas administratoru, lai iegūtu precīzu URL adresi un konta informāciju."
 
 #: freebusymanager.cpp:754
 #, kde-format
@@ -469,7 +470,7 @@ msgstr "Nav aizņemtības augšupielādes URL"
 #, kde-format
 msgctxt "@info"
 msgid "The target URL <link>%1</link> provided is invalid."
-msgstr "Mērķa URL „<link>%1</link>“ nav norādīta vai nav derīga."
+msgstr "Norādītais mērķa URL „<link>%1</link>“ nav derīgs."
 
 #: freebusymanager.cpp:765
 #, kde-format
@@ -495,7 +496,7 @@ msgstr "uzdevuma izveide"
 #: history_p.cpp:87
 #, kde-format
 msgid "journal creation"
-msgstr "žurnāla izveide"
+msgstr "dienasgrāmatas izveide"
 
 #: history_p.cpp:162
 #, kde-format
@@ -510,7 +511,7 @@ msgstr "uzdevuma dzēšana"
 #: history_p.cpp:168
 #, kde-format
 msgid "journal deletion"
-msgstr "žurnāla dzēšana"
+msgstr "dienasgrāmatas dzēšana"
 
 #: history_p.cpp:257
 #, kde-format
@@ -525,7 +526,7 @@ msgstr "uzdevuma rediģēšana"
 #: history_p.cpp:263
 #, kde-format
 msgid "journal modification"
-msgstr "žurnāla rediģēšana"
+msgstr "dienasgrāmatas rediģēšana"
 
 #: icalimporter.cpp:82
 #, kde-format
@@ -535,7 +536,7 @@ msgstr "Kļūda, veidojot „ical“ resursu: %1"
 #: icalimporter.cpp:92
 #, kde-format
 msgid "Failed to obtain D-Bus interface for remote configuration."
-msgstr "Neizdevās iegūt „D-Bus“ saskarni attālinātai konfigurācijai."
+msgstr "Neizdevās iegūt „D-Bus“ saskarni attālai konfigurācijai."
 
 #: icalimporter.cpp:117
 #, kde-format
@@ -545,7 +546,7 @@ msgstr "Neizdevās lejupielādēt attālināto datni."
 #: icalimporter.cpp:140 icalimporter.cpp:161
 #, kde-format
 msgid "An import task is already in progress."
-msgstr "Jau tiek veikts svarīgs uzdevums."
+msgstr "Jau notiek importēšanas uzdevums."
 
 #: icalimporter.cpp:166
 #, kde-format
@@ -579,7 +580,7 @@ msgstr "Atlasītā datne ir tukša."
 #: icalimporter.cpp:212
 #, kde-format
 msgid "Merge ical file into existing calendar."
-msgstr "Ievietot „ical“ datni esošā kalendārā."
+msgstr "Sapludināt „ical“ datni ar esošo kalendāru."
 
 #: incidencechanger.cpp:264
 #, kde-format
@@ -623,7 +624,7 @@ msgid ""
 "Default collection is invalid or doesn't have proper ACLs and "
 "DestinationPolicyNeverAsk was used"
 msgstr ""
-"Noklusējuma kolekcija nav derīga vai tai nav pareizi ACL un "
+"Noklusējuma kolekcija nav derīga vai tai nav pareizu ACL, un tika izmantots "
 "„DestinationPolicyNeverAsk“"
 
 #: incidencechanger.cpp:1237
@@ -675,8 +676,8 @@ msgstr "Neizdevās palaist redaktoru, lai rediģētu pretpriekšlikumu"
 msgid ""
 "The item '%1' has no attendees. Therefore no groupware message will be sent."
 msgstr ""
-"Vienumam „%1“ nav apmeklētāju, tāpēc nav nosūtīts grupprogrammatūras "
-"ziņojums."
+"Vienumam „%1“ nav dalībnieku, tāpēc grupprogrammatūras ziņojums netiks "
+"nosūtīts."
 
 #: itiphandler.cpp:254
 #, kde-format
@@ -741,7 +742,7 @@ msgstr "Publiskošana"
 #: itiphandler_p.cpp:169
 #, kde-format
 msgid "Unable to publish the item '%1'"
-msgstr "Neizdodas publiskos vienumu „%1“"
+msgstr "Neizdodas publiskot vienumu „%1“"
 
 #: itiphandler_p.cpp:184
 #, kde-format
@@ -763,13 +764,13 @@ msgstr "Pārsūtīšanas kļūda"
 #: itiphandlerhelper_p.cpp:36
 #, kde-format
 msgid "Proposed new meeting time: %1 - %2"
-msgstr "Priekšlikums par jaunu tikšanā laiku: %1 — %2"
+msgstr "Priekšlikums par jaunu tikšanās laiku: %1 — %2"
 
 #: itiphandlerhelper_p.cpp:68
 #, kde-format
 msgctxt "@title:window"
 msgid "Group Scheduling Email"
-msgstr "Grupēt ieplānotās e-pasta vēstules"
+msgstr "Grupas plānošanas e-pasta vēstule"
 
 #: itiphandlerhelper_p.cpp:136
 #, kde-kuit-format
@@ -782,8 +783,8 @@ msgid ""
 "The event \"%1\" includes other people.\n"
 "Do you want to email the invitation to the attendees?"
 msgstr ""
-"Notikums „%1“ satur citus cilvēkus.\n"
-"Vai tiešām vēlaties e-pastā nosūtīt ielūgumu apmeklētājiem?"
+"Notikumā „%1“ ir iesaistīti citi cilvēki.\n"
+"Vai vēlaties nosūtīt ielūgumu dalībniekiem?"
 
 #: itiphandlerhelper_p.cpp:242
 #, kde-format
@@ -791,8 +792,8 @@ msgid ""
 "The todo \"%1\" includes other people.\n"
 "Do you want to email the invitation to the attendees?"
 msgstr ""
-"Darāmais uzdevums „%1“ satur citus cilvēkus.\n"
-"Vai tiešām vēlaties e-pastā nosūtīt ielūgumu apmeklētājiem?"
+"Uzdevumā „%1“ ir iesaistīti citi cilvēki.\n"
+"Vai vēlaties nosūtīt ielūgumu dalībniekiem?"
 
 #: itiphandlerhelper_p.cpp:247
 #, kde-format
@@ -800,7 +801,8 @@ msgid ""
 "This incidence includes other people. Should an email be sent to the "
 "attendees?"
 msgstr ""
-"Šis notikums satur citus cilvēkus. Vai apmeklētājiem nosūtīt e-pasta vēstuli?"
+"Šajā ierakstā ir iesaistīti citi cilvēki. Vai nosūtīt dalībniekiem e-pasta "
+"vēstuli?"
 
 #: itiphandlerhelper_p.cpp:271
 #, kde-format
@@ -808,8 +810,9 @@ msgid ""
 "You are not the organizer of this event. Editing it will bring your calendar "
 "out of sync with the organizer's calendar. Do you really want to edit it?"
 msgstr ""
-"Jūs neorganizējat šo notikumu. Rediģēšana novedīs pie tā, ka jūsu kalendārs "
-"nesinhronizēsies ar organizatora kalendāru. Vai tiešām vēlaties to rediģēt?"
+"Jūs neesat šī notikuma organizators. Rediģēšana novedīs pie tā, ka jūsu "
+"kalendārs nesinhronizēsies ar organizatora kalendāru. Vai tiešām vēlaties to "
+"rediģēt?"
 
 #: itiphandlerhelper_p.cpp:302
 #, kde-format
@@ -825,7 +828,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Send Update"
-msgstr "Nosūt atjauninājumu"
+msgstr "Nosūtīt atjauninājumu"
 
 #: itiphandlerhelper_p.cpp:320 itiphandlerhelper_p.cpp:398
 #, kde-format
@@ -838,8 +841,8 @@ msgid ""
 "Your status as an attendee of this event changed. Do you want to send a "
 "status update to the event organizer?"
 msgstr ""
-"Ir mainījies šīs notikuma jūsu apmeklētāja statuss. Vai vēlaties nosūtīt "
-"atjauninājumu notikuma organizētājam?"
+"Ir mainījies jūsu kā šī notikuma dalībnieka statuss. Vai vēlaties nosūtīt "
+"statusa atjauninājumu notikuma organizatoram?"
 
 #: itiphandlerhelper_p.cpp:374
 #, kde-format
@@ -866,12 +869,14 @@ msgid ""
 "Do you want to email the attendees that the journal is canceled?"
 msgstr ""
 "Jūs noņēmāt ielūgumu „%1“.\n"
-"Vai vēlaties nosūtīt e-pasta vēstuli apmeklētājiem, ka žurnāls ir atcelts?"
+"Vai vēlaties nosūtīt e-pasta vēstuli apmeklētājiem, ka dienasgrāmata ir "
+"atcelts?"
 
 #: itiphandlerhelper_p.cpp:401
 #, kde-format
 msgid "Do you want to send a status update to the organizer of this journal?"
-msgstr "Vai vēlaties žurnāla organizatoram nosūtīt statusa atjauninājumu?"
+msgstr ""
+"Vai vēlaties dienasgrāmatas organizatoram nosūtīt statusa atjauninājumu?"
 
 #: itiphandlerhelper_p.cpp:406 itiphandlerhelper_p.cpp:427
 #, kde-format
@@ -1007,7 +1012,7 @@ msgstr "Beigu laiks: %1\n"
 #: mailbodyformatter.cpp:103
 #, kde-format
 msgid "Recurs: %1\n"
-msgstr "Atkārtojošs: %1\n"
+msgstr "Atkārtojas: %1\n"
 
 #: mailbodyformatter.cpp:104
 #, kde-format
@@ -1030,7 +1035,7 @@ msgstr "Atkārtot līdz: %1\n"
 #: mailbodyformatter.cpp:120
 #, kde-format
 msgid "Repeats forever\n"
-msgstr "Atkārtojas vienmēr\n"
+msgstr "Atkārtojas bezgalīgi\n"
 
 #: mailbodyformatter.cpp:133 mailbodyformatter.cpp:157
 #, kde-format
@@ -1044,12 +1049,12 @@ msgstr ""
 #: mailbodyformatter.cpp:150
 #, kde-format
 msgid "Due Date: %1\n"
-msgstr "Beigu datums: %1\n"
+msgstr "Termiņš: %1\n"
 
 #: mailbodyformatter.cpp:152
 #, kde-format
 msgid "Due Time: %1\n"
-msgstr "Beigu laiks: %1\n"
+msgstr "Termiņa laiks: %1\n"
 
 #: mailbodyformatter.cpp:165
 #, kde-format
@@ -1067,13 +1072,13 @@ msgid ""
 "Text of the journal:\n"
 "%1\n"
 msgstr ""
-"Žurnāla teksts:\n"
+"Dienasgrāmatas teksts:\n"
 "%1\n"
 
 #: mailclient_p.cpp:133 mailclient_p.cpp:171
 #, kde-format
 msgid "There are no attendees to e-mail"
-msgstr "Šim e-pastam nav apmeklētāju"
+msgstr "Nav dalībnieku, kam sūtīt e-pastu"
 
 #: mailclient_p.cpp:179
 #, kde-format
@@ -1098,15 +1103,13 @@ msgstr "Kļūda, iegūstot transportu. Neizdodas nosūtīt ielūgumus."
 #: mailclient_p.cpp:303
 #, kde-format
 msgid "This invitation will not be signed."
-msgstr ""
+msgstr "Šis uzaicinājums netiks parakstīts."
 
 #: mailclient_p.cpp:304
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unsigned Invitation"
-msgstr "Noraidīt uzaicinājumus"
+msgstr "Neparakstīts uzaicinājums"
 
 #: mailclient_p.cpp:305
 #, kde-format
@@ -1117,20 +1120,18 @@ msgstr "No&sūtīt neparakstītu"
 #: mailclient_p.cpp:307 mailclient_p.cpp:316 mailclient_p.cpp:539
 #, kde-format
 msgid "Sending the invitation was canceled."
-msgstr ""
+msgstr "Uzaicinājuma sūtīšana tika atcelta."
 
 #: mailclient_p.cpp:312
 #, kde-format
 msgid "This invitation will not be encrypted."
-msgstr ""
+msgstr "Šis uzaicinājums netiks šifrēts."
 
 #: mailclient_p.cpp:313
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Invitation"
-msgstr "Noraidīt uzaicinājumus"
+msgstr "Nešifrēts uzaicinājums"
 
 #: mailclient_p.cpp:314
 #, kde-format
@@ -1141,23 +1142,23 @@ msgstr "Sūtīt neši&frētu"
 #: mailclient_p.cpp:496
 #, kde-format
 msgid "Could not resolve cryptographic keys for the invitation."
-msgstr ""
+msgstr "Neizdevās atrast uzaicinājumam vajadzīgās kriptogrāfiskās atslēgas."
 
 #: mailclient_p.cpp:504
 #, kde-format
 msgid "No supported cryptographic protocol was selected."
-msgstr ""
+msgstr "Nav izvēlēts neviens atbalstīts kriptogrāfijas protokols."
 
 #: mailclient_p.cpp:519
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Expiry Warning"
-msgstr ""
+msgstr "Brīdinājums par atslēgas derīguma beigām"
 
 #: mailclient_p.cpp:635
 #, kde-format
 msgid "Error queuing message in outbox: %1"
-msgstr "Kļūda, rindojot vēstules izsūtnē: %1"
+msgstr "Kļūda, ievietojot vēstuli izsūtnes rindā: %1"
 
 #: mailscheduler_p.cpp:199
 #, kde-format
@@ -1195,7 +1196,7 @@ msgstr "Atcelt saņēmēju atlasi un e-pasta vēstules sūtīšanu"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Clicking this button will cause the email operation to be terminated."
-msgstr "Spiežot uz šīs pogas, tika izbeigtas visas uzsāktās e-pasta darbības."
+msgstr "Nospiežot šo pogu, e-pasta darbība tiks pārtraukta."
 
 #: publishdialog.cpp:69
 #, kde-format
@@ -1245,7 +1246,7 @@ msgid ""
 "This is a list of all the addresses you have currently selected to receive "
 "the iCalendar invitation."
 msgstr ""
-"Šis ar adresātu saraksts, kurus atlasījāt „iCalendar“ ielūguma saņemšanai."
+"Šis ir to adresātu saraksts, kurus atlasījāt „iCalendar“ ielūguma saņemšanai."
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, mNew)
 #: publishdialog_base.ui:52
@@ -1292,7 +1293,7 @@ msgstr "&Noņemt"
 #: publishdialog_base.ui:78
 #, kde-format
 msgid "Select a recipient from your address book"
-msgstr "Atlasiet adrešu grāmatā saņēmēju"
+msgstr "Atlasīt saņēmēju no adrešu grāmatas"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, mSelectAddressee)
 #: publishdialog_base.ui:81
@@ -1394,7 +1395,7 @@ msgid ""
 "you should know.</para>"
 msgstr ""
 "<para>Pievienojāt ielūguma atjauninājumu, tomēr jūsu kalendārā nav atrasta "
-"vienuma jaunāka versija.</para><para>Tam var būt vairāki cēloņi:"
+"vienuma agrāka versija.</para><para>Tam var būt vairāki cēloņi:"
 "<list><item>organizators jūs nav iekļāvis sākotnējā ielūgumā</item><item>jūs "
 "vēl nepieņēmāt sākotnējo ielūgumu</item><item>jūs savā kalendārā izdzēsāt "
 "sākotnējo ielūgumu</item><item>jums vairs nav pieejas pie kalendāra, kas "
@@ -1425,9 +1426,9 @@ msgid ""
 "already been deleted or is not owned by you. Or it might belong to a read-"
 "only or disabled calendar."
 msgstr ""
-"Notikums vai uzdevums nav noņemams no kalendāra. Iespējams, ka tas ir jau "
-"dzēsts vai jums nepieder. Tāpat arī tas varētu būt tikai lasāms vai to "
-"varētu būt izslēdzis kalendārs."
+"Notikumu vai uzdevumu neizdevās noņemt no kalendāra. Iespējams, tas jau ir "
+"dzēsts vai jums nepieder. Tas varētu arī piederēt tikai lasāmam vai "
+"izslēgtam kalendāram."
 
 #: scheduler_p.cpp:424 scheduler_p.cpp:439 scheduler_p.cpp:575
 #: scheduler_p.cpp:581
@@ -1502,7 +1503,7 @@ msgstr "Nesūtīt"
 #: scheduler_p.cpp:565
 #, kde-format
 msgid "No incidence for scheduling."
-msgstr "Nav notikuma plānošanai"
+msgstr "Nav notikuma plānošanai."
 
 #: scheduler_p.cpp:588
 #, kde-format
@@ -1518,13 +1519,13 @@ msgstr "Kļūda, saglabājot aizņemtības objektu"
 #, kde-format
 msgctxt "A collection of all declined invidations."
 msgid "Declined Invitations"
-msgstr "Noraidīt uzaicinājumus"
+msgstr "Noraidītie uzaicinājumi"
 
 #: searchcollectionhelper.cpp:187
 #, kde-format
 msgctxt "A collection of all open invidations."
 msgid "Open Invitations"
-msgstr "Atvērt uzaicinājumus"
+msgstr "Neatbildētie uzaicinājumi"
 
 #: standardcalendaractionmanager.cpp:47
 #, kde-format
@@ -1545,7 +1546,7 @@ msgstr "Jauna mape"
 #: standardcalendaractionmanager.cpp:54
 #, kde-format
 msgid "Could not create calendar folder: %1"
-msgstr "Neizdevās atvērt kalendāra mapi: %1"
+msgstr "Neizdevās izveidot kalendāra mapi: %1"
 
 #: standardcalendaractionmanager.cpp:58
 #, kde-format
@@ -1646,7 +1647,7 @@ msgstr "Mapes īpašības…"
 #: standardcalendaractionmanager.cpp:105
 #, kde-format
 msgid "Open a dialog to edit the properties of the selected calendar folder."
-msgstr "Atvērt lodziņu, lai rediģēt atlasītās kalendāra mapes īpašības."
+msgstr "Atvērt lodziņu, lai rediģētu atlasītās kalendāra mapes īpašības."
 
 #: standardcalendaractionmanager.cpp:108
 #, kde-format
@@ -1678,7 +1679,7 @@ msgstr[2] "Dzēst %1 notikumu"
 #: standardcalendaractionmanager.cpp:117
 #, kde-format
 msgid "Delete the selected events from the calendar."
-msgstr "Dzēst atlasīto notikumu no kalendāra."
+msgstr "Dzēst atlasītos notikumus no kalendāra."
 
 #: standardcalendaractionmanager.cpp:120
 #, kde-format
@@ -1706,7 +1707,7 @@ msgstr "Neizdevās izdzēst notikumu: %1"
 #, kde-format
 msgctxt "@title:window"
 msgid "Event Deletion Failed"
-msgstr "Notika dzēšana neizdevās"
+msgstr "Notikuma dzēšana neizdevās"
 
 #: standardcalendaractionmanager.cpp:134 standardcalendaractionmanager.cpp:313
 #, kde-format
@@ -1767,7 +1768,8 @@ msgid ""
 "deleted, along with all the events, todos and journals they contain.</p>"
 msgstr ""
 "Izdzēst atlasītos kalendārus<p>Atlasītie kalendāri tiks izdzēsti kopā ar "
-"visiem tajos esošajiem pasākumiem, darāmajiem uzdevumiem un žurnāliem.</p>"
+"visiem tajos esošajiem notikumiem, darāmajiem uzdevumiem un dienasgrāmatas "
+"ierakstiem.</p>"
 
 #: standardcalendaractionmanager.cpp:163
 #, kde-format
@@ -1807,7 +1809,7 @@ msgstr[2] "Atjaunināt %1 kalendāru"
 #: standardcalendaractionmanager.cpp:179
 #, kde-format
 msgid "Updates the content of all folders of the selected calendars."
-msgstr "Atjaunināt visu atlasīto kalendāru mapju saturu."
+msgstr "Atjaunina visu atlasīto kalendāru mapju saturu."
 
 #: standardcalendaractionmanager.cpp:182
 #, kde-format
@@ -1908,40 +1910,40 @@ msgstr "Rediģēt uzdevumu…"
 #, kde-format
 msgid "Copy Journal"
 msgid_plural "Copy %1 Journals"
-msgstr[0] "Kopēt %1 žurnālu"
-msgstr[1] "Kopēt %1 žurnālus"
-msgstr[2] "Kopēt %1 žurnālu"
+msgstr[0] "Kopēt %1 dienasgrāmatu"
+msgstr[1] "Kopēt %1 dienasgrāmatas"
+msgstr[2] "Kopēt %1 dienasgrāmatu"
 
 #: standardcalendaractionmanager.cpp:363 standardcalendaractionmanager.cpp:367
 #, kde-format
 msgid "Copy Journal To"
-msgstr "Kopēt žurnālu uz"
+msgstr "Kopēt dienasgrāmatu uz"
 
 #: standardcalendaractionmanager.cpp:370
 #, kde-format
 msgid "Delete Journal"
 msgid_plural "Delete %1 Journals"
-msgstr[0] "Izdzēst %1 žurnālu"
-msgstr[1] "Izdzēst %1 žurnālus"
-msgstr[2] "Izdzēst %1 žurnālu"
+msgstr[0] "Izdzēst %1 dienasgrāmatu"
+msgstr[1] "Izdzēst %1 dienasgrāmatas"
+msgstr[2] "Izdzēst %1 dienasgrāmatu"
 
 #: standardcalendaractionmanager.cpp:373
 #, kde-format
 msgid "Cut Journal"
 msgid_plural "Cut %1 Journals"
-msgstr[0] "Izgriezt %1 žurnālu"
-msgstr[1] "Izgriezt %1 žurnālus"
-msgstr[2] "Izgriezt %1 žurnālu"
+msgstr[0] "Izgriezt %1 dienasgrāmatu"
+msgstr[1] "Izgriezt %1 dienasgrāmatas"
+msgstr[2] "Izgriezt %1 dienasgrāmatu"
 
 #: standardcalendaractionmanager.cpp:377 standardcalendaractionmanager.cpp:381
 #, kde-format
 msgid "Move Journal To"
-msgstr "Pārvietot žurnālu uz"
+msgstr "Pārvietot dienasgrāmatu uz"
 
 #: standardcalendaractionmanager.cpp:385
 #, kde-format
 msgid "Edit Journal…"
-msgstr "Rediģēt žurnālu…"
+msgstr "Rediģēt dienasgrāmatu…"
 
 #: standardcalendaractionmanager.cpp:530
 #, kde-format
@@ -1981,7 +1983,7 @@ msgstr "Jauns žu&rnāls…"
 #: standardcalendaractionmanager.cpp:563
 #, kde-format
 msgid "Create a new Journal"
-msgstr "Izveidot jaunu žurnālu"
+msgstr "Izveidot jaunu dienasgrāmatu"
 
 #: standardcalendaractionmanager.cpp:572
 #, kde-format
@@ -2025,7 +2027,7 @@ msgstr "Kopsavilkums"
 #: todomodel.cpp:468
 #, kde-format
 msgid "Recurs"
-msgstr "Atkārtojošs"
+msgstr "Atkārtojas"
 
 #: todomodel.cpp:470
 #, kde-format
@@ -2067,7 +2069,7 @@ msgstr "Apraksts"
 #: todopurger.cpp:61
 #, kde-format
 msgid "Purging completed to-dos"
-msgstr "Noņemt pabeigtos uzdevumus"
+msgstr "Iztīra pabeigtos uzdevumus"
 
 #~ msgid ""
 #~ "Examination of the recipient's signing preferences yielded that you be "

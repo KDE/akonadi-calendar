@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: libakonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-08-10 09:14+0200\n"
+"PO-Revision-Date: 2026-12-16 21:01+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Accelerator-Marker: &\n"
 "X-Environment: kde\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Text-Markup: kde4\n"
 
 #: calendarbase.cpp:310
@@ -1147,15 +1147,13 @@ msgstr ""
 #: mailclient_p.cpp:303
 #, kde-format
 msgid "This invitation will not be signed."
-msgstr ""
+msgstr "Cette invitation ne sera pas signée."
 
 #: mailclient_p.cpp:304
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unsigned Invitation"
-msgstr "Invitations refusées"
+msgstr "Invitation non signée"
 
 #: mailclient_p.cpp:305
 #, kde-format
@@ -1166,20 +1164,18 @@ msgstr "Envoyer &non signé"
 #: mailclient_p.cpp:307 mailclient_p.cpp:316 mailclient_p.cpp:539
 #, kde-format
 msgid "Sending the invitation was canceled."
-msgstr ""
+msgstr "L'envoi de l'invitation a été annulée."
 
 #: mailclient_p.cpp:312
 #, kde-format
 msgid "This invitation will not be encrypted."
-msgstr ""
+msgstr "Cette invitation ne sera pas chiffrée."
 
 #: mailclient_p.cpp:313
-#, fuzzy, kde-format
-#| msgctxt "A collection of all declined invidations."
-#| msgid "Declined Invitations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Invitation"
-msgstr "Invitations refusées"
+msgstr "Invitations non chiffrée"
 
 #: mailclient_p.cpp:314
 #, kde-format
@@ -1190,18 +1186,18 @@ msgstr "Env&oyer de façon non chiffrée"
 #: mailclient_p.cpp:496
 #, kde-format
 msgid "Could not resolve cryptographic keys for the invitation."
-msgstr ""
+msgstr "Impossible de résoudre les clés de chiffrement de l'invitation."
 
 #: mailclient_p.cpp:504
 #, kde-format
 msgid "No supported cryptographic protocol was selected."
-msgstr ""
+msgstr "Aucun protocole de chiffrement pris en charge n'a été sélectionné."
 
 #: mailclient_p.cpp:519
 #, kde-format
 msgctxt "@title:window"
 msgid "Key Expiry Warning"
-msgstr ""
+msgstr "Avertissement d'expiration de clé"
 
 #: mailclient_p.cpp:635
 #, kde-format
