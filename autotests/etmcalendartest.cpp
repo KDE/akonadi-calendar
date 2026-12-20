@@ -394,6 +394,40 @@ void ETMCalendarTest::testSubTodos()
     waitForIt();
 }
 
+void ETMCalendarTest::testUnparentAfterParentDeleted()
+{
+    mIncidencesToAdd = 0;
+    mIncidencesToChange = 0;
+    mIncidencesToDelete = 0;
+
+    createTodo(tr("tp"), QString());
+    createTodo(tr("tp.1"), tr("tp"));
+    waitForIt();
+    QCOMPARE(mCalendar->childIncidences(tr("tp")).count(), 1);
+
+    // Deleting the parent leaves the child behind, still related to it
+    deleteIncidence(tr("tp"));
+    waitForIt();
+    QVERIFY(!mCalendar->incidence(tr("tp")));
+    QCOMPARE(mCalendar->incidence(tr("tp.1"))->relatedTo(), tr("tp"));
+
+    // Unparenting the child now must cope with the parent being gone
+    const Incidence::Ptr child(mCalendar->incidence(tr("tp.1"))->clone());
+    child->setRelatedTo(QString());
+    Item childItem = mCalendar->item(tr("tp.1"));
+    childItem.setPayload(child);
+    mIncidencesToChange++;
+    auto job = new ItemModifyJob(childItem);
+    AKVERIFYEXEC(job);
+    waitForIt();
+
+    QCOMPARE(mCalendar->incidence(tr("tp.1"))->relatedTo(), QString());
+    QVERIFY(mCalendar->childIncidences(tr("tp")).isEmpty());
+
+    deleteIncidence(tr("tp.1"));
+    waitForIt();
+}
+
 void ETMCalendarTest::testNotifyObserverBug()
 {
     // When an observer's calendarIncidenceChanged(Incidence) method got called

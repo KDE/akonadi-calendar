@@ -381,9 +381,12 @@ void CalendarBasePrivate::handleParentChanged(const KCalendarCore::Incidence::Pt
     }
 
     if (!originalParentUid.isEmpty()) {
-        // Remove this child from it's old parent:
-        Q_ASSERT(mParentUidToChildrenUid.contains(originalParentUid));
-        mParentUidToChildrenUid[originalParentUid].removeAll(newIncidence->uid());
+        // Remove this child from its old parent. The parent has no entry anymore
+        // if it was removed before this child, see internalRemove().
+        const auto oldParent = mParentUidToChildrenUid.find(originalParentUid);
+        if (oldParent != mParentUidToChildrenUid.end()) {
+            oldParent->removeAll(newIncidence->uid());
+        }
     }
 
     mUidToParent.remove(newIncidence->uid());

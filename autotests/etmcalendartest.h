@@ -33,6 +33,7 @@ private Q_SLOTS:
     void testSelectCollection();
     void testSubTodos_data();
     void testSubTodos();
+    void testUnparentAfterParentDeleted();
     void testNotifyObserverBug();
     void testUidChange();
     void testItem(); // tests item()
