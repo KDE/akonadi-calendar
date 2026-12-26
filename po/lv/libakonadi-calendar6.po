@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: akonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -285,7 +285,7 @@ msgstr ""
 #: calendarsettings.kcfg:79
 #, kde-format
 msgid "Send Outlook-like pseudo counter proposals"
-msgstr "Nosūtīt „Outlook“ līdzīgus pseido pretpriekšlikumus"
+msgstr "Nosūtīt „Outlook“ līdzīgus pseidopretpriekšlikumus"
 
 #. i18n: ectx: label, entry (FreeBusyCheckHostname), group (Hidden Options)
 #: calendarsettings.kcfg:83
@@ -1302,8 +1302,8 @@ msgid ""
 "Click this button to show another dialog where you will be able to select a "
 "recipient from your address book"
 msgstr ""
-"Spiediet uz šīs pogas, lai atvērtu jaunu lodziņu, kurā varēsiet atlasīt "
-"saņēmēju no adrešu grāmatas"
+"Spiediet uz šīs pogas, lai atvērtu jaunu dialoglodziņu, kurā varēsiet "
+"atlasīt saņēmēju no adrešu grāmatas"
 
 #. i18n: ectx: property (text), widget (QPushButton, mSelectAddressee)
 #: publishdialog_base.ui:84
@@ -1647,7 +1647,7 @@ msgstr "Mapes īpašības…"
 #: standardcalendaractionmanager.cpp:105
 #, kde-format
 msgid "Open a dialog to edit the properties of the selected calendar folder."
-msgstr "Atvērt lodziņu, lai rediģētu atlasītās kalendāra mapes īpašības."
+msgstr "Atvērt dialoglodziņu, lai rediģētu atlasītās kalendāra mapes īpašības."
 
 #: standardcalendaractionmanager.cpp:108
 #, kde-format
@@ -1733,8 +1733,8 @@ msgid ""
 "Add a new calendar<p>You will be presented with a dialog where you can "
 "select the type of the calendar that shall be added.</p>"
 msgstr ""
-"Pievienot jaunu kalendāru<p>Atvērsies lodziņš, kurā varēsiet izvēlēties "
-"jaunā kalendāra tipu.</p>"
+"Pievienot jaunu kalendāru<p>Atvērsies dialoglodziņš, kurā varēsiet "
+"izvēlēties jaunā kalendāra tipu.</p>"
 
 #: standardcalendaractionmanager.cpp:143
 #, kde-format
@@ -1796,7 +1796,7 @@ msgstr "Kalendāra īpašības…"
 #: standardcalendaractionmanager.cpp:173
 #, kde-format
 msgid "Open a dialog to edit properties of the selected calendar."
-msgstr "Atver lodziņu, kurā varat rediģēt atlasītā kalendāra īpašības."
+msgstr "Atver dialoglodziņu, kurā varat rediģēt atlasītā kalendāra īpašības."
 
 #: standardcalendaractionmanager.cpp:177
 #, kde-format
