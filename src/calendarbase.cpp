@@ -406,7 +406,10 @@ bool CalendarBasePrivate::modifyIncidence(const KCalendarCore::Incidence::Ptr &n
 {
     Q_ASSERT(newIncidence);
     const QScopedValueRollback modificationGuard(mModificationInProgress, true);
-    Akonadi::Item item_ = q->item(newIncidence->instanceIdentifier());
+    Akonadi::Item item_ = q->item(newIncidence);
+    if (!item_.isValid()) {
+        return false;
+    }
     item_.setPayload<KCalendarCore::Incidence::Ptr>(newIncidence);
     return -1 != mIncidenceChanger->d->modifyIncidence(item_, modificationPolicy);
 }
@@ -465,7 +468,17 @@ Akonadi::Item CalendarBase::item(const QString &uid) const
 
 Item CalendarBase::item(const Incidence::Ptr &incidence) const
 {
-    return incidence ? item(incidence->instanceIdentifier()) : Item();
+    if (!incidence) {
+        return {};
+    }
+    const auto candidate = item(incidence->instanceIdentifier());
+    // Another calendar may now supply the same UID.
+    bool hasId = false;
+    const auto id = incidence->customProperty("VOLATILE", "AKONADI-ID").toLongLong(&hasId);
+    if (hasId && id != candidate.id()) {
+        return {};
+    }
+    return candidate;
 }
 
 Akonadi::Item::List CalendarBase::items(Akonadi::Collection::Id id) const
@@ -492,11 +505,7 @@ Akonadi::Item::List CalendarBase::itemList(const KCalendarCore::Incidence::List 
     items.reserve(incidenceList.size());
 
     for (const KCalendarCore::Incidence::Ptr &incidence : incidenceList) {
-        if (incidence) {
-            items << item(incidence->instanceIdentifier());
-        } else {
-            items << Akonadi::Item();
-        }
+        items << item(incidence);
     }
 
     return items;
@@ -648,11 +657,16 @@ bool CalendarBase::deleteIncidence(const KCalendarCore::Incidence::Ptr &incidenc
 {
     Q_D(CalendarBase);
     Q_ASSERT(incidence);
-    if (!incidence->hasRecurrenceId() && incidence->recurs()) {
-        deleteIncidenceInstances(incidence);
+    const auto target = item(incidence);
+    if (!target.isValid()) {
+        return false;
     }
-    Akonadi::Item const item_ = item(incidence->instanceIdentifier());
-    return -1 != d->mIncidenceChanger->deleteIncidence(item_);
+    Item::List toDelete;
+    if (!incidence->hasRecurrenceId() && incidence->recurs()) {
+        toDelete = itemList(instances(incidence));
+    }
+    toDelete.append(target);
+    return -1 != d->mIncidenceChanger->deleteIncidences(toDelete);
 }
 
 bool CalendarBase::deleteIncidenceInstances(const KCalendarCore::Incidence::Ptr &incidence)
@@ -662,7 +676,36 @@ bool CalendarBase::deleteIncidenceInstances(const KCalendarCore::Incidence::Ptr 
     if (d->mRemovingFromMemory) {
         return true;
     }
-    return MemoryCalendar::deleteIncidenceInstances(incidence);
+    if (!item(incidence).isValid()) {
+        return false;
+    }
+    const auto exceptions = instances(incidence);
+    for (const auto &exception : exceptions) {
+        if (!deleteIncidence(exception)) {
+            return false;
+        }
+    }
+    return true;
+}
+
+Incidence::List CalendarBase::instances(const Incidence::Ptr &incidence) const
+{
+    const auto source = item(incidence);
+    if (!source.isValid()) {
+        return {};
+    }
+
+    // Shared invitations can have the same UID in several calendars.
+    const auto collectionId = [](const Item &item) {
+        return item.storageCollectionId() >= 0 ? item.storageCollectionId() : item.parentCollection().id();
+    };
+    const auto sourceId = collectionId(source);
+    auto exceptions = MemoryCalendar::instances(incidence);
+    exceptions.removeIf([&](const Incidence::Ptr &exception) {
+        const auto candidate = item(exception);
+        return !candidate.isValid() || collectionId(candidate) != sourceId;
+    });
+    return exceptions;
 }
 
 bool CalendarBase::modifyIncidence(const KCalendarCore::Incidence::Ptr &newIncidence)

@@ -200,6 +200,7 @@ void CalendarBaseTest::testRemoveRecurringItemFromModel()
     series->setDtStart(QDateTime::currentDateTimeUtc());
     series->recurrence()->setDaily(1);
     Item master(1);
+    master.setParentCollection(Collection(10));
     master.setMimeType(Event::eventMimeType());
     master.setPayload<Incidence::Ptr>(series);
     calendar.insert(master);
@@ -209,6 +210,7 @@ void CalendarBaseTest::testRemoveRecurringItemFromModel()
     exception->setRecurrenceId(series->dtStart().addDays(1));
     exception->setDtStart(series->dtStart().addDays(1).addSecs(3600));
     Item instance(2);
+    instance.setParentCollection(master.parentCollection());
     instance.setMimeType(Event::eventMimeType());
     instance.setPayload<Incidence::Ptr>(exception);
     calendar.insert(instance);
@@ -228,9 +230,32 @@ void CalendarBaseTest::testRemoveRecurringItemFromModel()
     QVERIFY(calendar.item(exception->instanceIdentifier()).isValid());
     QVERIFY(calendar.incidence(exception->uid(), exception->recurrenceId()));
 
+    auto otherSeries = Event::Ptr::create(*series);
+    Item otherMaster(3);
+    otherMaster.setParentCollection(Collection(11));
+    otherMaster.setMimeType(Event::eventMimeType());
+    otherMaster.setPayload<Incidence::Ptr>(otherSeries);
+    calendar.insert(otherMaster);
+    QVERIFY(!calendar.item(series).isValid());
+    QVERIFY(!calendar.CalendarBase::deleteIncidence(series));
+    QVERIFY(calendar.deleteRequests.isEmpty());
+    QCOMPARE(calendar.item(otherSeries).id(), otherMaster.id());
+    QVERIFY(calendar.instances(otherSeries).isEmpty());
+
+    auto otherException = Event::Ptr::create(*exception);
+    otherException->setRecurrenceId(series->dtStart().addDays(3));
+    Item otherInstance(4);
+    otherInstance.setParentCollection(otherMaster.parentCollection());
+    otherInstance.setMimeType(Event::eventMimeType());
+    otherInstance.setPayload<Incidence::Ptr>(otherException);
+    calendar.insert(otherInstance);
+    QCOMPARE(calendar.instances(otherSeries), Incidence::List{otherException});
+    calendar.remove(otherMaster);
+
     calendar.insert(master);
     QVERIFY(calendar.deleteIncidenceInstances(series));
     QCOMPARE(calendar.deleteRequests, Incidence::List{exception});
+    calendar.remove(otherInstance);
     calendar.remove(instance);
     calendar.remove(master);
     QVERIFY(calendar.items().isEmpty());
