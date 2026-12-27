@@ -31,6 +31,7 @@ private Q_SLOTS:
     void testItem();
     void testChildIncidences_data();
     void testChildIncidences();
+    void testRemoveRecurringItemFromModel();
     void testDelete();
     // void testDeleteAll(); This has been disabled in KCalendarCore::Calendar::deleteAll*() so no need to test
 

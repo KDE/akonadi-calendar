@@ -8,7 +8,7 @@
 
 #include "calendarbasetest.h"
 
-#include "../src/calendarbase.h"
+#include "../src/calendarbase_p.h"
 #include "../src/incidencechanger.h"
 
 #include <Akonadi/CollectionFetchJob>
@@ -164,6 +164,61 @@ void CalendarBaseTest::testChildIncidences()
     QVERIFY(compareUids(childrenUids, children));
     children = mCalendar->childIncidences(parentUid);
     QVERIFY(compareUids(childrenUids, children));
+}
+
+void CalendarBaseTest::testRemoveRecurringItemFromModel()
+{
+    class TestCalendar : public CalendarBase
+    {
+    public:
+        void insert(const Item &item)
+        {
+            d_func()->internalInsert(item);
+        }
+
+        void remove(const Item &item)
+        {
+            d_func()->internalRemove(item);
+        }
+
+        bool deleteIncidence(const Incidence::Ptr &incidence) override
+        {
+            deleteRequests.append(incidence);
+            return true;
+        }
+
+        Incidence::List deleteRequests;
+    };
+
+    TestCalendar calendar;
+    auto series = Event::Ptr::create();
+    series->setDtStart(QDateTime::currentDateTimeUtc());
+    series->recurrence()->setDaily(1);
+    Item master(1);
+    master.setMimeType(Event::eventMimeType());
+    master.setPayload<Incidence::Ptr>(series);
+    calendar.insert(master);
+
+    auto exception = Event::Ptr::create();
+    exception->setUid(series->uid());
+    exception->setRecurrenceId(series->dtStart().addDays(1));
+    exception->setDtStart(series->dtStart().addDays(1).addSecs(3600));
+    Item instance(2);
+    instance.setMimeType(Event::eventMimeType());
+    instance.setPayload<Incidence::Ptr>(exception);
+    calendar.insert(instance);
+
+    calendar.remove(master);
+    QVERIFY(calendar.deleteRequests.isEmpty());
+    QVERIFY(calendar.item(exception->instanceIdentifier()).isValid());
+    QVERIFY(calendar.incidence(exception->uid(), exception->recurrenceId()));
+
+    calendar.insert(master);
+    QVERIFY(calendar.deleteIncidenceInstances(series));
+    QCOMPARE(calendar.deleteRequests, Incidence::List{exception});
+    calendar.remove(instance);
+    calendar.remove(master);
+    QVERIFY(calendar.items().isEmpty());
 }
 
 void CalendarBaseTest::testDelete()
