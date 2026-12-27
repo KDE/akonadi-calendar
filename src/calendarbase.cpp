@@ -328,16 +328,13 @@ void CalendarBasePrivate::handleUidChange(const Akonadi::Item &oldItem, const Ak
     Incidence::Ptr oldIncidence = CalendarUtils::incidence(oldItem);
     Q_ASSERT(oldIncidence);
 
-    const QString newUid = newIncidence->uid();
     if (mItemIdByUid.contains(newIdentifier)) {
         Q_ASSERT(false);
         return;
     }
 
-    mItemIdByUid[newIdentifier] = newItem.id();
-
-    // Get the real pointer
-    oldIncidence = q->MemoryCalendar::incidence(oldIncidence->uid());
+    // An exception shares its UID with the master.
+    oldIncidence = q->MemoryCalendar::incidence(oldIncidence->uid(), oldIncidence->recurrenceId());
 
     if (!oldIncidence) {
         // How can this happen ?
@@ -352,9 +349,10 @@ void CalendarBasePrivate::handleUidChange(const Akonadi::Item &oldItem, const Ak
     }
 
     mItemIdByUid.remove(oldIncidence->instanceIdentifier());
+    mItemIdByUid[newIdentifier] = newItem.id();
     const QString oldUid = oldIncidence->uid();
 
-    if (mParentUidToChildrenUid.contains(oldUid)) {
+    if (!oldIncidence->hasRecurrenceId() && !newIncidence->hasRecurrenceId() && mParentUidToChildrenUid.contains(oldUid)) {
         Q_ASSERT(!mParentUidToChildrenUid.contains(newIdentifier));
         QStringList const children = mParentUidToChildrenUid.value(oldUid);
         mParentUidToChildrenUid.insert(newIdentifier, children);
@@ -366,9 +364,8 @@ void CalendarBasePrivate::handleUidChange(const Akonadi::Item &oldItem, const Ak
     removeFromMemory(oldIncidence);
     q->MemoryCalendar::addIncidence(newIncidence);
 
-    newIncidence->setUid(oldUid); // We set and unset just to notify observers of a change.
     q->setObserversEnabled(true);
-    newIncidence->setUid(newUid);
+    q->Calendar::notifyIncidenceChanged(newIncidence);
 }
 
 void CalendarBasePrivate::handleParentChanged(const KCalendarCore::Incidence::Ptr &newIncidence)

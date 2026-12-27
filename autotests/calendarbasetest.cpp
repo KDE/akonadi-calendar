@@ -176,6 +176,11 @@ void CalendarBaseTest::testRemoveRecurringItemFromModel()
             d_func()->internalInsert(item);
         }
 
+        void update(const Item &item)
+        {
+            d_func()->internalUpdate(item);
+        }
+
         void remove(const Item &item)
         {
             d_func()->internalRemove(item);
@@ -207,6 +212,16 @@ void CalendarBaseTest::testRemoveRecurringItemFromModel()
     instance.setMimeType(Event::eventMimeType());
     instance.setPayload<Incidence::Ptr>(exception);
     calendar.insert(instance);
+
+    const auto oldId = exception->instanceIdentifier();
+    exception = Event::Ptr::create(*exception);
+    exception->setRecurrenceId(series->dtStart().addDays(2));
+    instance.setPayload<Incidence::Ptr>(exception);
+    calendar.update(instance);
+    QVERIFY(!calendar.item(oldId).isValid());
+    QCOMPARE(calendar.item(series).id(), master.id());
+    QCOMPARE(calendar.item(exception).id(), instance.id());
+    QCOMPARE(calendar.incidence(series->uid()), Incidence::Ptr(series));
 
     calendar.remove(master);
     QVERIFY(calendar.deleteRequests.isEmpty());
