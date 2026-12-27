@@ -168,6 +168,7 @@ public:
      * \a incidence the incidence to delete
      */
     bool deleteIncidence(const KCalendarCore::Incidence::Ptr &incidence) override;
+    bool deleteIncidenceInstances(const KCalendarCore::Incidence::Ptr &incidence) override;
 
     /*!
         Call this to tell the calendar that you're adding a batch of incidences.

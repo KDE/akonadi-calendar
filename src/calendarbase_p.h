@@ -26,6 +26,7 @@ public:
     AKONADI_CALENDAR_EXPORT void internalUpdate(const Akonadi::Item &item);
     AKONADI_CALENDAR_EXPORT void internalRemove(const Akonadi::Item &item);
 
+    bool removeFromMemory(const KCalendarCore::Incidence::Ptr &incidence);
     void handleUidChange(const Akonadi::Item &oldItem, const Akonadi::Item &newItem, const QString &newIdentifier);
 
     // Checks if parent changed and adjust internal hierarchy info
@@ -58,6 +59,7 @@ public:
     bool mListensForNewItems = false; // does this model detect new item creations ?
     bool mLastCreationCancelled = false; // User pressed cancel in the collection selection dialog
     bool mModificationInProgress = false;
+    bool mRemovingFromMemory = false;
 
     // Hash with uid->parentUid. When receiving onDataChanged() we need a way
     // to obtain the original RELATED-TO. Because RELATED-TO might have been modified

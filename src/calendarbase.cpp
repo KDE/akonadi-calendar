@@ -214,6 +214,12 @@ void CalendarBasePrivate::collectionFetchResult(KJob *job)
     }
 }
 
+bool CalendarBasePrivate::removeFromMemory(const Incidence::Ptr &incidence)
+{
+    const QScopedValueRollback guard(mRemovingFromMemory, true);
+    return q->MemoryCalendar::deleteIncidence(incidence);
+}
+
 void CalendarBasePrivate::internalRemove(const Akonadi::Item &item)
 {
     Q_ASSERT(item.isValid());
@@ -246,7 +252,7 @@ void CalendarBasePrivate::internalRemove(const Akonadi::Item &item)
 
         q->Calendar::setObserversEnabled(false);
         // Must be the last one due to re-entrancy
-        const bool result = q->MemoryCalendar::deleteIncidence(incidence);
+        const bool result = removeFromMemory(incidence);
         q->Calendar::setObserversEnabled(true);
         q->Calendar::notifyIncidenceDeleted(incidence);
         if (!result) {
@@ -357,7 +363,7 @@ void CalendarBasePrivate::handleUidChange(const Akonadi::Item &oldItem, const Ak
 
     // Update internal maps of the base class, MemoryCalendar
     q->setObserversEnabled(false);
-    q->MemoryCalendar::deleteIncidence(oldIncidence);
+    removeFromMemory(oldIncidence);
     q->MemoryCalendar::addIncidence(newIncidence);
 
     newIncidence->setUid(oldUid); // We set and unset just to notify observers of a change.
@@ -650,6 +656,16 @@ bool CalendarBase::deleteIncidence(const KCalendarCore::Incidence::Ptr &incidenc
     }
     Akonadi::Item const item_ = item(incidence->instanceIdentifier());
     return -1 != d->mIncidenceChanger->deleteIncidence(item_);
+}
+
+bool CalendarBase::deleteIncidenceInstances(const KCalendarCore::Incidence::Ptr &incidence)
+{
+    Q_D(CalendarBase);
+    // Akonadi delivers a separate removal notification for each exception.
+    if (d->mRemovingFromMemory) {
+        return true;
+    }
+    return MemoryCalendar::deleteIncidenceInstances(incidence);
 }
 
 bool CalendarBase::modifyIncidence(const KCalendarCore::Incidence::Ptr &newIncidence)
