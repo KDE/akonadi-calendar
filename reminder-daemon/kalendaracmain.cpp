@@ -10,6 +10,8 @@
 #include <QApplication>
 #include <QCommandLineParser>
 
+#include <algorithm>
+
 #include "akonadi-calendar_version.h"
 
 int main(int argc, char **argv)
@@ -39,6 +41,14 @@ int main(int argc, char **argv)
                         QStringLiteral("claudio.cambra@gmail.com"),
                         QStringLiteral("https://claudiocambra.com"));
     aboutData.setProductName("Reminder Daemon/general"); // Bugzilla product/component name
+
+    // Flatpak only lets us own D-Bus names below the application ID
+    if (const auto flatpakId = qEnvironmentVariable("FLATPAK_ID"); !flatpakId.isEmpty()) {
+        auto parts = flatpakId.split(QLatin1Char('.'));
+        std::reverse(parts.begin(), parts.end());
+        aboutData.setOrganizationDomain(parts.join(QLatin1Char('.')).toUtf8());
+    }
+
     KAboutData::setApplicationData(aboutData);
 
     KCrash::initialize();
