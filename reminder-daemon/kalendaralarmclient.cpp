@@ -298,12 +298,19 @@ namespace
 
 bool shouldNotify(const KCalendarCore::Incidence::Ptr &incidence, const Akonadi::CalendarSettings *settings)
 {
-    if (settings->onlyShowRemindersForMyEvents()) {
-        const auto isMe = [](const auto &person) -> bool {
-            return KIdentityManagementCore::thatIsMe(person.email());
-        };
+    const auto isMe = [](const auto &person) -> bool {
+        return KIdentityManagementCore::thatIsMe(person.email());
+    };
+    const auto attendees = incidence->attendees();
 
-        const auto attendees = incidence->attendees();
+    const bool declined = std::any_of(attendees.cbegin(), attendees.cend(), [isMe](const KCalendarCore::Attendee &attendee) {
+        return attendee.status() == KCalendarCore::Attendee::Declined && isMe(attendee);
+    });
+    if (declined && !isMe(incidence->organizer())) {
+        return false;
+    }
+
+    if (settings->onlyShowRemindersForMyEvents()) {
         if (std::any_of(attendees.cbegin(), attendees.cend(), isMe)) {
             return true;
         }
