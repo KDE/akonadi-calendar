@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-18 00:49+0000\n"
+"POT-Creation-Date: 2026-12-29 00:59+0000\n"
 "PO-Revision-Date: 2026-10-08 08:05+0200\n"
 "Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -123,35 +123,35 @@ msgstr "Открыть URL"
 msgid "Map"
 msgstr "Карта"
 
-#: kalendaracmain.cpp:25
+#: kalendaracmain.cpp:27
 #, kde-format
 msgctxt "@title"
 msgid "Reminders"
 msgstr "Напоминания"
 
-#: kalendaracmain.cpp:28
+#: kalendaracmain.cpp:30
 #, kde-format
 msgid "Calendar Reminder Service"
 msgstr "Служба напоминаний календаря"
 
-#: kalendaracmain.cpp:32
+#: kalendaracmain.cpp:34
 #, kde-format
 msgid "(c) KDE Community 2021-2024"
 msgstr "© Сообщество KDE, 2021–2024"
 
-#: kalendaracmain.cpp:33
+#: kalendaracmain.cpp:35
 #, kde-format
 msgctxt "@info:credit"
 msgid "Carl Schwan"
 msgstr "Carl Schwan"
 
-#: kalendaracmain.cpp:34 kalendaracmain.cpp:38
+#: kalendaracmain.cpp:36 kalendaracmain.cpp:40
 #, kde-format
 msgctxt "@info:credit"
 msgid "Maintainer"
 msgstr "Сопровождающий"
 
-#: kalendaracmain.cpp:37
+#: kalendaracmain.cpp:39
 #, kde-format
 msgctxt "@info:credit"
 msgid "Clau Cambra"
