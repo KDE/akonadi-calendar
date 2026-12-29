@@ -128,7 +128,12 @@ void SearchCollectionHelper::updateSearchCollection(Akonadi::Collection col,
 
     Akonadi::SearchQuery query(Akonadi::SearchTerm::RelOr);
     const QStringList lstEmails = d->identityManager->allEmails();
+    // The search is case-sensitive, but the addresses are also indexed in lower case
+    QSet<QString> emails;
     for (const QString &email : lstEmails) {
+        emails << email << email.toLower();
+    }
+    for (const QString &email : std::as_const(emails)) {
         if (!email.isEmpty()) {
             query.addTerm(Akonadi::IncidenceSearchTerm(Akonadi::IncidenceSearchTerm::PartStatus, QString(email + QString::number(status))));
         }
