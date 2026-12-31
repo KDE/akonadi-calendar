@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libakonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 03:15+0000\n"
+"POT-Creation-Date: 2026-12-31 03:11+0000\n"
 "PO-Revision-Date: 2024-09-26 11:12+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -1770,13 +1770,13 @@ msgstr "Καμία προσωρινή μνήμη διαθεσιμότητας"
 msgid "Error saving freebusy object"
 msgstr "Σφάλμα αποθήκευσης αντικειμένου διαθεσιμότητας"
 
-#: searchcollectionhelper.cpp:179
+#: searchcollectionhelper.cpp:184
 #, kde-format
 msgctxt "A collection of all declined invidations."
 msgid "Declined Invitations"
 msgstr "Απορριφθείσες προσκλήσεις"
 
-#: searchcollectionhelper.cpp:187
+#: searchcollectionhelper.cpp:192
 #, kde-format
 msgctxt "A collection of all open invidations."
 msgid "Open Invitations"
