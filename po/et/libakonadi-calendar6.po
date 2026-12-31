@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:05+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2020-04-20 11:38+0300\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -1586,14 +1586,14 @@ msgstr "Vaba/hõivatud puhver puudub"
 msgid "Error saving freebusy object"
 msgstr "Tõrge vaba/hõivatud objekti salvestamisel"
 
-#: searchcollectionhelper.cpp:179
+#: searchcollectionhelper.cpp:184
 #, fuzzy, kde-format
 #| msgid "Send &Invitations"
 msgctxt "A collection of all declined invidations."
 msgid "Declined Invitations"
 msgstr "Saa&da kutsed"
 
-#: searchcollectionhelper.cpp:187
+#: searchcollectionhelper.cpp:192
 #, fuzzy, kde-format
 #| msgid "Send &Invitations"
 msgctxt "A collection of all open invidations."

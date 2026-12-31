@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:05+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2026-06-22 22:24+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -1538,13 +1538,13 @@ msgstr "Nincs szabad/elfoglalt gyorsítótár"
 msgid "Error saving freebusy object"
 msgstr "Hiba a szabad/elfoglalt objektum mentése közben"
 
-#: searchcollectionhelper.cpp:179
+#: searchcollectionhelper.cpp:184
 #, kde-format
 msgctxt "A collection of all declined invidations."
 msgid "Declined Invitations"
 msgstr "Elutasított meghívások"
 
-#: searchcollectionhelper.cpp:187
+#: searchcollectionhelper.cpp:192
 #, kde-format
 msgctxt "A collection of all open invidations."
 msgid "Open Invitations"

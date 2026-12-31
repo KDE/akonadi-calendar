@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libakonadi-calendar5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:05+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2026-12-09 08:25+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -1540,13 +1540,13 @@ msgstr "Немає кешу даних щодо вільного/зайнято�
 msgid "Error saving freebusy object"
 msgstr "Помилка під час спроби збереження запису щодо вільного/зайнятого часу"
 
-#: searchcollectionhelper.cpp:179
+#: searchcollectionhelper.cpp:184
 #, kde-format
 msgctxt "A collection of all declined invidations."
 msgid "Declined Invitations"
 msgstr "Відхилені запрошення"
 
-#: searchcollectionhelper.cpp:187
+#: searchcollectionhelper.cpp:192
 #, kde-format
 msgctxt "A collection of all open invidations."
 msgid "Open Invitations"

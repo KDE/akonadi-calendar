@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:05+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2024-08-01 14:30+0200\n"
 "Last-Translator: rasmus rosendahl-kaa <rasmus@rosendahl-kaa.name>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -1580,13 +1580,13 @@ msgstr "Ingen ledig/opdaget-cache"
 msgid "Error saving freebusy object"
 msgstr "Fejl under gemning af ledig/opdaget-objekt"
 
-#: searchcollectionhelper.cpp:179
+#: searchcollectionhelper.cpp:184
 #, kde-format
 msgctxt "A collection of all declined invidations."
 msgid "Declined Invitations"
 msgstr "Afviste invitationer"
 
-#: searchcollectionhelper.cpp:187
+#: searchcollectionhelper.cpp:192
 #, kde-format
 msgctxt "A collection of all open invidations."
 msgid "Open Invitations"

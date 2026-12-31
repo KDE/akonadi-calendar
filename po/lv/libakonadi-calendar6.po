@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:05+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -268,8 +268,8 @@ msgstr ""
 #, kde-format
 msgid "Only show reminders for events I organize or attend"
 msgstr ""
-"Rādīt atgādinājumus tikai par tiem notikumiem, kurus es organizēju vai "
-"apmeklēju"
+"Rādīt atgādinājumus tikai par tiem notikumiem, kurus organizēju vai kuros "
+"piedalos"
 
 #. i18n: ectx: whatsthis, entry, group (Reminders)
 #: calendarsettings.kcfg:72
@@ -279,7 +279,7 @@ msgid ""
 "of or that you are attending."
 msgstr ""
 "Atzīmējiet šo, lai saņemtu atgādinājumus tikai par notikumiem, kurus "
-"organizējat vai apmeklējat."
+"organizējat vai kuros piedalāties."
 
 #. i18n: ectx: label, entry (OutlookCompatCounterProposals), group (Hidden Options)
 #: calendarsettings.kcfg:79
@@ -541,7 +541,7 @@ msgstr "Neizdevās iegūt „D-Bus“ saskarni attālai konfigurācijai."
 #: icalimporter.cpp:117
 #, kde-format
 msgid "Could not download remote file."
-msgstr "Neizdevās lejupielādēt attālināto datni."
+msgstr "Neizdevās lejupielādēt attālo datni."
 
 #: icalimporter.cpp:140 icalimporter.cpp:161
 #, kde-format
@@ -821,7 +821,7 @@ msgid ""
 "Do you want to email the attendees an update message?"
 msgstr ""
 "Jūs izmainījāt ielūgumu „%1“.\n"
-"Vai vēlaties apmeklētājiem nosūtīt atjauninātu e-pasta vēstuli?"
+"Vai vēlaties dalībniekiem nosūtīt atjauninātu e-pasta vēstuli?"
 
 #: itiphandlerhelper_p.cpp:310 itiphandlerhelper_p.cpp:326
 #: itiphandlerhelper_p.cpp:338
@@ -851,7 +851,7 @@ msgid ""
 "Do you want to email the attendees that the event is canceled?"
 msgstr ""
 "Jūs noņēmāt ielūgumu „%1“.\n"
-"Vai vēlaties nosūtīt e-pasta vēstuli apmeklētājiem, ka notikums ir atcelts?"
+"Vai vēlaties nosūtīt e-pasta vēstuli dalībniekiem, ka notikums ir atcelts?"
 
 #: itiphandlerhelper_p.cpp:379
 #, kde-format
@@ -860,7 +860,7 @@ msgid ""
 "Do you want to email the attendees that the todo is canceled?"
 msgstr ""
 "Jūs noņēmāt ielūgumu „%1“.\n"
-"Vai vēlaties nosūtīt e-pasta vēstuli apmeklētājiem, ka uzdevums ir atcelts?"
+"Vai vēlaties nosūtīt e-pasta vēstuli dalībniekiem, ka uzdevums ir atcelts?"
 
 #: itiphandlerhelper_p.cpp:384
 #, kde-format
@@ -869,8 +869,8 @@ msgid ""
 "Do you want to email the attendees that the journal is canceled?"
 msgstr ""
 "Jūs noņēmāt ielūgumu „%1“.\n"
-"Vai vēlaties nosūtīt e-pasta vēstuli apmeklētājiem, ka dienasgrāmata ir "
-"atcelts?"
+"Vai vēlaties nosūtīt e-pasta vēstuli dalībniekiem, ka dienasgrāmata ir "
+"atcelta?"
 
 #: itiphandlerhelper_p.cpp:401
 #, kde-format
@@ -1440,37 +1440,37 @@ msgstr "Vispārīga kļūda"
 #, kde-format
 msgctxt "@info"
 msgid "%1 wants to attend %2 but was not invited."
-msgstr "%1 vēlas apmeklēt „%2“, bet netika uzaicināts."
+msgstr "%1 vēlas piedalīties notikumā „%2“, bet nav uzaicināts."
 
 #: scheduler_p.cpp:485
 #, kde-format
 msgctxt "@info"
 msgid "%1 wants to attend %2 on behalf of %3."
-msgstr "%1 vēlas apmeklēt „%2“, pārstāvot %3."
+msgstr "%1 vēlas piedalīties notikumā „%2“, pārstāvot %3."
 
 #: scheduler_p.cpp:489
 #, kde-format
 msgctxt "@title:window"
 msgid "Uninvited Attendee"
-msgstr "Neuzaicināts apmeklētājs"
+msgstr "Neuzaicināts dalībnieks"
 
 #: scheduler_p.cpp:490
 #, kde-format
 msgctxt "@option"
 msgid "Accept Attendance"
-msgstr "Pieņemt apmeklējumu"
+msgstr "Pieņemt dalību"
 
 #: scheduler_p.cpp:491
 #, kde-format
 msgctxt "@option"
 msgid "Reject Attendance"
-msgstr "Noraidīt apmeklējumu"
+msgstr "Noraidīt dalību"
 
 #: scheduler_p.cpp:494
 #, kde-format
 msgctxt "@info"
 msgid "The organizer rejected your attendance at this meeting."
-msgstr "Organizators noraidīja jūsu apmeklējumu šai sapulcei."
+msgstr "Organizators noraidīja jūsu dalību šajā sapulcē."
 
 #: scheduler_p.cpp:515
 #, kde-format
@@ -1479,14 +1479,14 @@ msgid ""
 "An attendee was added to the incidence. Do you want to email the attendees "
 "an update message?"
 msgstr ""
-"Notikumam ir pievienots apmeklētājs. Vai vēlaties apmeklētājiem nosūtīt e-"
+"Notikumam ir pievienots dalībnieks. Vai vēlaties dalībniekiem nosūtīt e-"
 "pasta vēstuli ar atjauninājumu?"
 
 #: scheduler_p.cpp:517
 #, kde-format
 msgctxt "@title:window"
 msgid "Attendee Added"
-msgstr "Apmeklētājs ir pievienots"
+msgstr "Dalībnieks ir pievienots"
 
 #: scheduler_p.cpp:518
 #, kde-format
@@ -1515,13 +1515,13 @@ msgstr "Nav aizņemtības kešatmiņas"
 msgid "Error saving freebusy object"
 msgstr "Kļūda, saglabājot aizņemtības objektu"
 
-#: searchcollectionhelper.cpp:179
+#: searchcollectionhelper.cpp:184
 #, kde-format
 msgctxt "A collection of all declined invidations."
 msgid "Declined Invitations"
 msgstr "Noraidītie uzaicinājumi"
 
-#: searchcollectionhelper.cpp:187
+#: searchcollectionhelper.cpp:192
 #, kde-format
 msgctxt "A collection of all open invidations."
 msgid "Open Invitations"
