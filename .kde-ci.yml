@@ -20,6 +20,7 @@ Dependencies:
 Options:
   require-passing-tests-on: ['Linux', 'FreeBSD']
   enable-lsan: true
+  enable-ubsan: true
   cppcheck-arguments:
     - --enable=warning,performance,portability,style
     - --suppress-xml=cppcheck-suppressions.xml
